@@ -550,11 +550,21 @@
   .credentials .wrap{ grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; align-items:center; }
   .credentials .cred{ flex-direction:row; align-items:center; text-align:left; gap:14px; }
   .credentials .cred > img, .credentials .cred > img.icb{ height:52px !important; }
-  .credentials .cred > img[src*="cima"]{ height:40px !important; }
+  .credentials .cred > img[src*="cima"], .credentials .cred > img[alt*="CIMA"]{ height:40px !important; }
   .cred-figure{ flex-direction:column !important; align-items:flex-start !important; gap:0 !important; }
   .cred-figure b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:2rem; line-height:1.1; }
   @media (max-width:900px){ .credentials .wrap{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  @media (max-width:520px){ .credentials .wrap{ grid-template-columns:1fr; } }
+  @media (max-width:900px){
+    .credentials .wrap{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
+    .credentials .cred, .credentials .cred-figure{ flex-direction:column !important; align-items:center !important; justify-content:flex-start; text-align:center; gap:8px !important; }
+    .credentials .cred > img, .credentials .cred > img.icb{ height:44px !important; width:auto !important; max-width:100%; object-fit:contain; }
+    .credentials .cred > img[src*="cima"], .credentials .cred > img[alt*="CIMA"]{ height:44px !important; padding:8px 0; box-sizing:border-box; margin:0 !important; }
+    .credentials .cred div{ display:flex; flex-direction:column; align-items:center; }
+    .credentials .cred b{ font-size:.98rem; line-height:1.3; }
+    .credentials .cred span{ display:block !important; font-size:.8rem; line-height:1.35; }
+    .credentials .cred-figure b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:2.3rem; line-height:44px; height:44px; display:block; }
+    .cred-figure{ justify-content:center; }
+  }
   #pricing{ background:var(--ink); color:var(--paper-hi); }
   #pricing h2{ color:#fff; }
   #pricing .section-intro, #pricing .billing-toggle .note, #pricing .fine, #pricing p{ color:#DCE5DA; }
@@ -976,14 +986,14 @@
             <li><a href="/dividend-tax-calculator">Dividend tax calculator <span>2026/27 rates</span></a></li>
             <li><a href="/first-year-deadlines-calculator">First-year deadlines <span>for new companies</span></a></li>
           </ul>
-          <a class="more" href="/resources">All 11 calculators <span class="arr">&rarr;</span></a>
+          <a class="more" href="/resources">All 12 calculators <span class="arr">&rarr;</span></a>
         </div>
         <div>
           <h3>Latest guides</h3>
           <ul>
+            <li><a href="/blog/mileage-rate-55p-company-directors">The 55p mileage rate: what directors can claim <span>Expenses</span></a></li>
             <li><a href="/blog/is-a-company-car-worth-it-directors">Is a company car worth it for a director? <span>Company cars</span></a></li>
             <li><a href="/blog/cost-of-hiring-first-employee">What does it really cost to hire your first employee? <span>Hiring</span></a></li>
-            <li><a href="/blog/corporation-tax-marginal-relief-explained">Corporation Tax marginal relief explained <span>Corporation Tax</span></a></li>
           </ul>
           <a class="more" href="/blog">All guides <span class="arr">&rarr;</span></a>
         </div>

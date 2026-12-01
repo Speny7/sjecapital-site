@@ -773,7 +773,7 @@
   function esc(t){ return t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
   function foldSentences(){
     var w=document.createTreeWalker(res,4), nodes=[], n;
-    while(n=w.nextNode()){ var p=n.parentElement; if(!p||p.closest('details.workings')||p.closest('.wks')||p.closest('.wk-small')||p.closest('script')) continue; if(/[\u00d7\u00f7\u2212+]/.test(n.textContent)) nodes.push(n); }
+    while(n=w.nextNode()){ var p=n.parentElement; if(!p||p.closest('details.workings')||p.closest('.wks')||p.closest('.wk-small')||p.closest('small')||p.closest('script')) continue; if(/[\u00d7\u00f7\u2212+]/.test(n.textContent)) nodes.push(n); }
     nodes.forEach(function(node){
       var h=esc(node.textContent), changed=false;
       h=h.replace(RE_EQ,function(m,c,a){ changed=true; return '<span class="wks"><span class="wks-calc">'+c+'</span><span class="wks-ans" role="button" tabindex="0">'+a+'</span></span>'; });

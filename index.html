@@ -569,13 +569,17 @@
   #pricing h2{ color:#fff; }
   #pricing .section-intro, #pricing .billing-toggle .note, #pricing .fine, #pricing p{ color:#DCE5DA; }
   #pricing a{ color:#9FD8B7; }
-  #pricing .billing-toggle button{ border-color:#9FD8B7; color:#E8EFE9; background:transparent; }
-  #pricing .billing-toggle button[aria-pressed="true"]{ background:var(--paper-hi); color:var(--ink); }
+  #pricing .billing-toggle .switch{ border:1.5px solid #9FD8B7; border-radius:999px; padding:4px; gap:4px; background:rgba(255,255,255,.06); }
+  #pricing .billing-toggle button{ color:#E8EFE9; background:transparent; border-radius:999px; padding:10px 24px 11px; min-height:44px; font-size:1rem; transition:background .15s, color .15s; }
+  #pricing .billing-toggle button:hover{ background:rgba(255,255,255,.12); color:#fff; }
+  #pricing .billing-toggle button[aria-pressed="true"]{ background:var(--paper-hi); color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.3); }
+  #pricing .billing-toggle button:focus-visible{ outline:3px solid #9FD8B7; outline-offset:2px; }
   #pricing .plans{ background:transparent; border:0; gap:20px; }
   #pricing .plan, #pricing .plan.popular{ background:var(--paper-hi); color:var(--ink); border:0; margin:0; padding:30px 28px 32px; }
-  #pricing .plan.popular{ outline:3px solid #9FD8B7; outline-offset:0; }
+  #pricing .plan.popular{ position:relative; box-shadow:0 14px 34px rgba(0,0,0,.35); border-top:6px solid var(--leaf); }
+  @media (min-width:821px){ #pricing .plan.popular{ transform:translateY(-10px); } }
   #pricing .plan .for, #pricing .plan li, #pricing .plan .annual-note, #pricing .plan p{ color:var(--ink-soft); }
-  #pricing .plan.popular .flag{ color:var(--leaf-deep); }
+  #pricing .plan.popular .flag{ position:absolute; top:-15px; left:28px; background:var(--leaf); color:#fff; font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; padding:5px 12px; border-radius:999px; margin:0; box-shadow:0 2px 6px rgba(0,0,0,.25); }
   #pricing .plan li{ border-bottom-color:var(--rule-soft); }
   #pricing .plan li::before{ color:var(--leaf); }
   #pricing .plan a.btn{ color:#fff; background:var(--leaf); border:1px solid var(--leaf-deep); }
@@ -593,15 +597,19 @@
   .contact .objections li{ position:relative; padding-left:26px; color:#DCE5DA; }
   .contact .objections li::before{ content:""; position:absolute; left:4px; top:.38em; width:6px; height:11px; border:solid #9FD8B7; border-width:0 2px 2px 0; transform:rotate(45deg); }
   .contact .objections b{ color:#fff; }
-  .picker{ margin-top:26px; border:1px solid #2A5340; padding:22px 24px; display:grid; gap:16px; }
-  .pk-title{ margin:0; font-weight:600; color:#fff !important; font-size:1.1rem; }
-  .pk-intro{ margin:2px 0 0; font-size:.95rem; }
+  .picker{ margin-top:36px; background:#174535; border:1.5px solid #9FD8B7; border-radius:6px; padding:28px 30px 30px; display:grid; gap:20px; box-shadow:0 14px 34px rgba(0,0,0,.3); counter-reset:pkq; }
+  .pk-title{ margin:0; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-weight:600; color:#fff !important; font-size:clamp(1.5rem, 3vw, 1.9rem); line-height:1.2; }
+  .pk-intro{ margin:6px 0 0; font-size:1rem; }
+  .pk-q legend{ counter-increment:pkq; }
+  .pk-q legend::before{ content:counter(pkq); display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:50%; background:#9FD8B7; color:var(--ink); font-size:.85rem; font-weight:700; margin-right:10px; vertical-align:1px; }
+  .pk-q label:hover{ border-color:#9FD8B7; }
+  @media (max-width:600px){ .picker{ padding:22px 18px 24px; } }
   .pk-q{ border:0; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px 10px; }
   .pk-q legend{ font-weight:600; color:#fff; margin-bottom:8px; width:100%; }
   .pk-q label{ display:inline-flex; align-items:center; gap:8px; border:1px solid #4A6B5A; padding:9px 13px; border-radius:3px; cursor:pointer; color:#E8EFE9; font-size:.95rem; min-height:44px; box-sizing:border-box; }
   .pk-q label:has(input:checked){ background:var(--paper-hi); color:var(--ink); border-color:var(--paper-hi); }
   .pk-q input{ accent-color:#1E6B4A; }
-  .pk-result{ background:var(--paper-hi); color:var(--ink); padding:18px 20px; }
+  .pk-result{ background:var(--paper-hi); color:var(--ink); padding:20px 22px; border-radius:4px; border-left:6px solid var(--leaf); }
   .pk-result p{ color:var(--ink-soft) !important; margin:4px 0 0; }
   .pk-result .pk-plan{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.6rem; font-weight:600; color:var(--ink) !important; margin:0; }
   .pk-result .btn{ margin-top:12px; display:inline-block; }
@@ -747,7 +755,7 @@
         </div>
       </div>
       <div class="picker" id="picker">
-        <div class="pk-head"><p class="pk-title">Not sure which plan fits?</p><p class="pk-intro">Two quick questions decide the plan. Your turnover then sets the price within it.</p></div>
+        <div class="pk-head"><p class="pk-title">Not sure which plan fits? Find yours in 3 quick questions.</p><p class="pk-intro">Your payroll, the support you want and your turnover decide the plan. Companies with turnover over £250,000 start on Scale.</p></div>
         <fieldset class="pk-q"><legend>How many people will be on your payroll, including directors?</legend>
           <label><input type="radio" name="pk-emp" value="1">1 to 3</label><label><input type="radio" name="pk-emp" value="2">4 to 10</label><label><input type="radio" name="pk-emp" value="3">11 to 25</label><label><input type="radio" name="pk-emp" value="4">More than 25</label>
         </fieldset>
@@ -1202,7 +1210,7 @@
 })();
 </script>
 <script>
-/* "Which plan fits me?": employees and level of support pick the plan; turnover only affects the price within it */
+/* "Which plan fits me?": payroll size, level of support and turnover pick the plan (turnover over £250,000 means Scale at least) */
 (function(){
   var box=document.getElementById('picker'); if(!box) return;
   var PLANS={1:{n:'Startup',p:500,emp:3},2:{n:'Scale',p:900,emp:10},3:{n:'Thrive',p:1500,emp:25}};
@@ -1210,11 +1218,12 @@
   function f(n){ return '£'+n.toLocaleString('en-GB'); }
   box.addEventListener('change',function(){
     var emp=val('pk-emp'), need=val('pk-need'), turn=val('pk-turn'), out=document.getElementById('pk-result');
-    if(!emp||!need){ out.hidden=true; return; }
-    var byEmp=Math.min(emp,3), plan=Math.max(byEmp,need), P=PLANS[plan], why=[];
+    if(!emp||!need||!turn){ out.hidden=true; return; }
+    var byEmp=Math.min(emp,3), byTurn=turn>=2?2:1, plan=Math.max(byEmp,need,byTurn), P=PLANS[plan], why=[];
     if(emp===4) why.push('Thrive covers payroll for up to 25 people. With more than 25, we will quote for your exact size.');
     else if(byEmp>=need) why.push(P.n+' covers payroll for up to '+P.emp+' people'+(byEmp>1?', which you need':'')+'.');
     if(need>byEmp||(need===plan&&need>1)) why.push(need===2?'Scale is the first plan with monthly management accounts and tax planning.':need===3?'Thrive is the plan with CFO-level advice and monthly reviews.':'');
+    if(byTurn===2&&byEmp<2&&need<2) why=['With turnover over £250,000 there is more to keep on top of each month, so Scale is the starting point: it adds monthly management accounts and tax planning.'];
     var price=turn===3?'With turnover over £1 million, expect a fee above the starting price; your quote confirms it.':turn===2?'Your fixed fee is confirmed in your quote, based on the size of your company.':'';
     out.innerHTML='<p class="pk-plan">Our suggestion: '+P.n+', from '+f(P.p)+' a month</p><p>'+why.filter(Boolean).join(' ')+(price?' '+price:'')+'</p><a class="btn" href="#contact" id="pk-go">Get my quote for '+P.n+'</a>';
     out.hidden=false;

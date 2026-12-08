@@ -1,0 +1,33 @@
+# Tells Bing (and other IndexNow search engines) about new or changed pages after each release.
+# Runs on GitHub after every push to main. The key file /8b4f609ec03b4f5ea7b3de32043ada11.txt proves we own the site.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for Netlify to publish
+        run: sleep 120
+      - name: Send changed pages to IndexNow
+        run: |
+          set -e
+          HOST=www.sjecapital.co.uk
+          KEY=8b4f609ec03b4f5ea7b3de32043ada11
+          URLS=$(git diff --name-only HEAD~1 HEAD | grep -E '\.html$' \
+            | grep -vE '^(drafts|qa|preview)/|^(404|thanks|get-a-quote)\.html$' \
+            | sed -E 's#^index\.html$##; s#\.html$##' \
+            | while read p; do f="${p:-index}.html"; [ "$p" = "" ] && f=index.html; \
+                if [ -f "$f" ] && grep -q 'name="robots" content="noindex"' "$f"; then continue; fi; \
+                echo "https://$HOST/$p"; done | sort -u)
+          if [ -z "$URLS" ]; then echo "No pages changed"; exit 0; fi
+          echo "$URLS"
+          LIST=$(echo "$URLS" | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()][:10000]))')
+          BODY=$(printf '{"host":"%s","key":"%s","keyLocation":"https://%s/%s.txt","urlList":%s}' "$HOST" "$KEY" "$HOST" "$KEY" "$LIST")
+          curl -s -o /dev/null -w "IndexNow replied %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" -d "$BODY"

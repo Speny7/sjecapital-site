@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://www.sjecapital.co.uk/blog/accountant-cost-growing-limited-company</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -219,6 +219,18 @@
   <url>
     <loc>https://www.sjecapital.co.uk/blog/christmas-party-gifts-tax-free</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.sjecapital.co.uk/self-assessment-calculator</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sjecapital.co.uk/blog/self-assessment-company-directors</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

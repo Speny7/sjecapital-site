@@ -628,6 +628,8 @@
 
   // ---- brand date picker (reusable): attach to any input.datefield ----
   (function(){
+    var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    function d(y,m,day){ return new Date(Date.UTC(y,m,day)); }
     var DAYS=['Mo','Tu','We','Th','Fr','Sa','Su'];
     function pad(n){ return (n<10?'0':'')+n; }
     function toStr(dt){ return pad(dt.getUTCDate())+'/'+pad(dt.getUTCMonth()+1)+'/'+dt.getUTCFullYear(); }

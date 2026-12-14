@@ -615,29 +615,30 @@
   .pk-result .btn{ margin-top:12px; display:inline-block; }
   .pk-result a.btn{ color:var(--paper-hi) !important; }
   /* ---------- invoice homepage (Dec 2026) ---------- */
-  .ih{ background:var(--ink); color:#F2F5EF; padding:56px 0 80px; }
+  .ih{ background:var(--paper); color:var(--ink); padding:48px 0 64px; border-bottom:1px solid var(--rule); }
   .ih-grid{ display:flex; flex-wrap:wrap; gap:56px; align-items:flex-start; }
   .ih-copy{ flex:1 1 500px; display:flex; flex-direction:column; gap:20px; min-width:0; }
-  .ih h1{ font-size:clamp(2.75rem, 6.5vw, 5rem); line-height:1.04; color:#fff; font-weight:600; margin-bottom:14px; }
-  .ih-lead{ font-size:1.3rem; line-height:1.45; color:#fff; }
-  .ih-sub{ font-size:1.125rem; line-height:1.5; color:#DCE5DA; }
+  .ih h1{ font-size:clamp(2.3rem, 4.4vw, 3.5rem); line-height:1.06; color:var(--ink); font-weight:600; margin-bottom:8px; }
+  .ih-lead{ font-size:1.2rem; line-height:1.45; color:var(--ink); }
+  .ih-sub{ font-size:1.0625rem; line-height:1.55; color:var(--ink-soft); }
   .ih-q{ display:flex; flex-direction:column; gap:8px; }
   .ih-q:first-of-type{ margin-top:14px; }
-  .ih-qt{ font-weight:600; font-size:1rem; color:#fff; }
-  .ih-opt{ color:#9FD8B7; font-weight:400; }
+  .ih-qt{ font-weight:600; font-size:1rem; color:var(--ink); }
+  .ih-opt{ color:var(--leaf); font-weight:400; }
   .ih-opts{ display:flex; flex-wrap:wrap; gap:8px; }
-  .ih-opts button{ font:inherit; font-size:.95rem; padding:11px 15px; background:transparent; color:#F2F5EF; border:1px solid #5E8A74; border-radius:2px; cursor:pointer; }
-  .ih-opts button:hover{ border-color:#9FD8B7; }
-  .ih-opts button[aria-pressed="true"]{ background:#F2F5EF; color:var(--ink); border-color:#F2F5EF; }
-  #ih-co{ font:inherit; font-size:1rem; padding:12px; border:0; border-radius:2px; max-width:420px; width:100%; }
-  .ih-trust{ margin-top:18px; padding-top:18px; border-top:1px solid #2F5A47; display:flex; flex-direction:column; gap:6px; font-size:.95rem; line-height:1.5; color:#DCE5DA; }
-  .ih-trust b{ color:#fff; }
+  .ih-opts button{ font:inherit; font-size:.95rem; padding:10px 14px; background:var(--paper-hi); color:var(--ink); border:1px solid #9FB5A8; border-radius:2px; cursor:pointer; }
+  .ih-opts button:hover{ border-color:var(--leaf); }
+  .ih-opts button[aria-pressed="true"]{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  #ih-co{ font:inherit; font-size:1rem; padding:11px 12px; border:1px solid #9FB5A8; border-radius:2px; max-width:420px; width:100%; }
+  .ih-trust{ margin-top:18px; padding-top:18px; border-top:1px solid var(--rule); display:flex; flex-direction:column; gap:6px; font-size:.95rem; line-height:1.5; color:var(--ink-soft); }
+  .ih-trust b{ color:var(--ink); }
 
-  .inv-card{ flex:0 1 460px; width:100%; max-width:480px; background:#fff; color:var(--ink); padding:34px 32px 28px; font-size:.95rem; display:flex; flex-direction:column; gap:16px; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  .inv-card{ flex:0 1 460px; width:100%; max-width:480px; background:#fff; color:var(--ink); padding:34px 32px 28px; font-size:.95rem; display:flex; flex-direction:column; gap:16px; border:1px solid var(--rule); box-shadow:0 14px 34px rgba(20,56,43,.16); }
   .inv-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+  .inv-logo{ height:54px; width:auto; display:block; }
   .inv-mark{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.125rem; letter-spacing:3px; border:2px solid var(--ink); padding:4px 10px; white-space:nowrap; }
   .inv-ttl{ text-align:right; }
-  .inv-ttl span{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.875rem; font-weight:600; letter-spacing:3px; line-height:1; }
+  .inv-ttl span{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.6rem; font-weight:600; letter-spacing:3px; line-height:1; }
   .inv-ttl small, .inv-bill small, .cs-bill small{ display:block; font-size:.8125rem; color:var(--ink-soft); margin-top:4px; }
   .inv-bill{ display:flex; justify-content:space-between; gap:16px; font-size:.875rem; }
   .inv-bill b{ font-size:1rem; } .inv-bill .r{ text-align:right; }
@@ -673,8 +674,8 @@
   .inv-card [hidden]{ display:none !important; }
 
   .cs{ background:var(--rule-soft); padding:64px 0; }
-  .cs h2, .d90 h2, .hp-calc h2{ font-size:clamp(2rem, 4vw, 2.75rem); line-height:1.1; }
-  .cs-intro{ font-size:1.1875rem; line-height:1.5; margin:10px 0 28px; max-width:760px; }
+  .cs h2, .d90 h2, .hp-calc h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
+  .cs-intro{ font-size:1.0625rem; line-height:1.5; margin:10px 0 28px; max-width:760px; }
   .cs-row{ display:flex; flex-wrap:wrap; gap:28px; align-items:stretch; }
   .cs-inv{ flex:1 1 560px; position:relative; background:#fff; padding:34px 32px 28px; display:flex; flex-direction:column; gap:16px; box-shadow:0 12px 30px rgba(20,56,43,.18); font-size:.95rem; min-width:0; }
   .cs-paid{ position:absolute; top:96px; right:34px; border:3px solid var(--leaf); color:var(--leaf); font-weight:600; letter-spacing:3px; padding:4px 10px; transform:rotate(-8deg); font-size:1.125rem; background:rgba(255,255,255,.85); }
@@ -685,7 +686,7 @@
   .cs-t tfoot b{ font-size:1.125rem; }
   .cs-quote{ flex:1 1 320px; display:flex; flex-direction:column; gap:18px; justify-content:center; background:var(--ink); color:#F2F5EF; padding:36px 32px; margin:0; }
   .cs-k{ font-size:.8125rem; letter-spacing:2px; color:#9FD8B7; }
-  .cs-quote blockquote{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.5rem; line-height:1.35; color:#fff; margin:0; }
+  .cs-quote blockquote{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.35rem; line-height:1.4; color:#fff; margin:0; }
   .cs-quote figcaption{ font-size:.875rem; letter-spacing:1px; text-transform:uppercase; }
   .cs-quote p{ font-size:.95rem; line-height:1.5; color:#DCE5DA; }
 
@@ -693,24 +694,24 @@
   .d90-grid{ list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:18px; }
   .d90-grid li{ border-top:4px solid var(--ink); padding-top:16px; display:flex; flex-direction:column; gap:8px; }
   .d90-grid span{ font-size:.8125rem; letter-spacing:2px; text-transform:uppercase; color:var(--leaf); }
-  .d90-grid h3{ font-size:1.5rem; }
+  .d90-grid h3{ font-size:1.3rem; }
   .d90-grid p{ font-size:1rem; line-height:1.5; }
 
   .me{ padding:40px 0 64px; }
   .me-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
-  .me-grid img{ flex:0 1 340px; width:340px; max-width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
+  .me-grid img{ flex:0 1 300px; width:300px; max-width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
   .me-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
-  .me h2{ font-size:clamp(2rem, 4vw, 2.5rem); line-height:1.15; }
-  .me-q{ font-size:1.3rem; line-height:1.5; font-style:italic; color:var(--ink-soft); }
-  .me-sig{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.875rem; }
+  .me h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
+  .me-q{ font-size:1.15rem; line-height:1.5; font-style:italic; color:var(--ink-soft); }
+  .me-sig{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.6rem; }
   .me-cred{ font-size:.95rem; color:var(--ink-soft); }
 
   .pr{ background:var(--ink); color:#F2F5EF; padding:64px 0; }
   .pr-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
   .pr-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
-  .pr h2{ font-size:clamp(2rem, 4vw, 2.75rem); line-height:1.1; color:#fff; }
-  .pr p{ font-size:1.125rem; line-height:1.55; color:#DCE5DA; } .pr b{ color:#fff; }
-  .pr-btn{ align-self:flex-start; background:#F2F5EF; color:var(--ink); padding:16px 26px; font-size:1.125rem; font-weight:600; text-decoration:none; }
+  .pr h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.1; color:#fff; }
+  .pr p{ font-size:1.0625rem; line-height:1.55; color:#DCE5DA; } .pr b{ color:#fff; }
+  .pr-btn{ align-self:flex-start; background:#F2F5EF; color:var(--ink); padding:14px 24px; font-size:1.0625rem; font-weight:600; text-decoration:none; }
   .pr-btn:hover{ background:#fff; color:var(--leaf-deep); }
   .pr-talk{ color:#9FD8B7; font-size:1rem; } .pr-talk:hover{ color:#fff; }
 
@@ -719,6 +720,7 @@
   .calc-grid a{ background:var(--paper-hi); border:1px solid var(--rule); padding:20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
   .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
 
+  @media (min-width:901px){ .ih-copy{ position:sticky; top:24px; } }
   @media (max-width:900px){
     .ih{ padding:28px 0 48px; }
     .ih-grid{ flex-direction:column; flex-wrap:nowrap; align-items:stretch; gap:18px; }
@@ -730,7 +732,8 @@
     .inv-ttl span{ font-size:1.5rem; }
     .inv-mark{ font-size:1rem; letter-spacing:2px; }
     .inv-card, .cs-inv{ padding:24px 18px 20px; }
-    .cs-paid{ top:84px; right:18px; }
+    .cs-paid{ top:90px; right:18px; }
+    .inv-logo{ height:44px; }
   }
 
 </style>
@@ -738,7 +741,7 @@
 <body>
 <header>
   <div class="wrap masthead">
-    <a class="wordmark" href="#top" aria-label="SJE Capital Limited home">
+    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
       <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
       <span class="name" style="position:absolute;left:-9999px;">SJE Capital, Accountancy and Bookkeeping</span>
     </a>
@@ -795,7 +798,7 @@
 
       <div class="inv-card" aria-live="polite">
         <div class="inv-top">
-          <span class="inv-mark">SJE CAPITAL</span>
+          <img class="inv-logo" src="/logo-invoice.svg" width="180" height="60" alt="SJE Capital">
           <div class="inv-ttl"><span>INVOICE</span><small>Preview: what you’d receive each month</small></div>
         </div>
         <div class="inv-bill">
@@ -855,7 +858,7 @@
         <div class="cs-inv">
           <span class="cs-paid" aria-hidden="true">PAID</span>
           <div class="inv-top">
-            <span class="inv-mark">SJE CAPITAL</span>
+            <img class="inv-logo" src="/logo-invoice.svg" width="180" height="60" alt="SJE Capital">
             <div class="inv-ttl"><span>INVOICE</span><small>Client: new limited company</small></div>
           </div>
           <div class="cs-bill"><small>Bill to</small><b>Greenhill Foot Care Ltd</b></div>
@@ -963,6 +966,18 @@
 </footer>
 
 <script>
+/* In-page links scroll smoothly without adding #top, #results etc. to the address; links from other pages land in the right place, then the address is tidied */
+(function(){
+  function go(id, smooth){ var el=document.getElementById(id); if(!el) return false; el.scrollIntoView({behavior: smooth?'smooth':'auto', block:'start'}); return true; }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href]'); if(!a) return;
+    var m=a.getAttribute('href').match(/^\/?#([a-z0-9-]+)$/i); if(!m) return;
+    if(go(m[1],true)) e.preventDefault();
+  });
+  if(location.hash){ var id=location.hash.slice(1); window.addEventListener('load',function(){ go(id,false); history.replaceState(null,'',location.pathname+location.search); }); }
+})();
+</script>
+<script>
 /* Invoice homepage: three answers pick the plan (turnover over £250,000 means Scale at least); every figure is shown with its working */
 (function(){
   var card=document.querySelector('.inv-card'); if(!card) return;
@@ -1014,7 +1029,7 @@
         card.querySelector('.inv-vat th').firstChild.nodeValue='With VAT at 20%';
       } else {
         $('iv-vat').textContent='£0.00';
-        $('iv-vatw').textContent='Not charged yet: my VAT registration with HMRC is in progress. Once registered, VAT at 20% is added ('+money(pricePence)+' × 20% = '+money(vatPence)+'), which VAT-registered companies can usually reclaim';
+        $('iv-vatw').textContent='Not charged yet: my VAT registration is in progress. Once registered: '+money(pricePence)+' × 20% = '+money(vatPence)+', usually reclaimable';
       }
     }
     var why;
@@ -1023,7 +1038,7 @@
     else if(plan===s.need && plan>1) why= plan===3 ? 'you want a finance partner with monthly reviews.' : 'you want monthly management accounts and tax planning.';
     else if(plan===2) why='turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
     else why='up to 3 people, the essentials, and turnover under £250,000.';
-    if(!all()) why='these are example figures. Answer the 3 questions to see your own plan and price.';
+    if(!all()) why='example figures until you answer the 3 questions.';
     $('iv-whyl').textContent=all()?'Why this plan:':'Example:'; $('iv-why').textContent=why;
     $('iv-note').textContent= big ? '' : (s.annual?'Annual is a 12-month agreement. ':'Monthly: cancel any time with 30 days’ notice. ')+'Your exact fee depends on your size and is confirmed in writing.';
     /* what the quote request sends */

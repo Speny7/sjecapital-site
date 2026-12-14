@@ -723,10 +723,22 @@
   .pr-btn:hover{ background:#fff; color:var(--leaf-deep); }
   .pr-talk{ color:#9FD8B7; font-size:1rem; } .pr-talk:hover{ color:#fff; }
 
-  .hp-calc{ padding:24px 0 64px; }
-  main .faq-home{ background:var(--paper); border-top:0; border-bottom:0; padding:64px 0 32px; }
+  .hq{ padding:64px 0; }
+  .hq h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
+  .hq-grid{ display:flex; gap:0 40px; align-items:flex-start; }
+  .hq-grid > div{ flex:1 1 0; min-width:0; border-bottom:1px solid var(--rule); }
+  .hq details{ border-top:1px solid var(--rule); padding:16px 0; break-inside:avoid; }
+  .hq summary{ cursor:pointer; list-style:none; font-weight:600; font-size:1.0625rem; padding-left:24px; position:relative; }
+  .hq summary::-webkit-details-marker{ display:none; }
+  .hq summary::before{ content:"+"; position:absolute; left:0; color:var(--leaf); font-weight:700; }
+  .hq details[open] summary::before{ content:"\2212"; }
+  .hq details p{ margin-top:8px; padding-left:24px; font-size:.95rem; line-height:1.6; color:var(--ink-soft); }
+  @media (max-width:760px){ .hq-grid{ flex-direction:column; } .hq-grid > div{ width:100%; } }
+  .hp-calc{ background:var(--rule-soft); padding:56px 0 64px; }
   .calc-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px; }
-  .calc-grid a{ background:var(--paper-hi); border:1px solid var(--rule); padding:20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
+  .calc-grid a{ position:relative; display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid var(--rule); padding:20px 44px 20px 20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
+  .calc-grid small{ font-size:.875rem; color:var(--ink-soft); }
+  .calc-grid span{ position:absolute; right:18px; top:50%; transform:translateY(-50%); color:var(--leaf); font-size:1.25rem; }
   .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
 
   @media (min-width:901px){ .ih-copy{ position:sticky; top:24px; } }
@@ -943,18 +955,21 @@
     </div>
   </section>
 
-  <section class="faq-home">
-    <div class="wrap faq-grid">
-      <div class="faq-head">
-        <h2>Before you get started</h2>
-        <p class="section-intro">The practical things directors ask before they move to us.</p>
-      </div>
-      <div class="faq-list">
-        <details class="info"><summary><span>Can I switch accountant part-way through the year?</span></summary><p class="hint">Yes. You do not need to wait for your year end. We contact your previous accountant and HMRC for you, and make sure no deadline is missed during the handover. <a href="/switching-accountants">How switching works</a>.</p></details>
-        <details class="info"><summary><span>What is included in the fixed fee?</span></summary><p class="hint">Every plan includes monthly bookkeeping, VAT returns, payroll, your annual accounts and a Self Assessment return for every director. Larger plans add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="#quote">See the plans</a>.</p></details>
-        <details class="info"><summary><span>Do I need to use Xero?</span></summary><p class="hint">We run our clients' books in Xero. If you use spreadsheets or other software, we move you across as part of taking you on. <a href="/xero-bookkeeping">Xero bookkeeping explained</a>.</p></details>
-        <details class="info"><summary><span>How quickly can you start?</span></summary><p class="hint">Straight away. Most switches are complete within two to four weeks, mostly spent waiting for HMRC's authorisation codes to arrive in the post.</p></details>
-        <details class="info"><summary><span>Do you work with sole traders?</span></summary><p class="hint">We work only with limited companies and their directors. If you are a sole trader thinking about setting up a company, we can help you check whether it is right for you.</p></details>
+  <section class="hq">
+    <div class="wrap">
+      <h2>Questions directors ask first</h2>
+      <p class="cs-intro">The practical things to know before you switch.</p>
+      <div class="hq-grid">
+        <div>
+        <details><summary>Can I switch accountant part-way through the year?</summary><p>Yes. You don’t need to wait for your year end. I contact your previous accountant and HMRC for you, and make sure no deadline is missed during the handover. <a href="/switching-accountants">How switching works</a>.</p></details>
+        <details><summary>What is included in the fixed fee?</summary><p>Every plan includes monthly bookkeeping, VAT and CIS returns, payroll, your annual accounts and a Self Assessment return for every director. Scale and Thrive add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="#quote">See your invoice</a>.</p></details>
+        <details><summary>Do I need to use Xero?</summary><p>I run every client’s books in Xero. If you use spreadsheets or other software, I move you across as part of taking you on. <a href="/xero-bookkeeping">Xero bookkeeping explained</a>.</p></details>
+        </div>
+        <div>
+        <details><summary>How quickly can you start?</summary><p>Straight away. Most switches are complete within two to four weeks, mostly spent waiting for HMRC’s authorisation codes to arrive in the post.</p></details>
+        <details><summary>Can I cancel?</summary><p>Yes. Paying monthly, you can cancel any time with 30 days’ notice. Annual is a 12-month agreement, priced 15% lower for that commitment.</p></details>
+        <details><summary>Do you work with sole traders?</summary><p>I work only with limited companies and their directors. If you are a sole trader thinking about setting up a company, I can help you check whether it is right for you.</p></details>
+        </div>
       </div>
     </div>
   </section>
@@ -964,10 +979,10 @@
       <h2>See the workings for yourself</h2>
       <p class="cs-intro">14 free calculators, every step shown, each checked against HMRC.</p>
       <div class="calc-grid">
-        <a href="/take-home-calculator">Director take-home <span>→</span></a>
-        <a href="/self-assessment-calculator">Self Assessment tax <span>→</span></a>
-        <a href="/dividend-tax-calculator">Dividend tax <span>→</span></a>
-        <a href="/resources">All 14 calculators <span>→</span></a>
+        <a href="/take-home-calculator"><b>Director take-home</b><small>Salary and dividends, worked out</small><span aria-hidden="true">→</span></a>
+        <a href="/self-assessment-calculator"><b>Self Assessment tax</b><small>What you owe by 31 January</small><span aria-hidden="true">→</span></a>
+        <a href="/dividend-tax-calculator"><b>Dividend tax</b><small>At the 2026/27 rates</small><span aria-hidden="true">→</span></a>
+        <a href="/resources"><b>All 14 calculators</b><small>Every one, in one place</small><span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>

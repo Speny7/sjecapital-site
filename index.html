@@ -614,10 +614,128 @@
   .pk-result .pk-plan{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.6rem; font-weight:600; color:var(--ink) !important; margin:0; }
   .pk-result .btn{ margin-top:12px; display:inline-block; }
   .pk-result a.btn{ color:var(--paper-hi) !important; }
+  /* ---------- invoice homepage (Dec 2026) ---------- */
+  .ih{ background:var(--ink); color:#F2F5EF; padding:56px 0 80px; }
+  .ih-grid{ display:flex; flex-wrap:wrap; gap:56px; align-items:flex-start; }
+  .ih-copy{ flex:1 1 500px; display:flex; flex-direction:column; gap:20px; min-width:0; }
+  .ih h1{ font-size:clamp(2.75rem, 6.5vw, 5rem); line-height:1.04; color:#fff; font-weight:600; margin-bottom:14px; }
+  .ih-lead{ font-size:1.3rem; line-height:1.45; color:#fff; }
+  .ih-sub{ font-size:1.125rem; line-height:1.5; color:#DCE5DA; }
+  .ih-q{ display:flex; flex-direction:column; gap:8px; }
+  .ih-q:first-of-type{ margin-top:14px; }
+  .ih-qt{ font-weight:600; font-size:1rem; color:#fff; }
+  .ih-opt{ color:#9FD8B7; font-weight:400; }
+  .ih-opts{ display:flex; flex-wrap:wrap; gap:8px; }
+  .ih-opts button{ font:inherit; font-size:.95rem; padding:11px 15px; background:transparent; color:#F2F5EF; border:1px solid #5E8A74; border-radius:2px; cursor:pointer; }
+  .ih-opts button:hover{ border-color:#9FD8B7; }
+  .ih-opts button[aria-pressed="true"]{ background:#F2F5EF; color:var(--ink); border-color:#F2F5EF; }
+  #ih-co{ font:inherit; font-size:1rem; padding:12px; border:0; border-radius:2px; max-width:420px; width:100%; }
+  .ih-trust{ margin-top:18px; padding-top:18px; border-top:1px solid #2F5A47; display:flex; flex-direction:column; gap:6px; font-size:.95rem; line-height:1.5; color:#DCE5DA; }
+  .ih-trust b{ color:#fff; }
+
+  .inv-card{ flex:0 1 460px; width:100%; max-width:480px; background:#fff; color:var(--ink); padding:34px 32px 28px; font-size:.95rem; display:flex; flex-direction:column; gap:16px; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  .inv-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+  .inv-mark{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.125rem; letter-spacing:3px; border:2px solid var(--ink); padding:4px 10px; white-space:nowrap; }
+  .inv-ttl{ text-align:right; }
+  .inv-ttl span{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.875rem; font-weight:600; letter-spacing:3px; line-height:1; }
+  .inv-ttl small, .inv-bill small, .cs-bill small{ display:block; font-size:.8125rem; color:var(--ink-soft); margin-top:4px; }
+  .inv-bill{ display:flex; justify-content:space-between; gap:16px; font-size:.875rem; }
+  .inv-bill b{ font-size:1rem; } .inv-bill .r{ text-align:right; }
+  .inv-billing{ display:flex; gap:6px; align-items:center; font-size:.875rem; color:var(--ink-soft); }
+  .inv-billing button{ font:inherit; font-size:.875rem; padding:7px 12px; background:#fff; color:var(--ink); border:1px solid var(--rule); cursor:pointer; }
+  .inv-billing button[aria-pressed="true"]{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  .inv-t{ width:100%; border-collapse:collapse; font-size:.95rem; }
+  .inv-t thead th{ text-align:left; padding:8px 0; border-bottom:2px solid var(--ink); font-size:.8125rem; letter-spacing:1px; text-transform:uppercase; }
+  .inv-t thead th:last-child{ text-align:right; }
+  .inv-t thead th span{ text-transform:none; letter-spacing:0; font-weight:400; color:var(--ink-soft); }
+  .inv-t tbody td{ padding:7px 0; border-bottom:1px solid var(--rule-soft); vertical-align:top; }
+  .inv-t tbody td:last-child{ text-align:right; color:var(--ink-soft); white-space:nowrap; padding-left:12px; }
+  .inv-ln{ background:none; border:0; padding:0; font:inherit; color:inherit; text-align:left; cursor:pointer; text-decoration:underline dotted #9FB5A8; text-underline-offset:4px; }
+  .inv-desc{ display:block; font-size:.8125rem; line-height:1.45; color:var(--ink-soft); padding-top:4px; }
+  .inv-t tfoot th{ text-align:left; font-weight:400; padding:6px 0; vertical-align:top; }
+  .inv-t tfoot td{ text-align:right; padding:6px 0; vertical-align:top; white-space:nowrap; padding-left:12px; }
+  .inv-t tfoot small{ display:block; font-size:.8125rem; color:var(--ink-soft); line-height:1.45; }
+  .inv-total th, .inv-total td{ border-top:2px solid var(--ink); padding-top:10px !important; }
+  .inv-total th{ font-size:1.125rem; font-weight:600 !important; } .inv-total td{ font-size:1.25rem; font-weight:600; }
+  .inv-vat th, .inv-vat td{ font-size:.875rem; color:var(--ink-soft); }
+  .inv-why{ font-size:.8125rem; line-height:1.5; color:var(--ink-soft); } .inv-why b{ color:var(--ink); }
+  .inv-promise{ font-size:.875rem; line-height:1.5; background:#EAF2EC; padding:10px 12px; }
+  .inv-go{ width:100%; padding:14px; font:inherit; font-size:1.0625rem; font-weight:600; background:var(--ink); color:#fff; border:0; cursor:pointer; }
+  .inv-go:hover{ background:var(--leaf-deep); }
+  .inv-nudge{ font-size:.875rem; color:#8A3B12; margin-top:6px; }
+  .inv-fields{ display:flex; flex-direction:column; gap:6px; margin-top:12px; font-size:.95rem; }
+  .inv-fields input{ font:inherit; padding:10px; border:1px solid var(--rule); }
+  .inv-fields .inv-go{ margin-top:6px; }
+  .inv-small{ font-size:.8125rem; color:var(--ink-soft); line-height:1.45; }
+  .inv-talk{ text-align:center; font-size:.95rem; }
+  .inv-foot{ border-top:1px solid var(--rule-soft); padding-top:10px; font-size:.75rem; color:var(--ink-soft); }
+  .hp{ position:absolute; left:-9999px; }
+  .inv-card [hidden]{ display:none !important; }
+
+  .cs{ background:var(--rule-soft); padding:64px 0; }
+  .cs h2, .d90 h2, .hp-calc h2{ font-size:clamp(2rem, 4vw, 2.75rem); line-height:1.1; }
+  .cs-intro{ font-size:1.1875rem; line-height:1.5; margin:10px 0 28px; max-width:760px; }
+  .cs-row{ display:flex; flex-wrap:wrap; gap:28px; align-items:stretch; }
+  .cs-inv{ flex:1 1 560px; position:relative; background:#fff; padding:34px 32px 28px; display:flex; flex-direction:column; gap:16px; box-shadow:0 12px 30px rgba(20,56,43,.18); font-size:.95rem; min-width:0; }
+  .cs-paid{ position:absolute; top:96px; right:34px; border:3px solid var(--leaf); color:var(--leaf); font-weight:600; letter-spacing:3px; padding:4px 10px; transform:rotate(-8deg); font-size:1.125rem; background:rgba(255,255,255,.85); }
+  .cs-bill b{ font-size:1.125rem; }
+  .cs-prob{ font-size:.875rem; line-height:1.5; background:var(--paper); padding:10px 12px; }
+  .cs-t tbody td:last-child{ color:var(--leaf); font-weight:600; }
+  .cs-t tfoot th{ border-top:2px solid var(--ink); padding-top:12px; font-size:1rem; line-height:1.45; }
+  .cs-t tfoot b{ font-size:1.125rem; }
+  .cs-quote{ flex:1 1 320px; display:flex; flex-direction:column; gap:18px; justify-content:center; background:var(--ink); color:#F2F5EF; padding:36px 32px; margin:0; }
+  .cs-k{ font-size:.8125rem; letter-spacing:2px; color:#9FD8B7; }
+  .cs-quote blockquote{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.5rem; line-height:1.35; color:#fff; margin:0; }
+  .cs-quote figcaption{ font-size:.875rem; letter-spacing:1px; text-transform:uppercase; }
+  .cs-quote p{ font-size:.95rem; line-height:1.5; color:#DCE5DA; }
+
+  .d90{ padding:64px 0 24px; }
+  .d90-grid{ list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:18px; }
+  .d90-grid li{ border-top:4px solid var(--ink); padding-top:16px; display:flex; flex-direction:column; gap:8px; }
+  .d90-grid span{ font-size:.8125rem; letter-spacing:2px; text-transform:uppercase; color:var(--leaf); }
+  .d90-grid h3{ font-size:1.5rem; }
+  .d90-grid p{ font-size:1rem; line-height:1.5; }
+
+  .me{ padding:40px 0 64px; }
+  .me-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
+  .me-grid img{ flex:0 1 340px; width:340px; max-width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
+  .me-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
+  .me h2{ font-size:clamp(2rem, 4vw, 2.5rem); line-height:1.15; }
+  .me-q{ font-size:1.3rem; line-height:1.5; font-style:italic; color:var(--ink-soft); }
+  .me-sig{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.875rem; }
+  .me-cred{ font-size:.95rem; color:var(--ink-soft); }
+
+  .pr{ background:var(--ink); color:#F2F5EF; padding:64px 0; }
+  .pr-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
+  .pr-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
+  .pr h2{ font-size:clamp(2rem, 4vw, 2.75rem); line-height:1.1; color:#fff; }
+  .pr p{ font-size:1.125rem; line-height:1.55; color:#DCE5DA; } .pr b{ color:#fff; }
+  .pr-btn{ align-self:flex-start; background:#F2F5EF; color:var(--ink); padding:16px 26px; font-size:1.125rem; font-weight:600; text-decoration:none; }
+  .pr-btn:hover{ background:#fff; color:var(--leaf-deep); }
+  .pr-talk{ color:#9FD8B7; font-size:1rem; } .pr-talk:hover{ color:#fff; }
+
+  .hp-calc{ padding:56px 0 64px; }
+  .calc-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px; }
+  .calc-grid a{ background:var(--paper-hi); border:1px solid var(--rule); padding:20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
+  .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
+
+  @media (max-width:900px){
+    .ih{ padding:28px 0 48px; }
+    .ih-grid{ flex-direction:column; flex-wrap:nowrap; align-items:stretch; gap:18px; }
+    .ih-copy{ display:contents; }
+    .ih h1, .ih-lead, .ih-sub{ order:-2; }
+    .ih h1{ margin-bottom:0; }
+    .inv-card{ order:-1; max-width:none; flex:none; margin:8px 0 14px; }
+    .inv-top{ flex-wrap:wrap; }
+    .inv-ttl span{ font-size:1.5rem; }
+    .inv-mark{ font-size:1rem; letter-spacing:2px; }
+    .inv-card, .cs-inv{ padding:24px 18px 20px; }
+    .cs-paid{ top:84px; right:18px; }
+  }
+
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap masthead">
     <a class="wordmark" href="#top" aria-label="SJE Capital Limited home">
@@ -625,261 +743,181 @@
       <span class="name" style="position:absolute;left:-9999px;">SJE Capital, Accountancy and Bookkeeping</span>
     </a>
     <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#pricing">Pricing</a>
-      <a href="/blog">Blog</a>
-      <a href="/resources">Resources</a>
-      <a class="nav-cta" href="#contact">Get a quote</a>
+      <a href="/#results">Client results</a>
+      <a href="/resources">Free calculators</a>
+      <a href="/blog">Articles</a>
+      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <div class="hero">
-    <div class="wrap">
-      <div>
-        <p class="hero-kicker">Bookkeepers for UK limited companies turning over £100k+</p>
-        <h1>Keep more of your profit. Never miss a tax deadline.</h1>
-        <p class="lede">An ICB Certified Bookkeeper and Xero Certified Advisor who handles your books, tax, payroll and director pay, for a fixed monthly fee from £500. You work with me directly, not a junior.</p>
-        <div class="actions">
-          <a class="btn" href="#contact">Get your fixed-price quote within 1 working day</a>
-          <a class="text-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>or book a free 15-minute call</a>
-        </div>
-        <div class="founder-line">
-          <img src="/img/spencer-elbert-2026.webp" width="56" height="56" alt="Spencer Elbert, founder of SJE Capital" decoding="async">
-          <p><b>Spencer Elbert</b>, founder. The person you speak to is the one doing your books.</p>
-        </div>
-      </div>
-      <div class="hero-side">
-          <div class="mini-calc" id="mini-calc">
-            <p class="mc-kicker">Quick check</p>
-            <label for="mc-profit" class="mc-label">Your company&rsquo;s yearly profit before paying you</label>
-            <div class="mc-row"><span class="mc-pound">£</span><input id="mc-profit" type="text" inputmode="numeric" value="80,000" autocomplete="off"></div>
-            <div class="mc-result"><p class="mc-lead">You could take home</p><p class="mc-big"><b id="mc-year">£0.00</b> a year</p><p class="mc-sub"><b id="mc-month">£0.00</b> a month, as a £12,570 salary plus dividends</p></div>
-            <details class="mc-work"><summary>Show the working</summary><div id="mc-work"></div></details>
-            <a class="mc-link" id="mc-link" href="/take-home-calculator">Tailor it in the full calculator &rarr;</a>
+  <section class="ih" id="quote">
+    <span id="contact" class="anchor"></span><span id="pricing" class="anchor"></span><span id="services" class="anchor"></span>
+    <div class="wrap ih-grid">
+      <div class="ih-copy">
+        <h1>Here’s my invoice. Before we’ve even spoken.</h1>
+        <p class="ih-lead">Accounts, tax and payroll for limited companies turning over £100k+.</p>
+        <p class="ih-sub">I’m Spencer, a bookkeeper who shows his workings, starting with my price. Answer three questions and your quote fills in.</p>
+        <div class="ih-q" data-q="emp">
+          <p class="ih-qt" id="q-emp">1. People on your payroll, including directors</p>
+          <div class="ih-opts" role="group" aria-labelledby="q-emp">
+            <button type="button" data-v="1" aria-pressed="false">1 to 3</button>
+            <button type="button" data-v="2" aria-pressed="false">4 to 10</button>
+            <button type="button" data-v="3" aria-pressed="false">11 to 25</button>
+            <button type="button" data-v="4" aria-pressed="false">More than 25</button>
           </div>
+        </div>
+        <div class="ih-q" data-q="need">
+          <p class="ih-qt" id="q-need">2. What you want beyond the essentials</p>
+          <div class="ih-opts" role="group" aria-labelledby="q-need">
+            <button type="button" data-v="1" aria-pressed="false">Just the essentials</button>
+            <button type="button" data-v="2" aria-pressed="false">Management accounts and tax planning</button>
+            <button type="button" data-v="3" aria-pressed="false">A finance partner</button>
+          </div>
+        </div>
+        <div class="ih-q" data-q="turn">
+          <p class="ih-qt" id="q-turn">3. Annual turnover</p>
+          <div class="ih-opts" role="group" aria-labelledby="q-turn">
+            <button type="button" data-v="1" aria-pressed="false">Under £250,000</button>
+            <button type="button" data-v="2" aria-pressed="false">£250,000 to £1 million</button>
+            <button type="button" data-v="3" aria-pressed="false">Over £1 million</button>
+          </div>
+        </div>
+        <label class="ih-qt" for="ih-co">Your company name <span class="ih-opt">(optional)</span></label>
+        <input id="ih-co" type="text" placeholder="Your Company Ltd" autocomplete="organization">
+        <div class="ih-trust">
+          <b>ICB Certified · Xero Certified Advisor · HMRC recognised agent</b>
+          <span>Over 8 years in finance. You deal with me, every time.</span>
+        </div>
+      </div>
+
+      <div class="inv-card" aria-live="polite">
+        <div class="inv-top">
+          <span class="inv-mark">SJE CAPITAL</span>
+          <div class="inv-ttl"><span>INVOICE</span><small>Preview: what you’d receive each month</small></div>
+        </div>
+        <div class="inv-bill">
+          <div><small>Bill to</small><b id="iv-co">Your Company Ltd</b></div>
+          <div class="r"><small id="iv-planlbl">Example plan</small><b id="iv-plan">Scale</b></div>
+        </div>
+        <div class="inv-billing">
+          <button type="button" id="iv-m" aria-pressed="true">Monthly</button>
+          <button type="button" id="iv-a" aria-pressed="false">Annual</button>
+          <span>Annual saves 15%</span>
+        </div>
+        <table class="inv-t">
+          <thead><tr><th scope="col">Description <span>(tap a line)</span></th><th scope="col">Amount</th></tr></thead>
+          <tbody id="iv-lines"></tbody>
+          <tfoot>
+            <tr><th scope="row">Monthly fee<small id="iv-feew">billed monthly</small></th><td id="iv-fee">£900.00</td></tr>
+            <tr><th scope="row">Surprise extras</th><td>£0.00</td></tr>
+            <tr class="inv-total"><th scope="row">Total each month<small id="iv-totw">£900.00 + £0.00 = £900.00</small></th><td id="iv-tot">from £900.00</td></tr>
+            <tr class="inv-vat"><th scope="row">VAT<small id="iv-vatw"></small></th><td id="iv-vat">£0.00</td></tr>
+          </tfoot>
+        </table>
+        <p class="inv-why"><b id="iv-whyl">Example:</b> <span id="iv-why"></span> <span id="iv-note"></span></p>
+        <p class="inv-promise"><b>Not happy in your first 30 days? Your next month is free.</b><br>For limited companies with £100k+ turnover. Not for sole traders.</p>
+
+        <form class="inv-form" id="home-form" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="quote">
+          <input type="hidden" name="plan" id="f-plan" value="">
+          <input type="hidden" name="price" id="f-price" value="">
+          <input type="hidden" name="billing" id="f-billing" value="">
+          <input type="hidden" name="payroll" id="f-payroll" value="">
+          <input type="hidden" name="support" id="f-support" value="">
+          <input type="hidden" name="turnover" id="f-turnover" value="">
+          <input type="hidden" name="company" id="f-company" value="">
+          <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
+          <button type="button" class="inv-go" id="iv-open">Send me this as my fixed quote</button>
+          <p class="inv-nudge" id="iv-nudge" hidden>Answer the 3 questions first, so the quote is for your company.</p>
+          <div class="inv-fields" id="iv-fields" hidden>
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <button type="submit" class="inv-go">Send</button>
+            <p class="inv-small">I’ll email your fixed quote, with the working behind it, within 1 working day. Your details are used only to answer your enquiry. See my <a href="/privacy">privacy notice</a>.</p>
+          </div>
+        </form>
+        <a class="inv-talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book 15 minutes with me</a>
+        <p class="inv-foot">SJE Capital Limited · Registered in England and Wales · Company no. 15837169</p>
       </div>
     </div>
-  </div>
+  </section>
 
-  <div class="credentials" aria-label="Credentials">
+  <section class="cs" id="results">
     <div class="wrap">
-      <div class="cred cred-figure"><b>200+</b><span>businesses supported across the UK</span></div>
-      <div class="cred"><img class="icb" src="/img/icb.webp" width="87" height="96" alt="Institute of Certified Bookkeepers crest"><div><b>ICB Certified</b><span>Institute of Certified Bookkeepers, licence 24492</span></div></div>
-      <div class="cred"><img src="/img/xero.webp" width="96" height="96" alt="Xero logo"><div><b>Xero Certified Advisor</b><span>Cloud accounting in Xero</span></div></div>
-      <div class="cred"><img src="/img/cima.webp" width="233" height="96" alt="CIMA logo"><div><b>CIMA Dip MA</b><span>Diploma in Management Accounting</span></div></div>
-    </div>
-  </div>
-
-  <section class="flow">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>How it works</h2>
-        <p class="section-intro">From the day you switch to us, here is what happens, and what you no longer have to think about.</p>
+      <h2>What a client got for their invoice</h2>
+      <p class="cs-intro">A real company, the problem they came with, and what I did.</p>
+      <div class="cs-row">
+        <div class="cs-inv">
+          <span class="cs-paid" aria-hidden="true">PAID</span>
+          <div class="inv-top">
+            <span class="inv-mark">SJE CAPITAL</span>
+            <div class="inv-ttl"><span>INVOICE</span><small>Client: new limited company</small></div>
+          </div>
+          <div class="cs-bill"><small>Bill to</small><b>Greenhill Foot Care Ltd</b></div>
+          <p class="cs-prob"><b>The problem:</b> a new company director with questions about tax, invoicing, PAYE and how to run the books.</p>
+          <table class="inv-t cs-t">
+            <thead><tr><th scope="col">Description</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><td>Set up the limited company and its records</td><td>Done ✓</td></tr>
+              <tr><td>Explained tax, invoicing and PAYE in plain English</td><td>Done ✓</td></tr>
+              <tr><td>Set up PAYE payroll for the company</td><td>Done ✓</td></tr>
+              <tr><td>Set up his Self Assessment</td><td>Done ✓</td></tr>
+              <tr><td>Set up the invoicing flow for the company</td><td>Done ✓</td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row" colspan="2"><b>The result:</b> payroll, Self Assessment and invoicing all set up and running.</th></tr></tfoot>
+          </table>
+        </div>
+        <figure class="cs-quote">
+          <span class="cs-k">WHAT MICHAEL SAID</span>
+          <blockquote>“SJE Capital has been amazing with helping me start my limited company. They explained everything thoroughly and answered all my questions.”</blockquote>
+          <figcaption>Michael · Director · Greenhill Foot Care Ltd</figcaption>
+          <p>A director who now understands his payroll, tax return and invoicing, not just receives them.</p>
+        </figure>
       </div>
-      <ol class="steps">
-        <li><span class="num">01</span><h3>Switch</h3><p>We handle the handover with your previous accountant and HMRC. Most switches take two to four weeks, and no deadline is missed.</p></li>
-        <li><span class="num">02</span><h3>Monthly books</h3><p>Your bank feeds come into Xero and we reconcile every transaction each month, chasing anything missing.</p></li>
-        <li><span class="num">03</span><h3>Reports and returns</h3><p>A short monthly summary for you, and every VAT return, payroll submission and set of accounts filed on time.</p></li>
-        <li><span class="num">04</span><h3>Planning</h3><p>Salary, dividends and pension contributions planned around your numbers, so you keep more of what you earn.</p></li>
+    </div>
+  </section>
+
+  <section class="d90">
+    <div class="wrap">
+      <h2>What I do in your first 90 days</h2>
+      <p class="cs-intro">You pay the invoice. Here is exactly what happens next.</p>
+      <ol class="d90-grid">
+        <li><span>Week 1</span><h3>The switch</h3><p>I contact your old accountant and get authority from HMRC to act for you. You don’t chase anyone.</p></li>
+        <li><span>Weeks 2 to 4</span><h3>Your books, sorted</h3><p>Xero set up or tidied, bank feeds connected, and every deadline for the year in one calendar.</p></li>
+        <li><span>Month 2</span><h3>Your first review</h3><p>A one-off call, on every plan: profit, cash and what you owe, explained line by line.</p></li>
+        <li><span>Month 3</span><h3>Your first tax plan</h3><p>A one-off plan, on every plan: your next tax bills forecast with the working, and the salary and dividend mix that keeps more in your pocket.</p></li>
       </ol>
     </div>
   </section>
 
-  <section id="pricing">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Simple, transparent pricing</h2>
-        <p class="section-intro">Choose the plan that fits your business. Every plan includes HMRC compliance and fixed fees. No hourly billing, no surprises.</p>
-      </div>
-      <div class="billing-toggle">
-        <div class="switch" role="group" aria-label="Billing period">
-          <button type="button" id="bill-monthly" aria-pressed="true" onclick="setBilling('monthly')">Monthly</button>
-          <button type="button" id="bill-annual" aria-pressed="false" onclick="setBilling('annual')">Annual</button>
-        </div>
-        <span class="note">Save 15% with annual billing (12-month agreement)</span>
-      </div>
-      <div class="plans">
-        <div class="plan">
-          <h3>Startup</h3>
-          <p class="for">For companies with straightforward needs</p>
-          <p class="price"><small>from </small>£<span data-monthly="500" data-annual="425">500</span><small>/month</small></p>
-          <p class="annual-note" data-note></p>
-          <ul>
-            <li>Monthly bookkeeping</li>
-            <li>VAT returns</li>
-            <li>CIS returns (construction companies)</li>
-            <li>Basic payroll (up to 3 employees)</li>
-            <li>Annual accounts and Corporation Tax return</li>
-            <li>Director's Self Assessment return</li>
-            <li>Yearly confirmation statement filing</li>
-            <li>Xero accounting set-up</li>
-            <li>Email support</li>
-          </ul>
-          <a class="btn ghost" href="#contact">Get started</a>
-        </div>
-        <div class="plan popular">
-          <p class="flag">Most popular</p>
-          <h3>Scale</h3>
-          <p class="for">For growing businesses</p>
-          <p class="price"><small>from </small>£<span data-monthly="900" data-annual="765">900</span><small>/month</small></p>
-          <p class="annual-note" data-note></p>
-          <ul>
-            <li>Everything in Startup, plus:</li>
-            <li>Payroll for up to 10 employees</li>
-            <li>Management accounts</li>
-            <li>Quarterly business reviews</li>
-            <li>Tax planning advice</li>
-            <li>Email and phone support</li>
-          </ul>
-          <a class="btn" href="#contact">Get started</a>
-        </div>
-        <div class="plan">
-          <h3>Thrive</h3>
-          <p class="for">For established companies</p>
-          <p class="price"><small>from </small>£<span data-monthly="1,500" data-annual="1,275">1,500</span><small>/month</small></p>
-          <p class="annual-note" data-note></p>
-          <ul>
-            <li>Everything in Scale, plus:</li>
-            <li>Payroll for up to 25 employees</li>
-            <li>CFO advisory services</li>
-            <li>Monthly strategic reviews</li>
-            <li>Advanced tax planning</li>
-            <li>Custom financial reporting</li>
-            <li>Business growth consulting</li>
-          </ul>
-          <a class="btn ghost" href="#contact">Get started</a>
-        </div>
-      </div>
-      <div class="picker" id="picker">
-        <div class="pk-head"><p class="pk-title">Not sure which plan fits? Find yours in 3 quick questions.</p><p class="pk-intro">Your payroll, the support you want and your turnover decide the plan. Companies with turnover over £250,000 start on Scale.</p></div>
-        <fieldset class="pk-q"><legend>How many people will be on your payroll, including directors?</legend>
-          <label><input type="radio" name="pk-emp" value="1">1 to 3</label><label><input type="radio" name="pk-emp" value="2">4 to 10</label><label><input type="radio" name="pk-emp" value="3">11 to 25</label><label><input type="radio" name="pk-emp" value="4">More than 25</label>
-        </fieldset>
-        <fieldset class="pk-q"><legend>What do you want from us beyond the essentials?</legend>
-          <label><input type="radio" name="pk-need" value="1">Just the essentials: books, returns and payroll, done right and on time</label>
-          <label><input type="radio" name="pk-need" value="2">Monthly management accounts and tax planning</label>
-          <label><input type="radio" name="pk-need" value="3">A finance partner: CFO-level advice and monthly reviews</label>
-        </fieldset>
-        <fieldset class="pk-q"><legend>Your company&rsquo;s annual turnover</legend>
-          <label><input type="radio" name="pk-turn" value="1">Under £250,000</label><label><input type="radio" name="pk-turn" value="2">£250,000 to £1 million</label><label><input type="radio" name="pk-turn" value="3">Over £1 million</label>
-        </fieldset>
-        <div class="pk-result" id="pk-result" hidden aria-live="polite"></div>
-      </div>
-      <p class="vat-note">Prices are starting points, not ceilings: your exact fixed monthly fee depends on the size of your company and is confirmed in your quote. All prices are exclusive of VAT. See what drives the price in our guide to <a href="/blog/accountant-cost-growing-limited-company">accountancy fees for a limited company</a>.</p>
-    </div>
-  </section>
-
-  <section class="proof">
-    <div class="wrap">
-      <div class="proof-grid">
-        <figure class="quote">
-          <p class="proof-kicker">What clients say</p>
-          <blockquote>SJE Capital has been amazing with helping me start my limited company. They explained everything thoroughly and answered all my questions regarding tax, invoicing, PAYE and accounting. Many thanks!</blockquote>
-          <figcaption><span class="q-rule"></span><span><b>Michael</b>, Director, Greenhill Foot Care Ltd</span></figcaption>
-        </figure>
+  <section class="me" id="about">
+    <div class="wrap me-grid">
+      <img src="/img/spencer-elbert-2026.webp" width="520" height="520" alt="Spencer Elbert, founder of SJE Capital" loading="lazy">
+      <div>
+        <h2>Signed at the bottom by the person who does the work.</h2>
+        <p class="me-q">I’ve worked in finance for over 8 years. I set up SJE Capital for directors who want to understand their numbers, not just receive them. You’ll deal with me, every time.</p>
+        <p class="me-sig">Spencer Elbert</p>
+        <p class="me-cred">ICB Certified · Xero Certified Advisor · CIMA Dip MA · HMRC recognised agent</p>
       </div>
     </div>
   </section>
 
-  <section id="about">
-    <div class="wrap about-grid">
-      <div class="about-photo">
-        <figure class="portrait">
-          <img src="/img/spencer-elbert-2026.webp" width="520" height="520" alt="Spencer Elbert, founder of SJE Capital" loading="lazy">
-          <figcaption>Spencer, founder of SJE Capital</figcaption>
-        </figure>
+  <section class="pr">
+    <div class="wrap pr-grid">
+      <div>
+        <span class="cs-k">MY PROMISE</span>
+        <h2>Not happy in your first 30 days? Your next month is free.</h2>
+        <p>And nothing is ever added to your fixed fee without your written OK first. Paying monthly? Cancel any time with 30 days’ notice.</p>
       </div>
       <div>
-        <h2>Who looks after your company</h2>
-        <p class="section-intro">I'm Spencer Elbert, and I run SJE Capital. I have worked in finance for over 8 years, and I am ICB Certified, a Xero Certified Advisor and hold the CIMA Diploma in Management Accounting.</p>
-        <p>Your books are kept up to date in Xero every month, so your figures are ready when you need to make a decision and ready for HMRC when a return is due. Automation handles the repetitive work, and I check every number myself before anything is filed.</p>
-        <p>You deal directly with me: one point of contact who knows your business, your numbers and your deadlines.</p>
-        <div style="margin-top:30px;"><a class="btn" href="#contact">Book a free consultation</a>
-          <div class="figures figures-row" aria-label="Practice figures">
-          <div><b>200+</b><span>businesses supported across the UK</span></div>
-          <div><b>8+ years</b><span>professional experience</span></div>
-          <div><b>24hr</b><span>typical response time</span></div>
-        </div>
-          <p class="listed">Find SJE Capital on the <a href="https://www.xero.com/uk/advisors/e9534436-555f-4234-8bc3-03fb45e500c2/" target="_blank" rel="noopener noreferrer">Xero Advisor Directory</a>.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>What we take off your plate</h2>
-        <p class="section-intro">From basic bookkeeping to strategic financial planning, we cover everything your business needs to stay financially healthy and compliant. Already have an accountant? <a href="/switching-accountants">See how switching works</a>; we handle the handover.</p>
-      </div>
-      <div class="ledger">
-        <div class="ledger-row">
-          <h3>Bookkeeping and accounting</h3>
-          <div>
-            <p>Complete bookkeeping including transaction recording, bank reconciliation and financial reporting.</p>
-            <a class="row-link" href="/xero-bookkeeping">How our Xero bookkeeping works <span class="arr">&rarr;</span></a>
-          </div>
-          <ul>
-            <li>Daily transaction processing</li>
-            <li>Bank reconciliation</li>
-            <li>Monthly financial reports</li>
-            <li>VAT preparation</li>
-          </ul>
-        </div>
-        <div class="ledger-row">
-          <h3>Tax preparation and filing</h3>
-          <p>Corporation Tax, VAT, CIS and the directors' own Self Assessment returns, prepared and filed on time with HMRC.</p>
-          <ul>
-            <li>Directors' Self Assessment</li>
-            <li>Corporation Tax</li>
-            <li>VAT returns</li>
-            <li>CIS returns for construction companies</li>
-            <li>Tax planning advice</li>
-          </ul>
-        </div>
-        <div class="ledger-row">
-          <h3>Payroll management</h3>
-          <p>Complete payroll processing including PAYE, National Insurance and pension contributions.</p>
-          <ul>
-            <li>Monthly payroll processing</li>
-            <li>PAYE submissions</li>
-            <li>Pension auto-enrolment</li>
-            <li>Employee records</li>
-          </ul>
-        </div>
-        <div class="ledger-row">
-          <h3>Business advisory</h3>
-          <p>Strategic financial advice to help your business grow and optimise cash flow management.</p>
-          <ul>
-            <li>Cash flow forecasting</li>
-            <li>Business planning</li>
-            <li>Financial analysis</li>
-            <li>Growth strategies</li>
-          </ul>
-        </div>
-        <div class="ledger-row">
-          <h3>Management reporting</h3>
-          <p>Detailed financial reports and KPI dashboards to help you make informed business decisions.</p>
-          <ul>
-            <li>Monthly P&amp;L statements</li>
-            <li>Balance sheets</li>
-            <li>Cash flow reports</li>
-            <li>Custom dashboards</li>
-          </ul>
-        </div>
-        <div class="ledger-row">
-          <h3>System setup and training</h3>
-          <p>Help setting up accounting software and training your team on best financial practices.</p>
-          <ul>
-            <li>Software implementation</li>
-            <li>Staff training</li>
-            <li>Process optimisation</li>
-            <li>Ongoing support</li>
-          </ul>
-        </div>
+        <p><b>A good fit:</b> limited companies turning over £100k+ that want to understand their numbers.<br><b>Not a fit:</b> sole traders, or anyone after the cheapest year-end accounts only.</p>
+        <a class="pr-btn" href="#quote">Get my fixed quote in 30 seconds</a>
+        <a class="pr-talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book 15 minutes with me</a>
       </div>
     </div>
   </section>
@@ -892,7 +930,7 @@
       </div>
       <div class="faq-list">
         <details class="info"><summary><span>Can I switch accountant part-way through the year?</span></summary><p class="hint">Yes. You do not need to wait for your year end. We contact your previous accountant and HMRC for you, and make sure no deadline is missed during the handover. <a href="/switching-accountants">How switching works</a>.</p></details>
-        <details class="info"><summary><span>What is included in the fixed fee?</span></summary><p class="hint">Every plan includes monthly bookkeeping, VAT returns, payroll, your annual accounts and your own Self Assessment return. Larger plans add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="#pricing">See the plans</a>.</p></details>
+        <details class="info"><summary><span>What is included in the fixed fee?</span></summary><p class="hint">Every plan includes monthly bookkeeping, VAT returns, payroll, your annual accounts and a Self Assessment return for every director. Larger plans add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="#quote">See the plans</a>.</p></details>
         <details class="info"><summary><span>Do I need to use Xero?</span></summary><p class="hint">We run our clients' books in Xero. If you use spreadsheets or other software, we move you across as part of taking you on. <a href="/xero-bookkeeping">Xero bookkeeping explained</a>.</p></details>
         <details class="info"><summary><span>How quickly can you start?</span></summary><p class="hint">Straight away. Most switches are complete within two to four weeks, mostly spent waiting for HMRC's authorisation codes to arrive in the post.</p></details>
         <details class="info"><summary><span>Do you work with sole traders?</span></summary><p class="hint">We work only with limited companies and their directors. If you are a sole trader thinking about setting up a company, we can help you check whether it is right for you.</p></details>
@@ -900,118 +938,21 @@
     </div>
   </section>
 
-  <section id="contact" class="contact">
+  <section class="hp-calc">
     <div class="wrap">
-      <div class="contact-grid">
-        <div>
-          <h2>Get your free consultation</h2>
-          <p class="section-intro">Tell us a little about your company and we will come back within one working day with a fixed quote, or a time to talk. No obligation, no hourly clock running.</p>
-          <ul class="objections">
-            <li><b>Switching is easy.</b> I handle the handover with your current accountant and HMRC. Most switches take two to four weeks.</li>
-            <li><b>No surprise bills.</b> One fixed monthly fee, agreed before we start.</li>
-            <li><b>No juniors.</b> The person you speak to is the one doing your books.</li>
-          </ul>
-          <dl>
-            <div id="booking-row">
-              <dt>Prefer to talk first?</dt>
-              <dd><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a free 15-minute call</a></dd>
-            </div>
-            <div>
-              <dt>Prefer email?</dt>
-              <dd><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a></dd>
-            </div>
-            <div>
-              <dt>Hours</dt>
-              <dd>Monday–Friday, 9am–6pm</dd>
-            </div>
-          </dl>
-        </div>
-        <form class="enquiry" id="home-form" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="quote">
-          <input type="hidden" name="plan" id="f-plan" value="">
-          <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
-          <div class="step1">
-            <p class="step-label">Step 1 of 2: your company</p>
-          <div class="f-row">
-            <label for="f-need">What do you need help with?</label>
-            <select id="f-need" name="need" required>
-              <option value="" disabled selected>Choose one</option>
-              <option>Setting up a new limited company</option>
-              <option>Switching from my current accountant</option>
-              <option>Bookkeeping and year-end accounts</option>
-              <option>Payroll and paying myself</option>
-              <option>VAT</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="f-row">
-            <label for="f-turnover">Your company's annual turnover</label>
-            <select id="f-turnover" name="turnover" required>
-              <option value="" disabled selected>Choose one</option>
-              <option>Not trading yet</option>
-              <option>Under £100,000</option>
-              <option>£100,000 to £250,000</option>
-              <option>£250,000 to £1 million</option>
-              <option>Over £1 million</option>
-            </select>
-            <details class="info"><summary><span>What is turnover?</span></summary><p class="hint">Your company's total sales for a year, before any costs are taken off. A rough figure is fine.</p></details>
-          </div>
-          <div class="f-row">
-            <label for="f-company">Company name <span class="opt">(or "not formed yet")</span></label>
-            <input id="f-company" name="company" type="text" autocomplete="organization">
-          </div>
-            <div class="step-actions"><button type="button" class="btn" id="home-to-step2">Next: where to send your quote</button></div>
-          </div>
-          <div class="step2">
-            <p class="step-label">Step 2 of 2: where to send it</p>
-          <div class="f-row">
-            <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="f-row">
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="f-row">
-            <label for="f-msg">Anything else we should know? <span class="opt">(optional)</span></label>
-            <textarea id="f-msg" name="message" rows="4"></textarea>
-          </div>
-            <div class="step-actions"><button type="submit" class="btn">Send my enquiry</button><button type="button" class="back" id="home-to-step1">Back</button></div>
-          </div>
-          <p class="f-note">We reply within one working day. Your details are used only to answer your enquiry. See our <a href="/privacy">privacy notice</a>.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <section id="tools" class="tools">
-    <div class="wrap">
-      <h2>Not ready to talk yet? Try our free tools</h2>
-      <p class="section-intro">Every calculator is worked to the penny with the full calculation shown, and every guide is checked against HMRC.</p>
-      <div class="tools-grid">
-        <div>
-          <h3>Free calculators</h3>
-          <ul>
-            <li><a href="/take-home-calculator">Director take-home calculator <span>salary vs dividends</span></a></li>
-            <li><a href="/dividend-tax-calculator">Dividend tax calculator <span>2026/27 rates</span></a></li>
-            <li><a href="/first-year-deadlines-calculator">First-year deadlines <span>for new companies</span></a></li>
-          </ul>
-          <a class="more" href="/resources">All 14 calculators <span class="arr">&rarr;</span></a>
-        </div>
-        <div>
-          <h3>Latest guides</h3>
-          <ul>
-            <li><a href="/blog/self-assessment-company-directors">Director Self Assessment: what to declare by 31 January <span>Self Assessment</span></a></li>
-            <li><a href="/blog/christmas-party-gifts-tax-free">Christmas parties and gifts: what is tax-free <span>Benefits</span></a></li>
-            <li><a href="/blog/mileage-rate-55p-company-directors">The 55p mileage rate: what directors can claim <span>Expenses</span></a></li>
-          </ul>
-          <a class="more" href="/blog">All guides <span class="arr">&rarr;</span></a>
-        </div>
+      <h2>See the workings for yourself</h2>
+      <p class="cs-intro">14 free calculators, every step shown, each checked against HMRC.</p>
+      <div class="calc-grid">
+        <a href="/take-home-calculator">Director take-home <span>→</span></a>
+        <a href="/self-assessment-calculator">Self Assessment tax <span>→</span></a>
+        <a href="/dividend-tax-calculator">Dividend tax <span>→</span></a>
+        <a href="/resources">All 14 calculators <span>→</span></a>
       </div>
     </div>
   </section>
 
 </main>
+
 
 <footer>
   <div class="wrap">
@@ -1022,215 +963,97 @@
 </footer>
 
 <script>
-  function setBilling(mode){
-    var monthly = mode === 'monthly';
-    document.getElementById('bill-monthly').setAttribute('aria-pressed', monthly);
-    document.getElementById('bill-annual').setAttribute('aria-pressed', !monthly);
-    document.querySelectorAll('.plan').forEach(function(plan){
-      var span = plan.querySelector('.price span');
-      var note = plan.querySelector('[data-note]');
-      if (!span || !note) return;
-      span.textContent = monthly ? span.dataset.monthly : span.dataset.annual;
-      if (monthly){
-        note.textContent = '';
+/* Invoice homepage: three answers pick the plan (turnover over £250,000 means Scale at least); every figure is shown with its working */
+(function(){
+  var card=document.querySelector('.inv-card'); if(!card) return;
+  var VAT_REGISTERED=false; /* switch to true once HMRC confirms SJE Capital's VAT registration */
+  var P={1:{n:'Startup',m:500,a:425,emp:3},2:{n:'Scale',m:900,a:765,emp:10},3:{n:'Thrive',m:1500,a:1275,emp:25}};
+  var LBL={emp:['1 to 3','4 to 10','11 to 25','More than 25'],need:['Just the essentials','Management accounts and tax planning','A finance partner'],turn:['Under £250,000','£250,000 to £1 million','Over £1 million']};
+  var s={emp:1,need:1,turn:2,annual:false,ans:{},open:-1};
+  var $=function(id){return document.getElementById(id);};
+  /* pence-exact money: all sums are worked in whole pence */
+  var money=function(p){ return '£'+(p/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}); };
+  function all(){ return !!(s.ans.emp&&s.ans.need&&s.ans.turn); }
+  function render(){
+    var plan=Math.max(Math.min(s.emp,3), s.need, s.turn>=2?2:1), p=P[plan], big=s.emp===4;
+    var raw=[
+      ['Bookkeeping in Xero','Your transactions recorded every month, so you always know where the company stands.'],
+      ['VAT and CIS returns','Every VAT and CIS return prepared, checked and filed on time. You approve, I submit.'],
+      ['Payroll up to '+p.emp+' people','Payslips and real-time submissions to HMRC, every pay day.'],
+      ['Accounts and CT600','Your year-end accounts and Corporation Tax return, with the tax bill worked out line by line months before it is due.'],
+      ['Tax returns for every director','Each director’s own Self Assessment, with salary and dividends planned so you keep more.']
+    ];
+    if(plan>=2){ raw.push(['Management accounts','Monthly profit, cash and balance sheet, explained on a call.']); raw.push(['Tax planning','Your salary, dividends and pension contributions planned each year, with the working.']); }
+    if(plan>=3) raw.push(['CFO advice, monthly','A monthly review of your numbers and decisions: hiring, pricing, cash and growth.']);
+    var tb=$('iv-lines'); tb.innerHTML='';
+    raw.forEach(function(r,i){
+      var tr=document.createElement('tr'), td=document.createElement('td'), b=document.createElement('button');
+      b.type='button'; b.className='inv-ln'; b.textContent=r[0]; b.setAttribute('aria-expanded', s.open===i);
+      b.onclick=function(){ s.open = s.open===i ? -1 : i; render(); };
+      td.appendChild(b);
+      if(s.open===i){ var d=document.createElement('span'); d.className='inv-desc'; d.textContent=r[1]; td.appendChild(d); }
+      var v=document.createElement('td'); v.textContent='Included';
+      tr.appendChild(td); tr.appendChild(v); tb.appendChild(tr);
+    });
+    var pricePence=(s.annual?p.a:p.m)*100, monthlyPence=p.m*100, vatPence=Math.round(pricePence*20/100);
+    $('iv-plan').textContent=p.n; $('iv-planlbl').textContent=all()?'Plan':'Example plan';
+    $('iv-co').textContent=$('ih-co').value.trim()||'Your Company Ltd';
+    $('iv-m').setAttribute('aria-pressed',!s.annual); $('iv-a').setAttribute('aria-pressed',s.annual);
+    if(big){
+      $('iv-fee').textContent='Quote'; $('iv-feew').textContent='priced for your exact size';
+      $('iv-tot').textContent='Quote'; $('iv-totw').textContent='priced for your exact size';
+      $('iv-vat').textContent='Quote'; $('iv-vatw').textContent='added to your quote';
+    } else {
+      $('iv-fee').textContent=money(pricePence);
+      $('iv-feew').textContent=s.annual? money(monthlyPence)+' × 85% = '+money(pricePence)+', billed annually' : 'billed monthly';
+      $('iv-tot').textContent='from '+money(pricePence);
+      $('iv-totw').textContent=money(pricePence)+' + £0.00 = '+money(pricePence);
+      if(VAT_REGISTERED){
+        $('iv-vat').textContent=money(pricePence+vatPence);
+        $('iv-vatw').textContent=money(pricePence)+' + '+money(vatPence)+' ('+money(pricePence)+' × 20%). VAT-registered companies can usually reclaim it';
+        card.querySelector('.inv-vat th').firstChild.nodeValue='With VAT at 20%';
       } else {
-        var full = parseFloat(span.dataset.monthly.replace(/,/g, '')), annual = parseFloat(span.dataset.annual.replace(/,/g, '')), yearly = annual * 12;
-        note.textContent = '(£' + full.toLocaleString('en-GB') + ' × 85% = £' + annual.toLocaleString('en-GB') + ' a month; £' + annual.toLocaleString('en-GB') + ' × 12 = £' + yearly.toLocaleString('en-GB') + ' billed annually, on a 12-month agreement)';
+        $('iv-vat').textContent='£0.00';
+        $('iv-vatw').textContent='Not charged yet: my VAT registration with HMRC is in progress. Once registered, VAT at 20% is added ('+money(pricePence)+' × 20% = '+money(vatPence)+'), which VAT-registered companies can usually reclaim';
       }
-    });
-  }
-
-  (function(){
-    var h = document.getElementById('in-h'), r = document.getElementById('in-r');
-    if (!h) return;
-    var PLAN_YEAR = 5100;
-    function n(e){ return Math.max(0, +String(e.value).replace(/[^\d.]/g,'') || 0); }
-    function fmtP(x){ return (x<0?'\u2212':'')+'£'+Math.round(Math.abs(x)).toLocaleString('en-GB'); }
-    function upd(){
-      var hours = Math.min(n(h), 80), rate = Math.min(n(r), 10000);
-      var yearHours = hours * 52, value = yearHours * rate, net = value - PLAN_YEAR;
-      document.getElementById('res-hours').textContent = yearHours.toLocaleString('en-GB') + ' hours';
-      document.getElementById('res-value').textContent = fmtP(value);
-      document.getElementById('res-net').textContent = fmtP(net);
-      document.getElementById('home-work').textContent = 'How we worked it out: '+hours+' hours \u00d7 52 weeks = '+yearHours.toLocaleString('en-GB')+' hours a year; \u00d7 '+fmtP(rate)+' an hour = '+fmtP(value)+'; less the '+fmtP(PLAN_YEAR)+' plan = '+fmtP(net)+'.';
     }
-    h.addEventListener('input', upd);
-    r.addEventListener('input', upd);
-    upd();
-  })();
-</script>
-
-<script>
-(function(){
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  // Scroll-triggered reveals with a small stagger between siblings
-  var els = document.querySelectorAll('.ledger-row, .plan, .figures > div, .cred, section h2, .section-intro, .promises li, .contact-grid > *');
-  els.forEach(function(el){ el.classList.add('pre-reveal'); });
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (!en.isIntersecting) return;
-      var el = en.target;
-      var sibs = Array.prototype.filter.call(el.parentElement.children, function(c){
-        return c.classList.contains('pre-reveal');
+    var why;
+    if(s.emp===4) why='more than 25 people on payroll, so I will price your exact size.';
+    else if(plan===Math.min(s.emp,3) && plan>1 && plan>s.need) why=p.n+' covers payroll for up to '+p.emp+' people.';
+    else if(plan===s.need && plan>1) why= plan===3 ? 'you want a finance partner with monthly reviews.' : 'you want monthly management accounts and tax planning.';
+    else if(plan===2) why='turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
+    else why='up to 3 people, the essentials, and turnover under £250,000.';
+    if(!all()) why='these are example figures. Answer the 3 questions to see your own plan and price.';
+    $('iv-whyl').textContent=all()?'Why this plan:':'Example:'; $('iv-why').textContent=why;
+    $('iv-note').textContent= big ? '' : (s.annual?'Annual is a 12-month agreement. ':'Monthly: cancel any time with 30 days’ notice. ')+'Your exact fee depends on your size and is confirmed in writing.';
+    /* what the quote request sends */
+    $('f-plan').value=p.n+(big?' (more than 25 on payroll)':'');
+    $('f-price').value= big ? 'Quote' : money(pricePence)+(s.annual?' a month, billed annually':' a month');
+    $('f-billing').value=s.annual?'Annual':'Monthly';
+    $('f-payroll').value=LBL.emp[s.emp-1]; $('f-support').value=LBL.need[s.need-1]; $('f-turnover').value=LBL.turn[s.turn-1];
+    $('f-company').value=$('ih-co').value.trim();
+  }
+  document.querySelectorAll('.ih-q').forEach(function(q){
+    var key=q.getAttribute('data-q');
+    q.querySelectorAll('button').forEach(function(b){
+      b.addEventListener('click',function(){
+        s[key]=+b.getAttribute('data-v'); s.ans[key]=true;
+        q.querySelectorAll('button').forEach(function(o){ o.setAttribute('aria-pressed', o===b); });
+        $('iv-nudge').hidden=true; render();
       });
-      var idx = sibs.indexOf(el);
-      el.style.transitionDelay = Math.min(Math.max(idx,0) * 70, 420) + 'ms';
-      el.classList.add('revealed');
-      io.unobserve(el);
     });
-  }, { threshold: 0.15 });
-  els.forEach(function(el){ io.observe(el); });
-
-  // Count-up on the practice figures
-  var cio = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (!en.isIntersecting) return;
-      cio.unobserve(en.target);
-      var el = en.target, m = el.textContent.match(/^(\d+)(.*)$/);
-      if (!m) return;
-      var target = parseInt(m[1], 10), suffix = m[2], t0 = null;
-      function step(ts){
-        if (!t0) t0 = ts;
-        var p = Math.min((ts - t0) / 1200, 1);
-        p = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.round(target * p) + suffix;
-        if (p < 1) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    });
-  }, { threshold: 0.6 });
-  document.querySelectorAll('.about-grid .figures b').forEach(function(el){ cio.observe(el); });
-})();
-</script>
-<script>
-(function(){
-  document.querySelectorAll('.enquiry select').forEach(function(sel){
-    var wrap=document.createElement('div'); wrap.className='bs'; sel.parentNode.insertBefore(wrap,sel); wrap.appendChild(sel);
-    var btn=document.createElement('button'); btn.type='button'; btn.className='bs-btn'; btn.setAttribute('aria-haspopup','listbox'); btn.setAttribute('aria-expanded','false');
-    if(sel.id){ var lab=document.querySelector('label[for="'+sel.id+'"]'); if(lab){ lab.addEventListener('click',function(e){ e.preventDefault(); btn.focus(); }); } }
-    var list=document.createElement('div'); list.className='bs-list'; list.hidden=true; list.setAttribute('role','listbox');
-    wrap.appendChild(btn); wrap.appendChild(list);
-    function label(){ var o=sel.options[sel.selectedIndex]; btn.textContent=o?o.textContent:''; btn.classList.toggle('placeholder', !o || o.disabled); }
-    function build(){ list.innerHTML=''; Array.prototype.forEach.call(sel.options,function(o,i){ if(o.disabled) return; var b=document.createElement('button'); b.type='button'; b.setAttribute('role','option'); b.textContent=o.textContent; if(i===sel.selectedIndex) b.className='sel';
-      b.addEventListener('click',function(){ sel.selectedIndex=i; sel.dispatchEvent(new Event('change')); label(); close(); btn.focus(); }); list.appendChild(b); }); }
-    function open(){ build(); list.hidden=false; wrap.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
-    function close(){ list.hidden=true; wrap.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
-    btn.addEventListener('click',function(){ list.hidden?open():close(); });
-    btn.addEventListener('keydown',function(e){ if(e.key==='ArrowDown'||e.key==='ArrowUp'){ e.preventDefault(); var n=sel.selectedIndex, step=e.key==='ArrowDown'?1:-1; do{ n+=step; }while(sel.options[n]&&sel.options[n].disabled); if(sel.options[n]){ sel.selectedIndex=n; label(); if(!list.hidden) build(); } } if(e.key==='Escape') close(); });
-    document.addEventListener('click',function(e){ if(!wrap.contains(e.target)) close(); });
-    sel.addEventListener('invalid',function(){ btn.focus(); open(); });
-    label();
   });
-})();
-</script>
-
-<script>/* sje-motion */
-(function(){
-  var reduce=false; try{ reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
-  // Typing: wait for a short pause before recalculating (real keystrokes only; programmatic input is untouched)
-  var timer=null;
-  document.addEventListener('input',function(e){ var el=e.target;
-    if(!e.isTrusted||!el||el.tagName!=='INPUT'||!el.closest||!el.closest('.calc-input')) return;
-    e.stopImmediatePropagation(); clearTimeout(timer);
-    timer=setTimeout(function(){ el.dispatchEvent(new Event('input',{bubbles:true})); },120); },true);
-  if(reduce) return;
-  // Results: brief highlight when a headline figure changes
-  if('MutationObserver' in window){ document.querySelectorAll('.headline-diff b, .big, #next-in').forEach(function(el){ var last=el.textContent;
-    new MutationObserver(function(){ if(el.textContent===last) return; last=el.textContent; el.classList.remove('sje-flash'); void el.offsetWidth; el.classList.add('sje-flash'); }).observe(el,{childList:true,characterData:true,subtree:true}); }); }
-  // Scroll: sections below the fold fade up once as they come into view
-  if(!('IntersectionObserver' in window)) return;
-  var io=new IntersectionObserver(function(entries){ entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); },{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('main > section, .res-group, .tools, .article-body > h2, .article-body > table, .article-body > figure, .faq, .author-box, .thanks-more').forEach(function(el){
-    if(el.getBoundingClientRect().top>window.innerHeight){ el.classList.add('sje-reveal'); io.observe(el); } });
-})();
-</script>
-<div class="mobile-cta" role="complementary" aria-label="Book a call">
-  <a class="mc-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a free 15-minute call</a>
-  <a class="mc-link" href="#contact">Get a quote</a>
-</div>
-<script>
-(function(){
-  // Bottom bar on phones: appears once the hero button has scrolled away, hides again while the enquiry form is on screen
-  var bar=document.querySelector('.mobile-cta'), hero=document.querySelector('.hero .actions'), form=document.getElementById('contact');
-  if(!bar||!hero||!('IntersectionObserver' in window)) return;
-  bar.classList.add('js-wait');
-  var heroVis=true, formVis=false;
-  function upd(){ bar.classList.toggle('show', !heroVis && !formVis); }
-  new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.target===hero) heroVis=e.isIntersecting||e.boundingClientRect.top>0; else formVis=e.isIntersecting; }); upd(); }).observe(hero);
-  if(form){ new IntersectionObserver(function(es){ formVis=es[0].isIntersecting; upd(); }).observe(form); }
+  $('ih-co').addEventListener('input',render);
+  $('iv-m').addEventListener('click',function(){ s.annual=false; render(); });
+  $('iv-a').addEventListener('click',function(){ s.annual=true; render(); });
+  $('iv-open').addEventListener('click',function(){
+    if(!all()){ $('iv-nudge').hidden=false; if(window.matchMedia('(max-width:900px)').matches){ var q=document.querySelector('.ih-q'); if(q) q.scrollIntoView({behavior:'smooth',block:'start'}); } return; }
+    $('iv-open').hidden=true; $('iv-fields').hidden=false; $('f-name').focus();
+  });
+  render();
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00529846a08f42db871a69a17e005ffd"}'></script><!-- End Cloudflare Web Analytics -->
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var form=document.getElementById('home-form'); if(!form) return;
-  var next=document.getElementById('home-to-step2'), back=document.getElementById('home-to-step1'), s1=form.querySelectorAll('.step1 [required]');
-  next.addEventListener('click',function(){
-    for(var i=0;i<s1.length;i++){ if(!s1[i].checkValidity()){ var bad=s1[i]; setTimeout(function(){ bad.reportValidity(); },0); return; } }
-    form.classList.add('on-step2'); document.getElementById('f-name').focus();
-  });
-  back.addEventListener('click',function(){ form.classList.remove('on-step2'); var n=document.getElementById('f-need'); (n.parentNode.querySelector('.bs-btn')||n).focus(); });
-})();
-</script>
-<script>
-/* hero quick check: same rules as the take-home calculator's default (England, £12,570 salary, no Employment Allowance) */
-(function(){
-  var el=document.getElementById('mc-profit'); if(!el) return;
-  var PT=12570, UEL=50270, ST=5000, PA=12570, UK=[37700,125140,Infinity], UKR=[0.2,0.4,0.45], DV=[0.1075,0.3575,0.3935];
-  function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
-  function f(n){ return '£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}); }
-  function pa(ani){ return ani<=100000?PA:Math.max(0,r2(PA-(ani-100000)/2)); }
-  function band(amount,pos,rates){ var t=0,rem=amount,p=pos; for(var i=0;i<UK.length;i++){ var amt=Math.min(rem,Math.max(0,UK[i]-p)); if(amt>0) t=r2(t+r2(amt*rates[i])); p+=amt; rem-=amt; if(rem<=0) break; } return t; }
-  function ct(p){ p=r2(p); if(p<=0) return 0; if(p<=50000) return r2(p*0.19); if(p>=250000) return r2(p*0.25); return r2(p*0.25-(250000-p)*0.015); }
-  function erNI(s){ return r2(Math.max(0,(s-ST)*0.15)); }
-  function calc(profit){
-    var sal=12570;
-    if(sal+erNI(sal)>profit+1e-9){ sal=r2(profit<=ST?profit:(profit+ST*0.15)/1.15); while(sal>0&&sal+erNI(sal)>profit+1e-9) sal=r2(sal-0.01); }
-    var er=erNI(sal), tp=Math.max(0,profit-sal-er), c=ct(tp), div=Math.max(0,tp-c);
-    var ani=sal+div, allow=pa(ani), nd=Math.max(0,sal-allow), paLeft=Math.max(0,allow-sal);
-    var it=band(nd,0,UKR), dtx=Math.max(0,div-paLeft), al=Math.min(500,dtx), dt=band(dtx-al,nd+al,DV);
-    var ee=r2(Math.max(0,Math.min(sal,UEL)-PT)*0.08)+r2(Math.max(0,sal-UEL)*0.02);
-    var take=r2(sal+div-it-ee-dt);
-    return {sal:sal,er:er,tp:tp,ct:c,div:div,it:it,ee:ee,dt:dt,take:take};
-  }
-  function run(){
-    var p=Math.min(10000000,Math.max(0,+String(el.value).replace(/[^\d.]/g,'')||0)), r=calc(p), m=r2(r.take/12);
-    document.getElementById('mc-year').textContent=f(r.take); document.getElementById('mc-month').textContent=f(m);
-    document.getElementById('mc-link').href='/take-home-calculator?profit='+Math.round(p);
-    document.getElementById('mc-work').innerHTML='<p>Profit '+f(p)+' &minus; salary '+f(r.sal)+' &minus; employer National Insurance '+f(r.er)+' = '+f(r.tp)+' taxable profit.</p>'
-      +'<p>Corporation Tax on '+f(r.tp)+' = '+f(r.ct)+', leaving '+f(r.tp)+' &minus; '+f(r.ct)+' = '+f(r.div)+' to pay as dividends.</p>'
-      +'<p>Your tax: Income Tax '+f(r.it)+', employee National Insurance '+f(r.ee)+', dividend tax '+f(r.dt)+'.</p>'
-      +'<p>Take-home: '+f(r.sal)+' + '+f(r.div)+' &minus; '+f(r.it)+' &minus; '+f(r.ee)+' &minus; '+f(r.dt)+' = '+f(r.take)+', and '+f(r.take)+' &divide; 12 = '+f(m)+' a month.</p>';
-  }
-  el.addEventListener('input',function(){ var v=String(el.value).replace(/[^\d]/g,''); el.value=v?(+v).toLocaleString('en-GB'):''; run(); });
-  run();
-  window.__miniCalc=calc;
-})();
-</script>
-<script>
-/* "Which plan fits me?": payroll size, level of support and turnover pick the plan (turnover over £250,000 means Scale at least) */
-(function(){
-  var box=document.getElementById('picker'); if(!box) return;
-  var PLANS={1:{n:'Startup',p:500,emp:3},2:{n:'Scale',p:900,emp:10},3:{n:'Thrive',p:1500,emp:25}};
-  function val(n){ var e=box.querySelector('input[name="'+n+'"]:checked'); return e?+e.value:0; }
-  function f(n){ return '£'+n.toLocaleString('en-GB'); }
-  box.addEventListener('change',function(){
-    var emp=val('pk-emp'), need=val('pk-need'), turn=val('pk-turn'), out=document.getElementById('pk-result');
-    if(!emp||!need||!turn){ out.hidden=true; return; }
-    var byEmp=Math.min(emp,3), byTurn=turn>=2?2:1, plan=Math.max(byEmp,need,byTurn), P=PLANS[plan], why=[];
-    if(emp===4) why.push('Thrive covers payroll for up to 25 people. With more than 25, we will quote for your exact size.');
-    else if(byEmp>=need) why.push(P.n+' covers payroll for up to '+P.emp+' people'+(byEmp>1?', which you need':'')+'.');
-    if(need>byEmp||(need===plan&&need>1)) why.push(need===2?'Scale is the first plan with monthly management accounts and tax planning.':need===3?'Thrive is the plan with CFO-level advice and monthly reviews.':'');
-    if(byTurn===2&&byEmp<2&&need<2) why=['With turnover over £250,000 there is more to keep on top of each month, so Scale is the starting point: it adds monthly management accounts and tax planning.'];
-    var price=turn===3?'With turnover over £1 million, expect a fee above the starting price; your quote confirms it.':turn===2?'Your fixed fee is confirmed in your quote, based on the size of your company.':'';
-    out.innerHTML='<p class="pk-plan">Our suggestion: '+P.n+', from '+f(P.p)+' a month</p><p>'+why.filter(Boolean).join(' ')+(price?' '+price:'')+'</p><a class="btn" href="#contact" id="pk-go">Get my quote for '+P.n+'</a>';
-    out.hidden=false;
-    var hid=document.getElementById('f-plan'); if(hid) hid.value=P.n+(emp===4?' (more than 25 on payroll)':'');
-  });
-})();
-</script>
 <script src="/consent.js" defer></script>
 </body>
 </html>

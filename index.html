@@ -659,6 +659,14 @@
   .inv-total th, .inv-total td{ border-top:2px solid var(--ink); padding-top:10px !important; }
   .inv-total th{ font-size:1.125rem; font-weight:600 !important; } .inv-total td{ font-size:1.25rem; font-weight:600; }
   .inv-vat th, .inv-vat td{ font-size:.875rem; color:var(--ink-soft); }
+  details.workings.inv-wk{ border:1px solid var(--rule); background:var(--paper-hi); font-size:.875rem; }
+  .inv-wk summary{ cursor:pointer; padding:10px 14px; font-weight:600; list-style:none; }
+  .inv-wk summary::-webkit-details-marker{ display:none; }
+  .inv-wk summary::before{ content:"+"; display:inline-block; width:16px; color:var(--leaf); font-weight:700; }
+  details[open].inv-wk summary::before{ content:"\2212"; }
+  .inv-wk .inner{ padding:0 14px 12px; margin:0; line-height:1.5; }
+  .inv-wk dt{ font-weight:600; margin-top:8px; }
+  .inv-wk dd{ margin:2px 0 0; color:var(--ink-soft); }
   .inv-why{ font-size:.8125rem; line-height:1.5; color:var(--ink-soft); } .inv-why b{ color:var(--ink); }
   .inv-promise{ font-size:.875rem; line-height:1.5; background:#EAF2EC; padding:10px 12px; }
   .inv-go{ width:100%; padding:14px; font:inherit; font-size:1.0625rem; font-weight:600; background:var(--ink); color:#fff; border:0; cursor:pointer; }
@@ -715,7 +723,8 @@
   .pr-btn:hover{ background:#fff; color:var(--leaf-deep); }
   .pr-talk{ color:#9FD8B7; font-size:1rem; } .pr-talk:hover{ color:#fff; }
 
-  .hp-calc{ padding:56px 0 64px; }
+  .hp-calc{ padding:24px 0 64px; }
+  main .faq-home{ background:var(--paper); border-top:0; border-bottom:0; padding:64px 0 32px; }
   .calc-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px; }
   .calc-grid a{ background:var(--paper-hi); border:1px solid var(--rule); padding:20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
   .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
@@ -814,13 +823,22 @@
           <thead><tr><th scope="col">Description <span>(tap a line)</span></th><th scope="col">Amount</th></tr></thead>
           <tbody id="iv-lines"></tbody>
           <tfoot>
-            <tr><th scope="row">Monthly fee<small id="iv-feew">billed monthly</small></th><td id="iv-fee">£900.00</td></tr>
+            <tr><th scope="row">Monthly fee</th><td id="iv-fee">£900.00</td></tr>
             <tr><th scope="row">Surprise extras</th><td>£0.00</td></tr>
-            <tr class="inv-total"><th scope="row">Total each month<small id="iv-totw">£900.00 + £0.00 = £900.00</small></th><td id="iv-tot">from £900.00</td></tr>
-            <tr class="inv-vat"><th scope="row">VAT<small id="iv-vatw"></small></th><td id="iv-vat">£0.00</td></tr>
+            <tr class="inv-total"><th scope="row">Total each month</th><td id="iv-tot">from £900.00</td></tr>
+            <tr class="inv-vat"><th scope="row" id="iv-vatl">VAT, not charged yet</th><td id="iv-vat">£0.00</td></tr>
           </tfoot>
         </table>
-        <p class="inv-why"><b id="iv-whyl">Example:</b> <span id="iv-why"></span> <span id="iv-note"></span></p>
+        <p class="inv-why"><b id="iv-whyl">Example:</b> <span id="iv-why"></span></p>
+        <details class="workings inv-wk">
+          <summary>Show the workings</summary>
+          <dl class="inner">
+            <dt>Monthly fee</dt><dd id="iv-feew">billed monthly</dd>
+            <dt>Total each month</dt><dd id="iv-totw">£900.00 + £0.00 = £900.00</dd>
+            <dt>VAT</dt><dd id="iv-vatw"></dd>
+            <dt>Terms</dt><dd id="iv-note"></dd>
+          </dl>
+        </details>
         <p class="inv-promise"><b>Not happy in your first 30 days? Your next month is free.</b><br>For limited companies with £100k+ turnover. Not for sole traders.</p>
 
         <form class="inv-form" id="home-form" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
@@ -900,7 +918,7 @@
 
   <section class="me" id="about">
     <div class="wrap me-grid">
-      <img src="/img/spencer-elbert-2026.webp" width="520" height="520" alt="Spencer Elbert, founder of SJE Capital" loading="lazy">
+      <img src="/img/spencer-elbert-portrait.webp" width="520" height="520" alt="Spencer Elbert, founder of SJE Capital" loading="lazy">
       <div>
         <h2>Signed at the bottom by the person who does the work.</h2>
         <p class="me-q">I’ve worked in finance for over 8 years. I set up SJE Capital for directors who want to understand their numbers, not just receive them. You’ll deal with me, every time.</p>
@@ -1020,16 +1038,16 @@
       $('iv-vat').textContent='Quote'; $('iv-vatw').textContent='added to your quote';
     } else {
       $('iv-fee').textContent=money(pricePence);
-      $('iv-feew').textContent=s.annual? money(monthlyPence)+' × 85% = '+money(pricePence)+', billed annually' : 'billed monthly';
+      $('iv-feew').textContent=s.annual? money(monthlyPence)+' × 85% = '+money(pricePence)+' a month, billed annually' : p.n+' plan, '+money(pricePence)+' billed monthly';
       $('iv-tot').textContent='from '+money(pricePence);
       $('iv-totw').textContent=money(pricePence)+' + £0.00 = '+money(pricePence);
       if(VAT_REGISTERED){
         $('iv-vat').textContent=money(pricePence+vatPence);
         $('iv-vatw').textContent=money(pricePence)+' + '+money(vatPence)+' ('+money(pricePence)+' × 20%). VAT-registered companies can usually reclaim it';
-        card.querySelector('.inv-vat th').firstChild.nodeValue='With VAT at 20%';
+        $('iv-vatl').textContent='With VAT at 20%';
       } else {
         $('iv-vat').textContent='£0.00';
-        $('iv-vatw').textContent='Not charged yet: my VAT registration is in progress. Once registered: '+money(pricePence)+' × 20% = '+money(vatPence)+', usually reclaimable';
+        $('iv-vatw').textContent='Not charged yet, because my VAT registration with HMRC is in progress. Once registered: '+money(pricePence)+' × 20% = '+money(vatPence)+', which VAT-registered companies can usually reclaim.';
       }
     }
     var why;
@@ -1038,7 +1056,7 @@
     else if(plan===s.need && plan>1) why= plan===3 ? 'you want a finance partner with monthly reviews.' : 'you want monthly management accounts and tax planning.';
     else if(plan===2) why='turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
     else why='up to 3 people, the essentials, and turnover under £250,000.';
-    if(!all()) why='example figures until you answer the 3 questions.';
+    if(!all()) why='figures for a typical company until you answer the 3 questions.';
     $('iv-whyl').textContent=all()?'Why this plan:':'Example:'; $('iv-why').textContent=why;
     $('iv-note').textContent= big ? '' : (s.annual?'Annual is a 12-month agreement. ':'Monthly: cancel any time with 30 days’ notice. ')+'Your exact fee depends on your size and is confirmed in writing.';
     /* what the quote request sends */

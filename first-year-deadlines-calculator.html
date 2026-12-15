@@ -655,7 +655,7 @@
       inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!=='') inp.value=inp.defaultValue; });
       pop.addEventListener('mousedown',function(e){ e.preventDefault(); });
       pop.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
-        if(b.dataset.nav){ view.setMonth(view.getMonth()+ +b.dataset.nav); build(); return; }
+        if(b.dataset.nav){ e.stopPropagation(); view.setMonth(view.getMonth()+ +b.dataset.nav); build(); return; }
         if(b.dataset.today){ var t=new Date(); setVal(d(t.getFullYear(),t.getMonth(),t.getDate())); close(); return; }
         if(b.dataset.clear){ inp.value=''; inp.dispatchEvent(new Event('change')); close(); return; }
         if(b.dataset.d){ var p=b.dataset.d.split('/'); setVal(d(+p[2],+p[1]-1,+p[0])); close(); } });

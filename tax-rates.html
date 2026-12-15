@@ -99,7 +99,7 @@
     .article{ gap:32px; }
     footer .wrap{ flex-direction:column; gap:6px; }
   }
-  .reviewed{ font-size:.85rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-top:8px; }
+  .reviewed, .page-head .reviewed{ font-size:.9rem; line-height:1.5; color:var(--ink-soft); margin-top:8px; max-width:none; }
   footer a{ color:#CBDACD; }
   footer a:hover{ color:#fff; }
 /* sje-motion */
@@ -127,12 +127,18 @@
   @media print{ .sje-reveal{ opacity:1 !important; transform:none !important; } }
   /* compact phone header: logo and quote button on one row, links beneath */
   @media (max-width:760px){
-    .masthead{ display:grid; grid-template-columns:repeat(5, auto); justify-content:space-between; align-items:center; gap:12px 8px; padding-top:12px; padding-bottom:12px; }
+    .masthead{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; align-items:center; gap:12px 8px; padding-top:12px; padding-bottom:12px; }
     .masthead nav{ display:contents; }
-    .masthead .wordmark{ grid-column:1 / 4; grid-row:1; justify-content:flex-start; }
-    .masthead .wordmark img{ width:168px; height:auto; }
-    .masthead .nav-cta{ grid-column:4 / 6; grid-row:1; justify-self:end; flex:none; margin-top:0; padding:9px 14px 10px; font-size:.9rem; }
-    .masthead nav a:not(.nav-cta){ grid-row:2; font-size:.88rem; padding:2px 0; }
+    .masthead .wordmark{ grid-column:1 / 3; grid-row:1; justify-content:flex-start; }
+    .masthead .wordmark img{ width:150px; height:auto; }
+    .masthead .nav-cta{ grid-column:3 / 4; grid-row:1; justify-self:end; flex:none; margin-top:0; padding:8px 12px 9px; font-size:.85rem; white-space:nowrap; }
+    .masthead nav a:not(.nav-cta){ grid-row:2; font-size:.88rem; padding:2px 0; white-space:nowrap; }
+  }
+  @media (max-width:380px){
+    .masthead{ padding-left:16px; padding-right:16px; gap:10px 6px; }
+    .masthead .wordmark img{ width:132px; }
+    .masthead .nav-cta{ font-size:.8rem; padding:8px 10px 9px; }
+    .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
 </style>
 
@@ -168,7 +174,7 @@
  "@type": "WebPage",
  "name": "UK tax rates 2026/27",
  "url": "https://www.sjecapital.co.uk/tax-rates",
- "dateModified": "2026-10-28T18:00:00+00:00",
+ "dateModified": "2026-12-15T12:00:00+00:00",
  "inLanguage": "en-GB",
  "author": {
   "@type": "Person",
@@ -231,12 +237,12 @@
 <main>
   <div class="wrap page-head">
     <h1>UK tax rates 2026/27</h1>
-    <p class="reviewed">Last reviewed 28 October 2026, after the Autumn Budget, against HMRC and GOV.UK by Spencer Elbert, ICB Certified, Xero Certified Advisor, CIMA Dip MA</p>
+    <p class="reviewed">Last reviewed 15 December 2026 against HMRC and GOV.UK by Spencer Elbert, ICB Certified, Xero Certified Advisor, CIMA Dip MA.</p>
     <p>The headline rates and thresholds for the tax year 6 April 2026 to 5 April 2027, in plain English. England, Wales and Northern Ireland; Scotland sets its own Income Tax bands.</p>
   </div>
 
   <div class="wrap dates">
-    <p class="disclaimer">Every figure on this page is taken from HMRC guidance on GOV.UK (linked at the bottom) and was checked against it on 28 October 2026, with the Autumn Budget 2026 changes shown at the bottom of the page. Rates change at Budgets and your position depends on your circumstances, so treat this as a reference, not advice. If in doubt, ask us. Note: dividend rates rose by 2 percentage points from 6 April 2026, so older guides showing 8.75% and 33.75% are out of date.</p>
+    <p class="disclaimer">Every figure on this page is taken from HMRC guidance on GOV.UK (linked at the bottom) and was checked against it on 15 December 2026, with the changes announced at the Autumn Budget on 28 October 2026 shown at the bottom of the page. Rates change at Budgets and your position depends on your circumstances, so treat this as a reference, not advice. If in doubt, ask us. Note: dividend rates rose by 2 percentage points from 6 April 2026, so older guides showing 8.75% and 33.75% are out of date.</p>
 
     <div class="date-block">
       <h2>Income Tax</h2>

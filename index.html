@@ -505,17 +505,18 @@
   .vat-note{ margin-top:18px; font-size:.88rem; color:var(--ink-soft); text-align:center; }
   /* compact phone header: logo and quote button on one row, links beneath */
   @media (max-width:760px){
-    .masthead{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; align-items:center; gap:12px 8px; padding-top:12px; padding-bottom:12px; }
-    .masthead nav{ display:contents; }
-    .masthead .wordmark{ grid-column:1 / 3; grid-row:1; justify-content:flex-start; }
+    .masthead{ display:block; position:relative; padding-top:12px; padding-bottom:12px; }
+    .masthead .wordmark{ display:flex; justify-content:flex-start; }
     .masthead .wordmark img{ width:150px; height:auto; }
-    .masthead .nav-cta{ grid-column:3 / 4; grid-row:1; justify-self:end; flex:none; margin-top:0; padding:8px 12px 9px; font-size:.85rem; white-space:nowrap; }
-    .masthead nav a:not(.nav-cta){ grid-row:2; font-size:.88rem; padding:2px 0; white-space:nowrap; }
+    .masthead nav{ display:flex; justify-content:center; flex-wrap:nowrap; gap:0 20px; width:100%; margin-top:12px; }
+    .masthead .nav-cta{ position:absolute; top:19px; right:24px; height:36px; display:flex; align-items:center; margin:0; padding:0 12px; font-size:.85rem; white-space:nowrap; flex:none; }
+    .masthead nav a:not(.nav-cta){ font-size:.88rem; padding:2px 0; white-space:nowrap; }
   }
   @media (max-width:380px){
-    .masthead{ padding-left:16px; padding-right:16px; gap:10px 6px; }
+    .masthead{ padding-left:16px; padding-right:16px; }
     .masthead .wordmark img{ width:132px; }
-    .masthead .nav-cta{ font-size:.8rem; padding:8px 10px 9px; }
+    .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
+    .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
   .step-label{ font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#9FD8B7; margin-bottom:12px; }
@@ -747,6 +748,16 @@
   .calc-grid span{ position:absolute; right:18px; top:50%; transform:translateY(-50%); color:var(--leaf); font-size:1.25rem; }
   .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
 
+  .mobile-cta{ display:none; }
+  @media (max-width:760px){
+    .mobile-cta{ display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; align-items:center; justify-content:space-between; gap:14px; background:var(--ink); padding:10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); box-shadow:0 -6px 18px rgba(20,56,43,.18); }
+    .mobile-cta .mc-btn{ flex:1; text-align:center; background:var(--paper-hi); color:var(--ink); padding:11px 12px; border-radius:3px; text-decoration:none; font-weight:600; font-size:.95rem; }
+    .mobile-cta .mc-link{ color:#CBDACD; font-size:.9rem; text-decoration:underline; white-space:nowrap; }
+    body{ padding-bottom:calc(72px + env(safe-area-inset-bottom, 0px)); }
+    .mobile-cta.js-wait{ transform:translateY(110%); visibility:hidden; transition:transform .25s ease, visibility 0s linear .25s; }
+    .mobile-cta.js-wait.show{ transform:none; visibility:visible; transition:transform .25s ease, visibility 0s; }
+  }
+  @media print{ .mobile-cta{ display:none !important; } }
   @media (min-width:901px){ .ih-copy{ position:sticky; top:24px; } }
   @media (max-width:900px){
     .ih{ padding:28px 0 48px; }
@@ -987,12 +998,12 @@
   <section class="hp-calc">
     <div class="wrap">
       <h2>See the workings for yourself</h2>
-      <p class="cs-intro">15 free calculators, every step shown, each checked against HMRC.</p>
+      <p class="cs-intro">16 free calculators, every step shown, each checked against HMRC.</p>
       <div class="calc-grid">
         <a href="/take-home-calculator"><b>Director take-home</b><small>Salary and dividends, worked out</small><span aria-hidden="true">→</span></a>
         <a href="/self-assessment-calculator"><b>Self Assessment tax</b><small>What you owe by 31 January</small><span aria-hidden="true">→</span></a>
         <a href="/vat-registration-calculator"><b>VAT registration</b><small>Are you over £90,000?</small><span aria-hidden="true">→</span></a>
-        <a href="/resources"><b>All 15 calculators</b><small>Every one, in one place</small><span aria-hidden="true">→</span></a>
+        <a href="/resources"><b>All 16 calculators</b><small>Every one, in one place</small><span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -1008,6 +1019,22 @@
   </div>
 </footer>
 
+<div class="mobile-cta" role="complementary" aria-label="Get a quote">
+  <a class="mc-btn" href="#quote">Get my fixed quote</a>
+  <a class="mc-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a call</a>
+</div>
+<script>
+(function(){
+  /* Bottom bar on phones: appears once you have scrolled past the invoice, hides again while the invoice or the promise section is on screen */
+  var bar=document.querySelector('.mobile-cta'), inv=document.querySelector('.ih .inv-card'), pr=document.querySelector('section.pr');
+  if(!bar||!inv||!('IntersectionObserver' in window)) return;
+  bar.classList.add('js-wait');
+  var invSeen=true, prSeen=false;
+  function upd(){ bar.classList.toggle('show', !invSeen && !prSeen); }
+  new IntersectionObserver(function(es){ var e=es[0]; invSeen=e.isIntersecting||e.boundingClientRect.top>0; upd(); }).observe(inv);
+  if(pr) new IntersectionObserver(function(es){ prSeen=es[0].isIntersecting; upd(); }).observe(pr);
+})();
+</script>
 <script>
 /* In-page links scroll smoothly without adding #top, #results etc. to the address; links from other pages land in the right place, then the address is tidied */
 (function(){

@@ -126,17 +126,18 @@
   @media print{ .sje-reveal{ opacity:1 !important; transform:none !important; } }
   /* compact phone header: logo and quote button on one row, links beneath */
   @media (max-width:760px){
-    .masthead{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; align-items:center; gap:12px 8px; padding-top:12px; padding-bottom:12px; }
-    .masthead nav{ display:contents; }
-    .masthead .wordmark{ grid-column:1 / 3; grid-row:1; justify-content:flex-start; }
+    .masthead{ display:block; position:relative; padding-top:12px; padding-bottom:12px; }
+    .masthead .wordmark{ display:flex; justify-content:flex-start; }
     .masthead .wordmark img{ width:150px; height:auto; }
-    .masthead .nav-cta{ grid-column:3 / 4; grid-row:1; justify-self:end; flex:none; margin-top:0; padding:8px 12px 9px; font-size:.85rem; white-space:nowrap; }
-    .masthead nav a:not(.nav-cta){ grid-row:2; font-size:.88rem; padding:2px 0; white-space:nowrap; }
+    .masthead nav{ display:flex; justify-content:center; flex-wrap:nowrap; gap:0 20px; width:100%; margin-top:12px; }
+    .masthead .nav-cta{ position:absolute; top:19px; right:24px; height:36px; display:flex; align-items:center; margin:0; padding:0 12px; font-size:.85rem; white-space:nowrap; flex:none; }
+    .masthead nav a:not(.nav-cta){ font-size:.88rem; padding:2px 0; white-space:nowrap; }
   }
   @media (max-width:380px){
-    .masthead{ padding-left:16px; padding-right:16px; gap:10px 6px; }
+    .masthead{ padding-left:16px; padding-right:16px; }
     .masthead .wordmark img{ width:132px; }
-    .masthead .nav-cta{ font-size:.8rem; padding:8px 10px 9px; }
+    .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
+    .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
 </style>
@@ -179,102 +180,108 @@
    {
     "@type": "ListItem",
     "position": 1,
+    "name": "Director's loan accounts: s455 tax and the 9-month rule",
+    "url": "https://www.sjecapital.co.uk/blog/directors-loan-account"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
     "name": "Year-end tax planning for directors before 5 April 2027",
     "url": "https://www.sjecapital.co.uk/blog/year-end-tax-planning-directors"
    },
    {
     "@type": "ListItem",
-    "position": 2,
+    "position": 3,
     "name": "Director Self Assessment: what to declare by 31 January",
     "url": "https://www.sjecapital.co.uk/blog/self-assessment-company-directors"
    },
    {
     "@type": "ListItem",
-    "position": 3,
+    "position": 4,
     "name": "Christmas parties and staff gifts: what is tax-free?",
     "url": "https://www.sjecapital.co.uk/blog/christmas-party-gifts-tax-free"
    },
    {
     "@type": "ListItem",
-    "position": 4,
+    "position": 5,
     "name": "The 55p mileage rate: what company directors can claim",
     "url": "https://www.sjecapital.co.uk/blog/mileage-rate-55p-company-directors"
    },
    {
     "@type": "ListItem",
-    "position": 5,
+    "position": 6,
     "name": "Is a company car worth it for a director in 2026/27?",
     "url": "https://www.sjecapital.co.uk/blog/is-a-company-car-worth-it-directors"
    },
    {
     "@type": "ListItem",
-    "position": 6,
+    "position": 7,
     "name": "What does it really cost to hire your first employee?",
     "url": "https://www.sjecapital.co.uk/blog/cost-of-hiring-first-employee"
    },
    {
     "@type": "ListItem",
-    "position": 7,
+    "position": 8,
     "name": "Corporation Tax marginal relief explained: why 26.5% is not what you pay",
     "url": "https://www.sjecapital.co.uk/blog/corporation-tax-marginal-relief-explained"
    },
    {
     "@type": "ListItem",
-    "position": 8,
+    "position": 9,
     "name": "Autumn Budget 2026: what it means for company directors",
     "url": "https://www.sjecapital.co.uk/blog/autumn-budget-2026-company-directors"
    },
    {
     "@type": "ListItem",
-    "position": 9,
+    "position": 10,
     "name": "Before the Budget: what company directors can do now",
     "url": "https://www.sjecapital.co.uk/blog/before-the-budget-2026-directors"
    },
    {
     "@type": "ListItem",
-    "position": 10,
-    "name": "How much does an accountant cost for a growing limited company?",
+    "position": 11,
+    "name": "How much does an accountant cost for a limited company?",
     "url": "https://www.sjecapital.co.uk/blog/accountant-cost-growing-limited-company"
    },
    {
     "@type": "ListItem",
-    "position": 11,
+    "position": 12,
     "name": "Payments on account for company directors: why your first January tax bill is so high",
     "url": "https://www.sjecapital.co.uk/blog/payments-on-account-directors"
    },
    {
     "@type": "ListItem",
-    "position": 12,
+    "position": 13,
     "name": "Should your company pay into your pension? Employer contributions explained",
     "url": "https://www.sjecapital.co.uk/blog/company-pension-contributions-directors"
    },
    {
     "@type": "ListItem",
-    "position": 13,
+    "position": 14,
     "name": "Just incorporated? Your first 90 days as a company director",
     "url": "https://www.sjecapital.co.uk/blog/first-90-days-company-director"
    },
    {
     "@type": "ListItem",
-    "position": 14,
+    "position": 15,
     "name": "Limited company expenses: what you can and cannot put through in 2026/27",
     "url": "https://www.sjecapital.co.uk/blog/limited-company-expenses-2026-27"
    },
    {
     "@type": "ListItem",
-    "position": 15,
+    "position": 16,
     "name": "Sole trader or limited company in 2026/27? The honest numbers, and they have changed",
     "url": "https://www.sjecapital.co.uk/blog/sole-trader-vs-limited-company-2026-27"
    },
    {
     "@type": "ListItem",
-    "position": 16,
+    "position": 17,
     "name": "Director salary and dividends 2026/27: the £12,570 answer, and when it is wrong",
     "url": "https://www.sjecapital.co.uk/blog/director-salary-dividends-2026-27"
    },
    {
     "@type": "ListItem",
-    "position": 17,
+    "position": 18,
     "name": "Do I need to register for VAT? The £90,000 question",
     "url": "https://www.sjecapital.co.uk/blog/do-i-need-to-register-for-vat"
    }
@@ -313,6 +320,12 @@
   </div>
 
   <div class="wrap posts">
+
+    <article>
+      <p class="date">Director's loans &middot; 22 December 2026</p>
+      <h2><a href="/blog/directors-loan-account">Director's loan accounts: s455 tax and the 9-month rule</a></h2>
+      <p>If you owe your company money: the 9-month deadline, s455 tax at 35.75%, benefit in kind over £10,000, and how to clear an overdrawn loan.</p>
+    </article>
 
     <article>
       <p class="date">Tax planning &middot; 15 December 2026</p>
@@ -370,8 +383,8 @@
 
     <article>
       <p class="date">Fees &middot; 13 October 2026</p>
-      <h2><a href="/blog/accountant-cost-growing-limited-company">How much does an accountant cost for a growing limited company?</a></h2>
-      <p>What drives accountancy fees, what a growing limited company needs, and exactly what our fixed monthly plans cost and include, with the sums shown.</p>
+      <h2><a href="/blog/accountant-cost-growing-limited-company">How much does an accountant cost for a limited company?</a></h2>
+      <p>What UK limited company accountants charge in 2026/27, what cheap packages leave out, a like-for-like comparison, and our fixed prices, with the sums.</p>
     </article>
 
     <article>

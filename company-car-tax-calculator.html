@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light">
 <title>Company car tax calculator for directors 2026/27</title>
 <meta property="og:title" content="Company car tax calculator for directors 2026/27">
-<meta property="og:description" content="Is a company car worth it? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.">
+<meta property="og:description" content="How much tax is a company car? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.">
 <meta property="og:url" content="https://www.sjecapital.co.uk/company-car-tax-calculator">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.sjecapital.co.uk/og-image.png">
@@ -17,7 +17,7 @@
 <link rel="canonical" href="https://www.sjecapital.co.uk/company-car-tax-calculator">
 <link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
 <meta property="og:site_name" content="SJE Capital">
-<meta name="description" content="Is a company car worth it? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.">
+<meta name="description" content="How much tax is a company car? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -75,6 +75,13 @@
   .timeline-wrap svg{ min-width:760px; width:100%; height:auto; display:block; }
   .timeline-note{ font-size:.875rem; color:var(--ink-soft); margin:-18px 0 40px; }
   .disclaimer{ max-width:78ch; font-size:.875rem; color:var(--ink-soft); border:1px solid var(--rule); border-left:3px solid var(--leaf); background:var(--paper-hi); padding:14px 18px; margin-bottom:34px; }
+  .car-explain{ padding:48px 0 56px; border-top:1px solid var(--rule); }
+  .car-explain h2{ font-size:1.8rem; margin-bottom:12px; }
+  .car-explain p, .car-explain li{ max-width:68ch; line-height:1.65; margin-bottom:12px; }
+  .car-explain ol{ padding-left:22px; margin:4px 0 18px; }
+  .car-ex{ background:var(--paper-hi); border:1px solid var(--rule); border-left:4px solid var(--leaf); padding:16px 20px; margin:6px 0 18px; max-width:68ch; }
+  .car-ex p{ margin-bottom:6px; } .car-ex-h{ font-weight:600; }
+  .car-src{ font-size:.875rem; color:var(--ink-soft); }
   .cta-band{ background:var(--ink); color:var(--paper-hi); padding:48px 0 54px; }
   .cta-band h2{ color:#fff; font-size:1.6rem; margin-bottom:8px; }
   .cta-band p{ color:#CBDACD; margin-bottom:22px; max-width:56ch; }
@@ -322,17 +329,18 @@
   @media print{ details.assume > ul{ display:block !important; } }
   /* compact phone header: logo and quote button on one row, links beneath */
   @media (max-width:760px){
-    .masthead{ display:grid; grid-template-columns:repeat(3, auto); justify-content:space-between; align-items:center; gap:12px 8px; padding-top:12px; padding-bottom:12px; }
-    .masthead nav{ display:contents; }
-    .masthead .wordmark{ grid-column:1 / 3; grid-row:1; justify-content:flex-start; }
+    .masthead{ display:block; position:relative; padding-top:12px; padding-bottom:12px; }
+    .masthead .wordmark{ display:flex; justify-content:flex-start; }
     .masthead .wordmark img{ width:150px; height:auto; }
-    .masthead .nav-cta{ grid-column:3 / 4; grid-row:1; justify-self:end; flex:none; margin-top:0; padding:8px 12px 9px; font-size:.85rem; white-space:nowrap; }
-    .masthead nav a:not(.nav-cta){ grid-row:2; font-size:.88rem; padding:2px 0; white-space:nowrap; }
+    .masthead nav{ display:flex; justify-content:center; flex-wrap:nowrap; gap:0 20px; width:100%; margin-top:12px; }
+    .masthead .nav-cta{ position:absolute; top:19px; right:24px; height:36px; display:flex; align-items:center; margin:0; padding:0 12px; font-size:.85rem; white-space:nowrap; flex:none; }
+    .masthead nav a:not(.nav-cta){ font-size:.88rem; padding:2px 0; white-space:nowrap; }
   }
   @media (max-width:380px){
-    .masthead{ padding-left:16px; padding-right:16px; gap:10px 6px; }
+    .masthead{ padding-left:16px; padding-right:16px; }
     .masthead .wordmark img{ width:132px; }
-    .masthead .nav-cta{ font-size:.8rem; padding:8px 10px 9px; }
+    .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
+    .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
 </style>
@@ -369,7 +377,7 @@
  "@type": "WebApplication",
  "name": "Company car tax calculator",
  "url": "https://www.sjecapital.co.uk/company-car-tax-calculator",
- "description": "Is a company car worth it? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.",
+ "description": "How much tax is a company car? See the 2026/27 benefit-in-kind tax and compare a company car with your own car plus mileage, worked to the penny.",
  "applicationCategory": "FinanceApplication",
  "operatingSystem": "Any (runs in the browser)",
  "isAccessibleForFree": true,
@@ -543,6 +551,26 @@
     </div>
   </div>
 </main>
+
+<section class="car-explain">
+  <div class="wrap">
+    <h2>How company car tax works</h2>
+    <p>A company car is a perk, so HMRC treats part of its value as extra pay, called a <strong>benefit in kind</strong>. You pay Income Tax on that amount every year, and the company pays National Insurance on it. Here is how the calculator works it out, in three steps.</p>
+    <ol>
+      <li><strong>Start with the list price.</strong> This is the car's price when new, including VAT and any extras, known as the P11D value. What the company actually paid, or the lease cost, does not matter.</li>
+      <li><strong>Multiply by the car's percentage.</strong> HMRC sets a percentage by fuel type and CO2 emissions. For 2026/27 it is 4% for a fully electric car and up to 37% for the most polluting petrol and diesel cars. The result is the taxable benefit.</li>
+      <li><strong>Apply the tax rates.</strong> You pay your Income Tax rate on the benefit, and the company pays Class 1A National Insurance at 15%.</li>
+    </ol>
+    <div class="car-ex">
+      <p class="car-ex-h">Example: a £45,000 electric car, for a higher rate taxpayer</p>
+      <p>Taxable benefit: £45,000 × 4% = £1,800 a year.</p>
+      <p>Your Income Tax: £1,800 × 40% = £720 a year, which is £720 ÷ 12 = £60 a month.</p>
+      <p>The company's National Insurance: £1,800 × 15% = £270 a year.</p>
+    </div>
+    <p>That is why electric cars are so popular as company cars. The same £45,000 price on a petrol car at 37% gives a taxable benefit of £45,000 × 37% = £16,650, and £16,650 × 40% = £6,660 of Income Tax a year. Use the calculator above for your own car, including whether it beats running your own car and claiming 55p a mile.</p>
+    <p class="car-src">Source: HMRC company car tax rates for 2026/27, linked in the calculator's sources above.</p>
+  </div>
+</section>
 
 <div class="cta-band">
   <div class="wrap">

@@ -240,5 +240,7 @@ footer a{display:inline-block;padding:4px 0}footer p+p{margin-top:12px}footer na
 @media (max-width:350px){.op{gap:6px}.hc p{font-size:.9375rem}.bt,.ln button{font-size:.9rem}.tot .num{font-size:1.45rem}.bar .num{font-size:1.25rem}.bar .btn{padding:10px 11px;font-size:.9375rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition:none!important}}
 @media print{.bar{display:none!important}}
+/* very large text: let rows wrap instead of running off the page */
+.it,.bt,.tot,.vt,.sum,.from,.cn dl div,.sl label{flex-wrap:wrap}.tot .num{margin-left:auto}.hd{flex-wrap:wrap}.white,.copy,.pad>*{min-width:0}.gop{grid-template-columns:repeat(auto-fit,minmax(5.6em,1fr))}.bar{flex-wrap:wrap}footer a,.copy dd,.copy dt{overflow-wrap:anywhere}.ln button span:last-child{flex:none}.ln button span:first-child{min-width:0;overflow-wrap:anywhere}
 .hp{position:absolute;left:-9999px}
 @media (min-width:961px){.ask{scroll-margin-top:480px}}

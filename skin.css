@@ -89,3 +89,7 @@ details.workings .wk,details.workings .wk div{border-color:var(--copy-rule)}
 @media (min-width:641px) and (max-width:1000px){.byline-author{position:relative}.byline-author .readtime{position:static}.byline-author .readtime::after{left:0;right:auto;width:min(100%,300px)}}
 /* same page edges as the homepage, so the logo and menu stay still between pages */
 @media (min-width:961px){.wrap{max-width:1248px}}
+/* very large text: wrap rather than run off the page */
+footer a{overflow-wrap:anywhere}.hd{flex-wrap:wrap}.sr-bar{flex-wrap:wrap}.sr-bar>*{min-width:0}
+@media (max-width:420px){.route dl dd{white-space:normal;overflow-wrap:anywhere}}
+h1,h2,h3{overflow-wrap:break-word}.thanks-grid>*,.next-steps li>*{min-width:0}.thanks-grid{overflow-wrap:anywhere}

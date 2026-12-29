@@ -384,6 +384,7 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
 </head>
 <body>
 
@@ -522,7 +523,7 @@
   </div>
 </main>
 
-<div class="cta-band">
+<div class="cta-band" role="region" aria-label="Next step">
   <div class="wrap">
     <h2>Taking on your first employee?</h2>
     <p>I can set up your payroll and pension, claim the Employment Allowance and work out the real cost for your company. Free initial conversation. See <a href="/blog/accountant-cost-growing-limited-company">what limited company accounts cost</a> with me.</p>
@@ -632,7 +633,7 @@
 <script src="/consent.js" defer></script>
 <script>/* menu */
 (function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
-m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+m.onclick=function(){set(!h.classList.contains('open'))};document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);m.focus()}});document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
 /* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
 (function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
 function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}

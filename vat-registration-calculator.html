@@ -402,6 +402,7 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
 </head>
 <body>
 
@@ -477,7 +478,7 @@
         <div class="inner" id="workings"></div>
       </details>
       <div class="check-hmrc">
-        <h3>Check it with HMRC</h3>
+        <h3 aria-level="2">Check it with HMRC</h3>
         <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>When to register: <a href="https://www.gov.uk/register-for-vat" target="_blank" rel="noopener noreferrer">Register for VAT</a></li>
@@ -491,7 +492,7 @@
   </div>
 </main>
 
-<div class="cta-band">
+<div class="cta-band" role="region" aria-label="Next step">
   <div class="wrap">
     <h2>Need to register for VAT?</h2>
     <p>I register growing limited companies for VAT, set up Making Tax Digital in Xero and file every return on time. Free initial conversation.</p>
@@ -696,7 +697,7 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 <script src="/sticky-result.js" data-target="h-total" data-label="Last 12 months:" defer></script>
 <script>/* menu */
 (function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
-m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+m.onclick=function(){set(!h.classList.contains('open'))};document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);m.focus()}});document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
 /* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
 (function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
 function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}

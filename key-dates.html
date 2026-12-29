@@ -222,6 +222,7 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
 </head>
 <body>
 
@@ -238,7 +239,7 @@
 
   <div class="wrap dates">
     <h2 style="font-size:1.4rem; margin-bottom:6px;">The year at a glance</h2>
-    <div class="timeline-wrap">
+    <div class="timeline-wrap" tabindex="0" role="region" aria-label="The year at a glance">
       <svg viewBox="0 0 1000 224" role="img" aria-label="Timeline of fixed UK tax deadlines through the year">
         <line x1="40" y1="120" x2="960" y2="120" stroke="#14382B" stroke-width="2.5"/>
         <line x1="40" y1="115" x2="40" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="117" y1="115" x2="117" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="193" y1="115" x2="193" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="270" y1="115" x2="270" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="347" y1="115" x2="347" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="423" y1="115" x2="423" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="500" y1="115" x2="500" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="577" y1="115" x2="577" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="653" y1="115" x2="653" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="730" y1="115" x2="730" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="807" y1="115" x2="807" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="883" y1="115" x2="883" y2="125" stroke="#C7D4C6" stroke-width="1"/><line x1="960" y1="115" x2="960" y2="125" stroke="#C7D4C6" stroke-width="1"/><text x="78" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">JAN</text><text x="155" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">FEB</text><text x="232" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">MAR</text><text x="308" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">APR</text><text x="385" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">MAY</text><text x="462" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">JUN</text><text x="538" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">JUL</text><text x="615" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">AUG</text><text x="692" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">SEP</text><text x="768" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">OCT</text><text x="845" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">NOV</text><text x="922" y="146" text-anchor="middle" font-size="11" letter-spacing="1" fill="#8AA394">DEC</text>
@@ -318,7 +319,7 @@
   </div>
 </main>
 
-<div class="cta-band">
+<div class="cta-band" role="region" aria-label="Next step">
   <div class="wrap">
     <h2>Rather never think about these again?</h2>
     <p>Every plan I offer includes deadline management. I track them, I file on time, you get on with your business.</p>
@@ -353,7 +354,7 @@
 <script src="/consent.js" defer></script>
 <script>/* menu */
 (function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
-m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+m.onclick=function(){set(!h.classList.contains('open'))};document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);m.focus()}});document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
 /* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
 (function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
 function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}

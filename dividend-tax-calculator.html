@@ -390,6 +390,7 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
 </head>
 <body>
 
@@ -527,7 +528,7 @@
         <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Total income<small>£12,570.00 salary + £37,700.00 dividends</small></span><span class="amt">£50,270.00</span></div><div><span class="lbl">Personal Allowance<small>used first by salary</small></span><span class="amt">£12,570.00</span></div><div class="sub"><span class="lbl">Salary that is taxable<small>£12,570.00 − £12,570.00 allowance (UK rates, paid via payroll or elsewhere, not shown here)</small></span><span class="amt">£0.00</span></div><div><span class="lbl">Dividend allowance<small>first £500.00 of the remaining dividends at 0%</small></span><span class="amt">£500.00</span></div><div><span class="lbl">Basic rate dividends<small>the basic rate band ends at £37,700 of taxable income</small></span><span class="amt">£37,200.00 × 10.75% = £3,999.00</span></div><div class="tot"><span class="lbl">Tax to pay through Self Assessment</span><span class="amt">£3,999.00</span></div><div class="sub"><span class="lbl">Dividends after tax</span><span class="amt">£33,701.00</span></div></div><p class="aside">Remember the company has already paid Corporation Tax on the profit these dividends come from: 19% on profits up to £50,000, 25% on profits over £250,000, and an effective 26.5% on each pound in between because of marginal relief.</p></div>
       </details>
       <div class="check-hmrc">
-        <h3>Check it with HMRC</h3>
+        <h3 aria-level="2">Check it with HMRC</h3>
         <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Dividends: <a href="https://www.gov.uk/tax-on-dividends" target="_blank" rel="noopener noreferrer">Tax on dividends</a></li>
@@ -543,7 +544,7 @@
   </div>
 </main>
 
-<div class="cta-band">
+<div class="cta-band" role="region" aria-label="Next step">
   <div class="wrap">
     <h2>Want the dividends done properly?</h2>
     <p>Every SJE Capital plan covers the salary and dividend mix, the paperwork for each dividend, and your Self Assessment return, with the January bill forecast months ahead. Free initial conversation.</p>
@@ -768,7 +769,7 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 <script src="/sticky-result.js" data-target="tax" data-label="Dividend tax:" defer></script>
 <script>/* menu */
 (function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
-m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+m.onclick=function(){set(!h.classList.contains('open'))};document.addEventListener('keydown',function(e){if(e.key==='Escape'&&h.classList.contains('open')){set(false);m.focus()}});document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
 /* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
 (function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
 function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}

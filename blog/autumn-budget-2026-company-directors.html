@@ -152,7 +152,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -240,6 +240,16 @@
     .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
     .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
+  }
+  .cta-band p a{ color:#CBDACD; }
+  .cta-band p a:hover{ color:#fff; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
   }
 </style>
 
@@ -428,12 +438,12 @@
       <p>The Chancellor, John Healey, delivered the Autumn Budget on Wednesday 28 October 2026. For most company directors the headline is reassuring: there is no increase to the rates of Income Tax, National Insurance or VAT, and no change to dividend tax or Corporation Tax rates. The changes that matter are narrower, and most start on <strong>6 April 2027</strong>, which leaves time to plan. Every figure below is taken from the Budget 2026 document published by HM Treasury.</p>
 
       <h2>What changed, and what did not</h2>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Area</th><th>What the Budget did</th><th>When</th></tr></thead>
         <tbody>
-          <tr><td>Income Tax, National Insurance and VAT rates</td><td>No change</td><td>&ndash;</td></tr>
-          <tr><td>Dividend tax</td><td>No change: 10.75%, 35.75% and 39.35%, with a £500 allowance</td><td>&ndash;</td></tr>
-          <tr><td>Corporation Tax</td><td>No change: main rate kept at 25%</td><td>&ndash;</td></tr>
+          <tr><td>Income Tax, National Insurance and VAT rates</td><td>No change</td><td>n/a</td></tr>
+          <tr><td>Dividend tax</td><td>No change: 10.75%, 35.75% and 39.35%, with a £500 allowance</td><td>n/a</td></tr>
+          <tr><td>Corporation Tax</td><td>No change: main rate kept at 25%</td><td>n/a</td></tr>
           <tr><td>Business Asset Disposal Relief</td><td>Lifetime limit cut from £1 million to £500,000</td><td>Sales from 6 April 2027</td></tr>
           <tr><td>Tax on savings interest</td><td>Rates rise to 24%, 44% and 49%</td><td>6 April 2027</td></tr>
           <tr><td>Tax-free mileage</td><td>55p a mile for the first 10,000 miles; 35p above that</td><td>55p from 6 April 2026; 35p from 6 April 2027</td></tr>
@@ -442,7 +452,7 @@
           <tr><td>Online marketplaces</td><td>Marketplaces collect VAT for UK sellers with over £90,000 of sales on that platform</td><td>1 October 2027</td></tr>
           <tr><td>Payments on account</td><td>Smaller, more regular payments through the year</td><td>April 2029 (exact date not yet set)</td></tr>
         </tbody>
-      </table>
+      </table></div>
 
       <h2>1. Your pay: salary and dividends</h2>
       <p>The Budget made no change to how a director's salary or dividends are taxed. The Personal Allowance (the amount of income you can receive tax-free) stays at £12,570, and the higher rate threshold stays at £50,270, as both were already frozen until April 2031. Dividends above the £500 dividend allowance are still taxed at 10.75% in the basic rate band, 35.75% in the higher rate band and 39.35% in the additional rate band.</p>
@@ -456,7 +466,7 @@
       <h2>3. Selling your company: Business Asset Disposal Relief</h2>
       <p>This is the biggest change for directors. Business Asset Disposal Relief reduces Capital Gains Tax on selling a qualifying business to 18%, instead of the normal 24% for higher rate taxpayers. The lifetime limit of gains that can get the relief falls from <strong>£1 million</strong> to <strong>£500,000</strong> for sales made from <strong>6 April 2027</strong>.</p>
       <p>For example, a higher rate taxpayer sells their company for a gain of £800,000, with no relief used before:</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Step</th><th>Sold before 6 April 2027 (£1 million limit)</th><th>Sold from 6 April 2027 (£500,000 limit)</th></tr></thead>
         <tbody>
           <tr><td>Gain taxed at 18%</td><td>All of it: £800,000</td><td>Up to the limit: £500,000</td></tr>
@@ -465,7 +475,7 @@
           <tr><td>Tax at 24%</td><td>£0</td><td><span class="wk"><span class="wk-calc">£300,000 &times; 24% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£72,000</button></span></td></tr>
           <tr><td><strong>Total tax</strong></td><td><strong>£144,000</strong></td><td><span class="wk"><span class="wk-calc">£90,000 + £72,000 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£162,000</button></strong></span></td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Selling from 6 April 2027 costs <span class="wk"><span class="wk-calc">£162,000 &minus; £144,000 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£18,000</button></strong></span> more. Another way to see it: the £300,000 above the new limit is now taxed at 24% instead of 18%, and <span class="wk"><span class="wk-calc">£300,000 &times; (24% &minus; 18%) = £300,000 &times; 6% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£18,000</button></span>. For a higher rate taxpayer, the most the change can cost is on the £500,000 between the old and new limits: <span class="wk"><span class="wk-calc">£500,000 &times; 6% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£30,000</button></span>.</p>
       <p>These figures leave out the £3,000 tax-free allowance for capital gains. The government says three-quarters of people who claim the relief will still get it on their whole gain. If a sale above £500,000 is already in progress, the timing of completion now matters, so take advice before you agree dates.</p>
       <p>The Budget also announced a new Founders' Relief from 6 April 2027: a 10% Capital Gains Tax rate on up to £10 million of lifetime gains for qualifying founders of high-growth, innovative companies. The detail is still being consulted on, and it is aimed at a narrow group of companies, so most owner-managed businesses should plan on Business Asset Disposal Relief.</p>
@@ -498,7 +508,7 @@
 
       <h2>6. Business rates and VAT</h2>
       <p>For retail, hospitality and leisure properties in England, the Small Business Rates Relief thresholds rise from 1 April 2027: properties with a rateable value up to <strong>£18,000</strong> (from £12,000) pay no business rates, with tapered relief up to <strong>£21,000</strong> (from £15,000). Bills for qualifying properties in these sectors are frozen in real terms for 2027/28 and 2028/29.</p>
-      <p>From 1 October 2027, online marketplaces will collect the VAT on sales by UK businesses that sell more than £90,000 through that marketplace. From 1 April 2027, overseas businesses selling services to UK businesses that are not VAT registered will have to charge UK VAT.</p>
+      <p>From 1 October 2027, online marketplaces will collect the VAT on sales by UK businesses that sell more than £90,000 through that marketplace. From 1 April 2027, overseas businesses selling services to UK businesses that are not VAT registered will have to charge UK VAT. Not sure whether you need to register? See our guide to <a href="/blog/do-i-need-to-register-for-vat">when you must register for VAT</a>.</p>
 
       <h2>Everything else announced</h2>
       <ul>

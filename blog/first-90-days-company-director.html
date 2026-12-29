@@ -205,7 +205,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -293,6 +293,14 @@
     .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
     .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
+  }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
   }
 </style>
 
@@ -441,7 +449,7 @@
 
       <h2>Know your deadlines: they are fixed the day you incorporate</h2>
       <p>These dates now apply to you, and they apply even if the company never trades. Take a company incorporated on <strong>15 September 2026</strong>: its accounting reference date is 30 September, so the first accounts run from 15 September 2026 to 30 September 2027, and HMRC splits that into two tax periods, 15 September 2026 to 14 September 2027 and 15 to 30 September 2027.</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Obligation</th><th>Rule</th><th>Example date</th></tr></thead>
         <tbody>
           <tr><td>Confirmation statement</td><td>Within 14 days of the end of each 12-month review period (£50 online)</td><td>By 29 September 2027</td></tr>
@@ -450,7 +458,7 @@
           <tr><td>Corporation Tax payment, second period</td><td>9 months and 1 day after the tax period ends</td><td>By 1 July 2028 (period to 30 September 2027)</td></tr>
           <tr><td>Company Tax Returns (two CT600s)</td><td>12 months after each tax period ends</td><td>By 14 September 2028 and 30 September 2028</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Notice that the tax is <strong>paid before the return is filed</strong>, which surprises almost every new director. And the confirmation statement is due even when nothing has changed; it is Companies House checking your details are still right. Missing any of these triggers automatic penalties with no warning letter: late accounts start at £150 and rise to £1,500, and HMRC charges £200 the day after a late CT600. All the recurring dates are on our <a href="/key-dates">key dates page</a>, and our <a href="/first-year-deadlines-calculator">first-year deadlines calculator</a> works out your own dates from your incorporation date and sends them to your calendar.</p>
       <p><strong>Your own tax return.</strong> Plan to file a Self Assessment return every year as a director. Strictly, HMRC requires one if you have untaxed income (dividends above £500, benefits, other income) or if HMRC sends you a notice to file, which covers nearly every director who takes dividends, so most accountants register directors from day one. Register by 5 October after the end of the tax year, then file and pay by the following 31 January. Your dividend tax lands in that January bill, so keep a personal pot for it alongside the company's Corporation Tax savings.</p>
       <p><strong>You can change your year end.</strong> Many directors move the accounting reference date to 31 March so the company year lines up with the tax year, which makes dividend planning simpler and can tidy away the split first period. You tell Companies House online, and HMRC follows. You can <strong>shorten</strong> the period as often as you like, but you can only <strong>extend</strong> it once every five years, to a maximum of 18 months, and you cannot change it while accounts are overdue. Do it early, before the first year end, and it costs nothing.</p>

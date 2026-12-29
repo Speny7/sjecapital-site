@@ -169,7 +169,7 @@
   details.workings ol{ margin-left:20px; }
   details.workings li{ margin-bottom:6px; font-variant-numeric:tabular-nums; }
   .related{ margin-top:14px; font-size:.9375rem; color:var(--ink-soft); }
-  @media (max-width:900px){ .calc-layout{ grid-template-columns:1fr; gap:36px; } .calc-results{ position:static; } .routes{ grid-template-columns:1fr; } }
+  @media (max-width:900px){ .calc-layout{ grid-template-columns:minmax(0,1fr); gap:36px; } .calc-results{ position:static; } .routes{ grid-template-columns:1fr; } }
   @media (max-width:760px){ .calc-layout{ padding-top:14px; padding-bottom:50px; } .page-head{ padding-top:36px; padding-bottom:6px; } .page-head h1{ font-size:2rem; } .cta-band{ padding:40px 0 44px; } footer .wrap{ flex-direction:column; gap:6px; } }
 
   /* distinct tab-style buttons */
@@ -325,6 +325,8 @@
   .calc-input input.datefield{ font-family:inherit; font-size:1rem; padding:10px 12px; border:1px solid var(--rule); border-radius:3px; width:100%; background:var(--paper-hi); color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:.03em; }
   .calc-input input.datefield:focus{ outline:none; border-color:var(--leaf); box-shadow:0 0 0 3px rgba(30,107,74,.14); }
   .dp-wrap{ position:relative; }
+  .dp{ position:absolute; z-index:30; top:calc(100% + 6px); left:0; width:296px; background:var(--paper-hi); border:1px solid var(--rule); border-top:2px solid var(--ink); box-shadow:0 10px 30px rgba(20,56,43,.14); padding:12px; }
+  .dp[hidden]{ display:none; }
   .dp-head{ display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
   .dp-head b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.1rem; font-weight:600; }
   .dp-head button{ font-family:inherit; background:none; border:1px solid var(--rule); border-radius:3px; width:30px; height:30px; cursor:pointer; color:var(--ink); font-size:1rem; }
@@ -358,6 +360,16 @@
   .wk > div.sec{ background:var(--paper); font-weight:600; padding-top:12px; padding-bottom:12px; }
   .wk > div.sec .amt:empty, .wk > div.note .amt:empty{ display:none; }
   .wk > div.note .lbl{ font-weight:400; font-size:.92rem; color:var(--ink-soft); }
+  .cta-band p a{ color:#CBDACD; }
+  .cta-band p a:hover{ color:#fff; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
+  }
 </style>
 
 <script type="application/ld+json">
@@ -617,11 +629,14 @@
 (function(){
   var reduce=false; try{ reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
   // Typing: wait for a short pause before recalculating (real keystrokes only; programmatic input is untouched)
-  var timer=null;
+  // Leaving a box recalculates at once, so a quick move to the next box can never drop a figure
+  var timer=null, pend=null;
+  function flush(){ clearTimeout(timer); if(pend){ var p=pend; pend=null; p.dispatchEvent(new Event('input',{bubbles:true})); } }
+  document.addEventListener('focusout',flush,true);
   document.addEventListener('input',function(e){ var el=e.target;
     if(!e.isTrusted||!el||el.tagName!=='INPUT'||!el.closest||!el.closest('.calc-input')) return;
-    e.stopImmediatePropagation(); clearTimeout(timer);
-    timer=setTimeout(function(){ el.dispatchEvent(new Event('input',{bubbles:true})); },120); },true);
+    e.stopImmediatePropagation(); if(pend&&pend!==el) flush(); clearTimeout(timer);
+    pend=el; timer=setTimeout(flush,120); },true);
   if(reduce) return;
   // Results: brief highlight when a headline figure changes
   if('MutationObserver' in window){ document.querySelectorAll('.headline-diff b, .big, #next-in').forEach(function(el){ var last=el.textContent;
@@ -733,7 +748,7 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
       function close(){ pop.hidden=true; }
       function setVal(dt){ inp.value=toStr(dt); inp.dispatchEvent(new Event('change')); }
       inp.addEventListener('focus',open); inp.addEventListener('click',open);
-      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!=='') inp.value=inp.defaultValue; });
+      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!==''){ inp.value=inp.defaultValue; inp.dispatchEvent(new Event('change')); } });
       pop.addEventListener('mousedown',function(e){ e.preventDefault(); });
       pop.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
         if(b.dataset.nav){ e.stopPropagation(); view.setMonth(view.getMonth()+ +b.dataset.nav); build(); return; }

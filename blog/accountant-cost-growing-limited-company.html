@@ -150,7 +150,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -240,6 +240,14 @@
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
   .tbl-h{ margin:22px 0 6px; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
+  }
 </style>
 
 <script type="application/ld+json">
@@ -450,7 +458,7 @@
       <h2>A like-for-like comparison</h2>
       <p>Here is what a typical package plus those extras adds up to each month for two companies. The low column uses the cheapest prices above and the high column the dearest. Spread across the year, a VAT return is <span class="wk"><span class="wk-calc">£29 &times; 4 &divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£9.67</button></span> to <span class="wk"><span class="wk-calc">£30 &times; 4 &divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£10.00</button></span> a month, and a director&rsquo;s tax return is <span class="wk"><span class="wk-calc">£150 &divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£12.50</button></span> to <span class="wk"><span class="wk-calc">£350 &divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£29.17</button></span> a month.</p>
       <p class="tbl-h"><strong>Company 1:</strong> VAT-registered, a director and one employee on the payroll, no management accounts.</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Each month</th><th>Low</th><th>High</th></tr></thead>
         <tbody>
           <tr><td>Accounts package</td><td>£60.00</td><td>£250.00</td></tr>
@@ -460,10 +468,10 @@
           <tr><td>Director&rsquo;s tax return</td><td>£12.50</td><td>£29.17</td></tr>
           <tr><td><strong>Total</strong></td><td><span class="wk"><span class="wk-calc">£60.00 + £150.50 + £8.00 + £9.67 + £12.50 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£240.67</button></strong></span></td><td><span class="wk"><span class="wk-calc">£250.00 + £150.50 + £20.00 + £10.00 + £29.17 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£459.67</button></strong></span></td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Our Startup plan covers all of this, plus CIS returns and payroll for up to 3 people, for £500 a month, or <span class="wk"><span class="wk-calc">£500 &times; 85% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£425</button></span> a month on a 12-month agreement.</p>
       <p class="tbl-h"><strong>Company 2:</strong> VAT-registered, 6 people on the payroll, management accounts every month.</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Each month</th><th>Low</th><th>High</th></tr></thead>
         <tbody>
           <tr><td>Accounts package</td><td>£60.00</td><td>£250.00</td></tr>
@@ -474,14 +482,14 @@
           <tr><td>Management accounts</td><td>£50.00</td><td>£250.00</td></tr>
           <tr><td><strong>Total</strong></td><td><span class="wk"><span class="wk-calc">£60.00 + £150.50 + £24.00 + £9.67 + £12.50 + £50.00 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£306.67</button></strong></span></td><td><span class="wk"><span class="wk-calc">£250.00 + £150.50 + £60.00 + £10.00 + £29.17 + £250.00 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£749.67</button></strong></span></td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>Our Scale plan covers all of this, plus payroll for up to 10 people, tax planning, quarterly reviews and phone support, for £900 a month, or <span class="wk"><span class="wk-calc">£900 &times; 85% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£765</button></span> a month on a 12-month agreement.</p>
       <p><strong>So are we more expensive?</strong> Than the cheapest packages, yes, and we would rather say so. Against a like-for-like build-up, the 12-month prices sit near the top of the range. What the difference buys is that nothing is extra: every director&rsquo;s tax return is included, the price is fixed in writing, you deal with the same person every time, and if you are not happy in your first 30 days, your next month is free. If you only need year-end accounts and are happy to keep your own books, a cheaper compliance-only package is the better buy, and we will tell you that.</p>
 
       <h2>What drives the price</h2>
       <ul>
         <li><strong>How many transactions you have.</strong> More sales, purchases and bank lines mean more bookkeeping.</li>
-        <li><strong>VAT.</strong> Once your taxable turnover passes £90,000 you must register, and quarterly VAT returns add regular work.</li>
+        <li><strong>VAT.</strong> Once your taxable turnover passes £90,000 <a href="/blog/do-i-need-to-register-for-vat">you must register for VAT</a>, and quarterly VAT returns add regular work.</li>
         <li><strong>Payroll.</strong> Each employee adds monthly payroll, pension contributions and HMRC submissions.</li>
         <li><strong>Reporting.</strong> Monthly management accounts take more work than a once-a-year set of accounts.</li>
         <li><strong>Complexity.</strong> Stock, several companies, overseas trade or research and development claims all add time.</li>
@@ -493,14 +501,14 @@
 
       <h2>What our plans cost</h2>
       <p>All our plans are fixed monthly fees, agreed before we start, with a 15% saving on a 12-month agreement. Each price is a starting point, not a ceiling: the plans are bands, and where your company sits within a band depends on how many transactions you have, how many people you pay and how much reporting you need. Your exact fee is confirmed in your quote.</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Plan</th><th>Monthly</th><th>On a 12-month agreement</th><th>Saving over a year</th></tr></thead>
         <tbody>
           <tr><td><strong>Startup</strong></td><td>from £500 a month: <span class="wk"><span class="wk-calc">£500 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£6,000</button></span> a year</td><td><span class="wk"><span class="wk-calc">£500 &times; 85% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£425</button></span> a month: <span class="wk"><span class="wk-calc">£425 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£5,100</button></span> a year</td><td><span class="wk"><span class="wk-calc">£6,000 &minus; £5,100 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£900</button></strong></span></td></tr>
           <tr><td><strong>Scale</strong></td><td>from £900 a month: <span class="wk"><span class="wk-calc">£900 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£10,800</button></span> a year</td><td><span class="wk"><span class="wk-calc">£900 &times; 85% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£765</button></span> a month: <span class="wk"><span class="wk-calc">£765 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£9,180</button></span> a year</td><td><span class="wk"><span class="wk-calc">£10,800 &minus; £9,180 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,620</button></strong></span></td></tr>
           <tr><td><strong>Thrive</strong></td><td>from £1,500 a month: <span class="wk"><span class="wk-calc">£1,500 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£18,000</button></span> a year</td><td><span class="wk"><span class="wk-calc">£1,500 &times; 85% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,275</button></span> a month: <span class="wk"><span class="wk-calc">£1,275 &times; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£15,300</button></span> a year</td><td><span class="wk"><span class="wk-calc">£18,000 &minus; £15,300 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,700</button></strong></span></td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>All prices are exclusive of VAT.</p>
 
       <h2>What each plan includes</h2>

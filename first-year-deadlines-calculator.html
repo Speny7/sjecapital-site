@@ -168,7 +168,7 @@
   details.workings ol{ margin-left:20px; }
   details.workings li{ margin-bottom:6px; font-variant-numeric:tabular-nums; }
   .related{ margin-top:14px; font-size:.9375rem; color:var(--ink-soft); }
-  @media (max-width:900px){ .calc-layout{ grid-template-columns:1fr; gap:36px; } .calc-results{ position:static; } .routes{ grid-template-columns:1fr; } }
+  @media (max-width:900px){ .calc-layout{ grid-template-columns:minmax(0,1fr); gap:36px; } .calc-results{ position:static; } .routes{ grid-template-columns:1fr; } }
   @media (max-width:760px){ .calc-layout{ padding-top:14px; padding-bottom:50px; } .page-head{ padding-top:36px; padding-bottom:6px; } .page-head h1{ font-size:2rem; } .cta-band{ padding:40px 0 44px; } footer .wrap{ flex-direction:column; gap:6px; } }
 
   /* distinct tab-style buttons */
@@ -361,6 +361,14 @@
     .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
   }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
+  }
 </style>
 
 <script type="application/ld+json">
@@ -480,9 +488,9 @@
 
     <div class="calc-results">
       <div class="headline-diff">
-        <b id="next-in">14 days</b>
-        <div class="d-title" id="next-title">until your next deadline: register the company for Corporation Tax</div>
-        <div class="d-sub" id="next-sub">15 December 2026. 3 months after you started doing business (15 September 2026). Companies House told HMRC you exist, but this step is yours to do.</div>
+        <b id="next-in">274 days</b>
+        <div class="d-title" id="next-title">until your next deadline: file your first confirmation statement</div>
+        <div class="d-sub" id="next-sub">29 September 2027. Review period is 12 months from incorporation; you then have 14 days. £50 online. Due every year after.</div>
       </div>
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
@@ -496,7 +504,7 @@
         <button type="button" class="btn ghost" id="print">Print or save as PDF</button>
       </div>
       <h2 style="font-size:1.3rem; font-weight:600; margin:28px 0 10px;">Your first-year timeline</h2>
-      <div class="timeline" id="timeline"><div class="item"><div class="date">15 December 2026</div><div class="what"><strong>Register the company for Corporation Tax</strong><small>3 months after you started doing business (15 September 2026). Companies House told HMRC you exist, but this step is yours to do.</small></div><div class="in">in 14 days</div></div><div class="item"><div class="date">29 September 2027</div><div class="what"><strong>File your first confirmation statement</strong><small>Review period is 12 months from incorporation; you then have 14 days. £50 online. Due every year after.</small></div><div class="in">in 302 days</div></div><div class="item"><div class="date">15 June 2028</div><div class="what"><strong>File your first annual accounts at Companies House</strong><small>21 months after incorporation, because your first period (15 September 2026 to 30 September 2027) is longer than 12 months. Later years: 9 months after each year end.</small></div><div class="in">in 562 days</div></div><div class="item"><div class="date">15 June 2028</div><div class="what"><strong>Pay Corporation Tax for the first tax period</strong><small>Period 15 September 2026 to 14 September 2027. Due 9 months and 1 day after it ends. Note this is before the return is due.</small></div><div class="in">in 562 days</div></div><div class="item"><div class="date">1 July 2028</div><div class="what"><strong>Pay Corporation Tax for the second tax period</strong><small>Period 15 September 2027 to 30 September 2027. Due 9 months and 1 day after it ends. Note this is before the return is due.</small></div><div class="in">in 578 days</div></div><div class="item"><div class="date">14 September 2028</div><div class="what"><strong>File the Company Tax Return (CT600) for the first tax period</strong><small>12 months after the period ends. Filed with your accounts and computations.</small></div><div class="in">in 653 days</div></div><div class="item"><div class="date">30 September 2028</div><div class="what"><strong>File the Company Tax Return (CT600) for the second tax period</strong><small>12 months after the period ends. Filed with your accounts and computations.</small></div><div class="in">in 669 days</div></div></div>
+      <div class="timeline" id="timeline"><div class="item past"><div class="date">15 December 2026</div><div class="what"><strong>Register the company for Corporation Tax</strong><small>3 months after you started doing business (15 September 2026). Companies House told HMRC you exist, but this step is yours to do.</small></div><div class="in">14 days ago</div></div><div class="item"><div class="date">29 September 2027</div><div class="what"><strong>File your first confirmation statement</strong><small>Review period is 12 months from incorporation; you then have 14 days. £50 online. Due every year after.</small></div><div class="in">in 274 days</div></div><div class="item"><div class="date">15 June 2028</div><div class="what"><strong>File your first annual accounts at Companies House</strong><small>21 months after incorporation, because your first period (15 September 2026 to 30 September 2027) is longer than 12 months. Later years: 9 months after each year end.</small></div><div class="in">in 534 days</div></div><div class="item"><div class="date">15 June 2028</div><div class="what"><strong>Pay Corporation Tax for the first tax period</strong><small>Period 15 September 2026 to 14 September 2027. Due 9 months and 1 day after it ends. Note this is before the return is due.</small></div><div class="in">in 534 days</div></div><div class="item"><div class="date">1 July 2028</div><div class="what"><strong>Pay Corporation Tax for the second tax period</strong><small>Period 15 September 2027 to 30 September 2027. Due 9 months and 1 day after it ends. Note this is before the return is due.</small></div><div class="in">in 550 days</div></div><div class="item"><div class="date">14 September 2028</div><div class="what"><strong>File the Company Tax Return (CT600) for the first tax period</strong><small>12 months after the period ends. Filed with your accounts and computations.</small></div><div class="in">in 625 days</div></div><div class="item"><div class="date">30 September 2028</div><div class="what"><strong>File the Company Tax Return (CT600) for the second tax period</strong><small>12 months after the period ends. Filed with your accounts and computations.</small></div><div class="in">in 641 days</div></div></div>
       <details class="workings">
         <summary>Show the workings</summary>
         <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Incorporated</span><span class="amt">15 September 2026</span></div><div><span class="lbl">Started trading</span><span class="amt">15 September 2026</span></div><div><span class="lbl">Default year end (accounting reference date)<small>last day of the month you incorporated in, one year on</small></span><span class="amt">30 September 2027</span></div><div class="sub"><span class="lbl">Length of first accounts period<small>15 September 2026 to 30 September 2027</small></span><span class="amt">more than 12 months</span></div><div><span class="lbl">Register for Corporation Tax by<small>15 September 2026 + 3 months</small></span><span class="amt">15 December 2026</span></div><div><span class="lbl">Confirmation statement by<small>15 September 2026 + 12 months + 14 days</small></span><span class="amt">29 September 2027</span></div><div><span class="lbl">First accounts by<small>15 September 2026 + 21 months (first period over 12 months)</small></span><span class="amt">15 June 2028</span></div><div><span class="lbl">Tax period 1<small>HMRC splits any period over 12 months, so two returns</small></span><span class="amt">15 September 2026 to 14 September 2027</span></div><div><span class="lbl">Pay Corporation Tax, period 1<small>14 September 2027 + 9 months + 1 day</small></span><span class="amt">15 June 2028</span></div><div><span class="lbl">File CT600, period 1<small>14 September 2027 + 12 months</small></span><span class="amt">14 September 2028</span></div><div><span class="lbl">Tax period 2<small>HMRC splits any period over 12 months, so two returns</small></span><span class="amt">15 September 2027 to 30 September 2027</span></div><div><span class="lbl">Pay Corporation Tax, period 2<small>30 September 2027 + 9 months + 1 day</small></span><span class="amt">1 July 2028</span></div><div><span class="lbl">File CT600, period 2<small>30 September 2027 + 12 months</small></span><span class="amt">30 September 2028</span></div></div><p class="aside">PAYE: You can only register as an employer inside a window: no earlier than two months before your first payday, because HMRC will not accept it before then, and no later than about three weeks before, because HMRC takes up to 15 working days to send the employer PAYE reference you need to run the first payroll. Miss the window and you cannot pay yourself on the planned date. You will need the company's UTR, registered office, your details as director, the planned first payday and the number of employees. Enter your planned first payday above and the exact window appears in your timeline. VAT only when taxable turnover heads for £90,000, or by choice. Your own Self Assessment: Plan to file a Self Assessment return every year as a director. Strictly, HMRC requires one if you have untaxed income (dividends above £500, benefits, other income) or if HMRC sends you a notice to file, which covers nearly every director who takes dividends, so most accountants register directors from day one. Register by 5 October after the end of the tax year, then file and pay by the following 31 January.</p></div>
@@ -596,7 +604,7 @@
   }
   function render(){
     var c=compute(), today=new Date(); today=d(today.getFullYear(),today.getMonth(),today.getDate());
-    if(c.stop){ document.getElementById('timeline').innerHTML=''; document.getElementById('next-in').textContent='\u2014'; document.getElementById('next-title').textContent='Enter your dates to see your deadlines'; document.getElementById('next-sub').textContent='Check the date boxes: each date needs to be written as DD/MM/YYYY.'; var wk=document.getElementById('workings'); if(wk) wk.innerHTML=''; return; }
+    if(c.stop){ document.getElementById('timeline').innerHTML=''; document.getElementById('next-in').textContent='n/a'; document.getElementById('next-title').textContent='Enter your dates to see your deadlines'; document.getElementById('next-sub').textContent='Check the date boxes: each date needs to be written as DD/MM/YYYY.'; var wk=document.getElementById('workings'); if(wk) wk.innerHTML=''; return; }
     var html='';
     c.items.forEach(function(it){
       var days=Math.round((it.date-today)/86400000), past=days<0;
@@ -659,7 +667,7 @@
       function close(){ pop.hidden=true; }
       function setVal(dt){ inp.value=toStr(dt); inp.dispatchEvent(new Event('change')); }
       inp.addEventListener('focus',open); inp.addEventListener('click',open);
-      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!=='') inp.value=inp.defaultValue; });
+      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!==''){ inp.value=inp.defaultValue; inp.dispatchEvent(new Event('change')); } });
       pop.addEventListener('mousedown',function(e){ e.preventDefault(); });
       pop.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
         if(b.dataset.nav){ e.stopPropagation(); view.setMonth(view.getMonth()+ +b.dataset.nav); build(); return; }
@@ -706,11 +714,14 @@
 (function(){
   var reduce=false; try{ reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
   // Typing: wait for a short pause before recalculating (real keystrokes only; programmatic input is untouched)
-  var timer=null;
+  // Leaving a box recalculates at once, so a quick move to the next box can never drop a figure
+  var timer=null, pend=null;
+  function flush(){ clearTimeout(timer); if(pend){ var p=pend; pend=null; p.dispatchEvent(new Event('input',{bubbles:true})); } }
+  document.addEventListener('focusout',flush,true);
   document.addEventListener('input',function(e){ var el=e.target;
     if(!e.isTrusted||!el||el.tagName!=='INPUT'||!el.closest||!el.closest('.calc-input')) return;
-    e.stopImmediatePropagation(); clearTimeout(timer);
-    timer=setTimeout(function(){ el.dispatchEvent(new Event('input',{bubbles:true})); },120); },true);
+    e.stopImmediatePropagation(); if(pend&&pend!==el) flush(); clearTimeout(timer);
+    pend=el; timer=setTimeout(flush,120); },true);
   if(reduce) return;
   // Results: brief highlight when a headline figure changes
   if('MutationObserver' in window){ document.querySelectorAll('.headline-diff b, .big, #next-in').forEach(function(el){ var last=el.textContent;

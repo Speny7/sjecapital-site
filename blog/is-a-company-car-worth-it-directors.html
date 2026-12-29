@@ -150,7 +150,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -244,6 +244,16 @@
     .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
     .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
+  }
+  .cta-band p a{ color:#CBDACD; }
+  .cta-band p a:hover{ color:#fff; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
   }
 </style>
 
@@ -431,7 +441,7 @@
       <h2>An electric car: why the answer is often yes</h2>
       <p>Take an electric car with a P11D value of £45,000, leased by the company for £550 a month, with £1,200 a year of insurance and servicing. The director is a higher rate taxpayer, and the company pays Corporation Tax at 19%.</p>
       <h3 class="step-h">Step 1: what the car costs the company</h3>
-      <table class="wk-table car-steps">
+      <div class="tbl"><table class="wk-table car-steps">
         <thead><tr><th>What</th><th class="wk-col">Working</th><th>Amount</th></tr></thead>
         <tbody>
           <tr><td>Lease and running costs<small>The company pays the lease and the insurance and servicing.</small></td><td class="wk-col">£6,600.00 lease (£550 &times; 12) + £1,200.00</td><td>£7,800.00</td></tr>
@@ -441,9 +451,9 @@
           <tr class="tot"><td>Real cost to the company</td><td class="wk-col">£8,070.00 &minus; £1,533.30</td><td>£6,536.70</td></tr>
         </tbody>
       </table>
-      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button>
+      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>
       <h3 class="step-h">Step 2: what that means for you</h3>
-      <table class="wk-table car-steps">
+      <div class="tbl"><table class="wk-table car-steps">
         <thead><tr><th>What</th><th class="wk-col">Working</th><th>Amount</th></tr></thead>
         <tbody>
           <tr><td>Dividends you can no longer take<small>The company could have paid you that £6,536.70 as dividends instead. This is what you would have kept after 35.75% dividend tax.</small></td><td class="wk-col">£6,536.70 &minus; (£6,536.70 &times; 35.75% = £2,336.87)</td><td>£4,199.83</td></tr>
@@ -451,7 +461,7 @@
           <tr class="tot"><td>Cost to you each year</td><td class="wk-col">£4,199.83 + £720.00</td><td>£4,919.83</td></tr>
         </tbody>
       </table>
-      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button>
+      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>
       <p>Running the same car yourself, the lease and running costs come out of your own taxed money:</p>
       <ul>
         <li>Your own cost: <span class="wk"><span class="wk-calc">£6,600.00 lease + £1,200.00 of costs = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£7,800.00</button></strong></span> a year.</li>
@@ -475,7 +485,7 @@
 
       <h3 class="step-h">Bought new before 31 March 2027: all the relief in year one</h3>
       <p>A new, unused, fully electric car qualifies for a <strong>100% first-year allowance</strong>: the company deducts the whole cost from its profits in the year it buys the car. For a £45,000 electric car, that saves Corporation Tax of:</p>
-      <table class="wk-table car-steps">
+      <div class="tbl"><table class="wk-table car-steps">
         <thead><tr><th>Company&rsquo;s profits</th><th class="wk-col">Working</th><th>Tax saved in year one</th></tr></thead>
         <tbody>
           <tr><td>Under £50,000 (19%)</td><td class="wk-col">£45,000 &times; 19%</td><td>£8,550.00</td></tr>
@@ -483,11 +493,11 @@
           <tr><td>Over £250,000 (25%)</td><td class="wk-col">£45,000 &times; 25%</td><td>£11,250.00</td></tr>
         </tbody>
       </table>
-      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button>
+      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>
 
       <h3 class="step-h">Bought from 1 April 2027: the relief is spread over many years</h3>
       <p>Unless the government extends the allowance again, a new electric car bought from 1 April 2027 goes into what HMRC calls the company&rsquo;s <strong>main pool</strong>. The company then deducts 12% of the remaining balance each year, the rate set by the Autumn Budget 2026 from 1 April 2027. Each year&rsquo;s deduction is smaller than the last:</p>
-      <table class="wk-table car-steps">
+      <div class="tbl"><table class="wk-table car-steps">
         <thead><tr><th>Year</th><th class="wk-col">Working</th><th>Deducted from profits</th><th>Still to relieve</th></tr></thead>
         <tbody>
           <tr><td>1</td><td class="wk-col">£45,000.00 &times; 12%; £45,000.00 &minus; £5,400.00</td><td>£5,400.00</td><td>£39,600.00</td></tr>
@@ -497,7 +507,7 @@
           <tr><td>5</td><td class="wk-col">£26,986.29 &times; 12%; £26,986.29 &minus; £3,238.35</td><td>£3,238.35</td><td>£23,747.94</td></tr>
         </tbody>
       </table>
-      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button>
+      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>
       <p>After five years the company has deducted only <span class="wk"><span class="wk-calc">£5,400.00 + £4,752.00 + £4,181.76 + £3,679.95 + £3,238.35 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£21,252.06</button></span> of the £45,000. For a company paying 19%, that is <span class="wk"><span class="wk-calc">£21,252.06 &times; 19% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£4,037.89</button></span> of tax saved over five whole years, against £8,550.00 in the first year if the car is bought before the deadline. The total relief evens out in the end; it just arrives far more slowly, which matters for cash flow.</p>
 
       <h3 class="step-h">What stays the same</h3>

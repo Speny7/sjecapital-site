@@ -205,7 +205,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -298,6 +298,16 @@
   .quick-answers > div{ padding:12px 0; border-bottom:1px solid var(--rule-soft); }
   .quick-answers dt{ font-weight:600; color:var(--ink); }
   .quick-answers dd{ margin-top:4px; color:var(--ink-soft); }
+  .cta-band p a{ color:#CBDACD; }
+  .cta-band p a:hover{ color:#fff; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
+  }
 </style>
 
 <script type="application/ld+json">
@@ -444,14 +454,14 @@
 
       <h2>Why it beats salary and dividends</h2>
       <p>Take £10,000 of company profit and a director who already takes the usual £12,570 salary and £37,700 of dividends, so their basic rate band is already full and any extra dividends are taxed at the higher rate. The company pays Corporation Tax at 19%.</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Route</th><th>What happens to the £10,000</th><th>Reaches you or your pension</th></tr></thead>
         <tbody>
           <tr><td>Employer pension contribution</td><td>Deductible, so no Corporation Tax. No National Insurance or personal tax going in.</td><td><strong>£10,000</strong> in your pension</td></tr>
           <tr><td>Dividend</td><td>Corporation Tax: <span class="wk"><span class="wk-calc">£10,000 &times; 19% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,900</button></span>. Dividend: <span class="wk"><span class="wk-calc">£10,000 &minus; £1,900 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£8,100</button></span>. Dividend tax: <span class="wk"><span class="wk-calc">£8,100 &times; 35.75% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,895.75</button></span>. Left: <span class="wk"><span class="wk-calc">£8,100 &minus; £2,895.75 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£5,204.25</button></span>.</td><td><strong>£5,204.25</strong> in your pocket</td></tr>
           <tr><td>Extra salary</td><td>The company can afford <span class="wk"><span class="wk-calc">£10,000 &divide; 1.15 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£8,695.65</button></span> of salary, plus employer NI of <span class="wk"><span class="wk-calc">£8,695.65 &times; 15% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,304.35</button></span>. Income Tax: <span class="wk"><span class="wk-calc">£8,695.65 &times; 20% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,739.13</button></span>. Employee NI: <span class="wk"><span class="wk-calc">£8,695.65 &times; 8% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£695.65</button></span>. And because salary is taxed before dividends, £8,695.65 of your existing dividends move from 10.75% to 35.75%: <span class="wk"><span class="wk-calc">£8,695.65 &times; 25% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,173.91</button></span> more dividend tax. Left: <span class="wk"><span class="wk-calc">£8,695.65 &minus; £1,739.13 &minus; £695.65 &minus; £2,173.91 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£4,086.96</button></span>.</td><td><strong>£4,086.96</strong> in your pocket</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>The pension money is not tax-free for ever: when you draw it, a quarter can normally be taken tax-free and the rest is taxed as income. But even then, if you are a basic rate taxpayer in retirement, the £10,000 becomes:</p>
       <ul>
         <li>Tax-free quarter: <span class="wk"><span class="wk-calc">£10,000 &times; 25% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,500</button></span>.</li>

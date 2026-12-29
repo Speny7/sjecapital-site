@@ -152,7 +152,7 @@
   .aside-links a{ display:block; padding:6px 0; border-bottom:1px solid var(--rule-soft); font-size:.9375rem; text-decoration:none; color:var(--ink); }
   .aside-links a:hover{ color:var(--leaf-deep); text-decoration:underline; }
   @media (max-width:900px){
-    .article{ grid-template-columns:1fr; gap:40px; }
+    .article{ grid-template-columns:minmax(0,1fr); gap:40px; }
     .article-aside{ position:static; margin-top:0; }
     .toc{ display:none; }
   }
@@ -240,6 +240,16 @@
     .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
     .masthead nav{ gap:0 14px; }
     .masthead nav a:not(.nav-cta){ font-size:.8rem; }
+  }
+  .cta-band p a{ color:#CBDACD; }
+  .cta-band p a:hover{ color:#fff; }
+  /* phone fit: nothing wider than the screen */
+  .tbl{ overflow-x:auto; }
+  @media (max-width:480px){
+    .article-body a{ overflow-wrap:anywhere; }
+    .article-body table{ font-size:.875rem; }
+    .article-body th, .article-body td{ padding-left:3px; padding-right:3px; }
+    .calc-results .wk .amt{ white-space:normal; text-align:right; }
   }
 </style>
 
@@ -427,7 +437,7 @@
       </ul>
 
       <h2>Worked example: a £30,000 employee</h2>
-      <table class="wk-table">
+      <div class="tbl"><table class="wk-table">
         <thead><tr><th>Cost</th><th class="wk-col">Working</th><th>A year</th></tr></thead>
         <tbody>
           <tr><td>Salary</td><td class="wk-col"></td><td>£30,000.00</td></tr>
@@ -436,7 +446,7 @@
           <tr><td><strong>Total cost</strong></td><td class="wk-col">£30,000.00 + £3,750.00 + £712.80</td><td><strong>£34,462.80</strong></td></tr>
         </tbody>
       </table>
-      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button>
+      <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>
       <p>That is <span class="wk"><span class="wk-calc">£34,462.80 &divide; 12 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,871.90</button> a month</strong></span>, or <span class="wk"><span class="wk-calc">£34,462.80 &divide; £30,000 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">1.149</button></span>, so about <strong>£1.15 for every £1 of salary</strong>.</p>
 
       <h2>The Employment Allowance can cover the National Insurance</h2>
@@ -451,14 +461,14 @@
 
       <h2>The tax relief</h2>
       <p>Wages, employer National Insurance and employer pension are all deducted from the company's profits before Corporation Tax. How much tax that saves depends on the company's profits, because each band taxes an extra £1 of profit at a different rate. Using the cost with the Employment Allowance, £30,712.80:</p>
-      <table>
+      <div class="tbl"><table>
         <thead><tr><th>Company's profits</th><th>Tax on each extra £1</th><th>Corporation Tax saved</th><th>Real cost after tax</th></tr></thead>
         <tbody>
           <tr><td>Under £50,000</td><td>19%</td><td><span class="wk"><span class="wk-calc">£30,712.80 &times; 19% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£5,835.43</button></span></td><td><span class="wk"><span class="wk-calc">£30,712.80 &minus; £5,835.43 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£24,877.37</button></strong></span> (<span class="wk"><span class="wk-calc">&divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,073.11</button></span> a month)</td></tr>
           <tr><td>£50,000 to £250,000</td><td>26.5%, because of marginal relief</td><td><span class="wk"><span class="wk-calc">£30,712.80 &times; 26.5% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£8,138.89</button></span></td><td><span class="wk"><span class="wk-calc">£30,712.80 &minus; £8,138.89 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£22,573.91</button></strong></span> (<span class="wk"><span class="wk-calc">&divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,881.16</button></span> a month)</td></tr>
           <tr><td>Over £250,000</td><td>25%</td><td><span class="wk"><span class="wk-calc">£30,712.80 &times; 25% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£7,678.20</button></span></td><td><span class="wk"><span class="wk-calc">£30,712.80 &minus; £7,678.20 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£23,034.60</button></strong></span> (<span class="wk"><span class="wk-calc">&divide; 12 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,919.55</button></span> a month)</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <p>The middle band saves the most, because marginal relief means each pound of profit there is taxed at 26.5%, more than the 25% main rate. These figures assume the company's profits stay in the same band after paying the employee. If the cost takes profits from one band into another, part of it is relieved at each rate. Our <a href="/corporation-tax-calculator">Corporation Tax calculator</a> works out the exact figure.</p>
 
       <h2>Paying the minimum wage</h2>

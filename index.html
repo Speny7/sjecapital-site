@@ -856,8 +856,8 @@
           <tfoot>
             <tr><th scope="row">Monthly fee</th><td id="iv-fee">£900.00</td></tr>
             <tr><th scope="row">Surprise extras</th><td>£0.00</td></tr>
-            <tr class="inv-total"><th scope="row">Total each month</th><td id="iv-tot">from £900.00</td></tr>
-            <tr class="inv-vat"><th scope="row" id="iv-vatl">VAT, not charged yet</th><td id="iv-vat">£0.00</td></tr>
+            <tr class="inv-total"><th scope="row">Total each month, before VAT</th><td id="iv-tot">from £900.00</td></tr>
+            <tr class="inv-vat"><th scope="row" id="iv-vatl">VAT, from 1 January 2027</th><td id="iv-vat">£180.00</td></tr>
           </tfoot>
         </table>
         <p class="inv-why"><b id="iv-whyl">Example:</b> <span id="iv-why"></span></p>
@@ -865,8 +865,8 @@
           <summary>Show the workings</summary>
           <dl class="inner">
             <dt>Monthly fee</dt><dd id="iv-feew">billed monthly</dd>
-            <dt>Total each month</dt><dd id="iv-totw">£900.00 + £0.00 = £900.00</dd>
-            <dt>VAT</dt><dd id="iv-vatw"></dd>
+            <dt>Total each month, before VAT</dt><dd id="iv-totw">£900.00 + £0.00 = £900.00</dd>
+            <dt>VAT, from 1 January 2027</dt><dd id="iv-vatw">£900.00 × 20% = £180.00, so £900.00 + £180.00 = £1,080.00 with VAT. VAT-registered companies can usually reclaim it.</dd>
             <dt>Terms</dt><dd id="iv-note"></dd>
           </dl>
         </details>
@@ -1051,7 +1051,6 @@
 /* Invoice homepage: three answers pick the plan (turnover over £250,000 means Scale at least); every figure is shown with its working */
 (function(){
   var card=document.querySelector('.inv-card'); if(!card) return;
-  var VAT_REGISTERED=false; /* switch to true once HMRC confirms SJE Capital's VAT registration */
   var P={1:{n:'Startup',m:500,a:425,emp:3},2:{n:'Scale',m:900,a:765,emp:10},3:{n:'Thrive',m:1500,a:1275,emp:25}};
   var LBL={emp:['1 to 3','4 to 10','11 to 25','More than 25'],need:['Just the essentials','Management accounts and tax planning','A finance partner'],turn:['Under £250,000','£250,000 to £1 million','Over £1 million']};
   var s={emp:1,need:1,turn:2,annual:false,ans:{},open:-1};
@@ -1093,14 +1092,8 @@
       $('iv-feew').textContent=s.annual? money(monthlyPence)+' × 85% = '+money(pricePence)+' a month, billed annually' : p.n+' plan, '+money(pricePence)+' billed monthly';
       $('iv-tot').textContent='from '+money(pricePence);
       $('iv-totw').textContent=money(pricePence)+' + £0.00 = '+money(pricePence);
-      if(VAT_REGISTERED){
-        $('iv-vat').textContent=money(pricePence+vatPence);
-        $('iv-vatw').textContent=money(pricePence)+' + '+money(vatPence)+' ('+money(pricePence)+' × 20%). VAT-registered companies can usually reclaim it';
-        $('iv-vatl').textContent='With VAT at 20%';
-      } else {
-        $('iv-vat').textContent='£0.00';
-        $('iv-vatw').textContent='Not charged yet, because my VAT registration with HMRC is in progress. Once registered: '+money(pricePence)+' × 20% = '+money(vatPence)+', which VAT-registered companies can usually reclaim.';
-      }
+      $('iv-vat').textContent=money(vatPence);
+      $('iv-vatw').textContent=money(pricePence)+' × 20% = '+money(vatPence)+', so '+money(pricePence)+' + '+money(vatPence)+' = '+money(pricePence+vatPence)+' with VAT. VAT-registered companies can usually reclaim it.';
     }
     var why;
     if(s.emp===4) why='more than 25 people on payroll, so I will price your exact size.';

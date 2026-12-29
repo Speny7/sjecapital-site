@@ -405,27 +405,18 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
     <h1>Company car tax calculator for directors 2026/27</h1>
-    <p>See the tax on a company car, and whether it leaves you better or worse off than running your own car and claiming mileage. Every step of the working is shown, using HMRC's 2026/27 rates.</p>
+    <p>See the tax on a company car, and whether it leaves you better or worse off than running your own car and claiming mileage. Every step of the working is shown, using HMRC’s 2026/27 rates.</p>
     <p class="fair-note"><strong>A like-for-like comparison.</strong> Both options are measured in the same after-tax money: how much less you end up with personally each year. The company&rsquo;s Corporation Tax relief is already counted, because every pound it spends on the car is a pound it cannot pay you as a dividend.</p>
   </div>
 
@@ -457,7 +448,7 @@
       <label for="p11d">P11D value (list price)</label>
       <input type="text" inputmode="numeric" class="money" id="p11d" value="45,000">
       <details class="info"><summary><span>Where to find it</span></summary>
-        <div class="findit"><strong>Where to find it</strong>The P11D value is the car's list price when new, including VAT, delivery and any optional extras, but not the first registration fee or road tax. You will find it on a company car lease quote, the dealer&rsquo;s or manufacturer&rsquo;s price list, or last year&rsquo;s P11D form if the company already has the car. It is the list price, not what the company actually pays, even for a used car.</div>
+        <div class="findit"><strong>Where to find it</strong>The P11D value is the car’s list price when new, including VAT, delivery and any optional extras, but not the first registration fee or road tax. You will find it on a company car lease quote, the dealer&rsquo;s or manufacturer&rsquo;s price list, or last year&rsquo;s P11D form if the company already has the car. It is the list price, not what the company actually pays, even for a used car.</div>
       </details>
 
       <label for="band">Your Income Tax band</label>
@@ -507,20 +498,20 @@
           <input type="text" inputmode="numeric" class="money" id="pfuel" value="0">
           <label for="fuelpaid">Who pays for private fuel in the company car?</label>
           <select id="fuelpaid"><option value="me">I do</option><option value="co">The company</option></select>
-          <details class="info"><summary><span>More info</span></summary><p class="hint">If the company pays for fuel for private journeys in a petrol, diesel or hybrid car, there is an extra fuel benefit charge of £29,200 &times; the car's percentage, whatever the fuel actually costs. It rarely pays. Electricity for an electric car is not treated as fuel.</p></details>
+          <details class="info"><summary><span>More info</span></summary><p class="hint">If the company pays for fuel for private journeys in a petrol, diesel or hybrid car, there is an extra fuel benefit charge of £29,200 &times; the car’s percentage, whatever the fuel actually costs. It rarely pays. Electricity for an electric car is not treated as fuel.</p></details>
           <label for="bfuel">Fuel or charging for business journeys (per year)</label>
           <input type="text" inputmode="numeric" class="money" id="bfuel" value="0">
-          <label for="ct">Your company's Corporation Tax rate</label>
+          <label for="ct">Your company’s Corporation Tax rate</label>
           <select id="ct"><option value="0.19">19% (profits up to £50,000)</option><option value="0.265">26.5% (profits between £50,000 and £250,000)</option><option value="0.25">25% (profits over £250,000)</option></select>
         </div>
       </details>
 
       <details class="assume"><summary><strong>Assumptions</strong> <span class="assume-count">(5)</span></summary>
         <ul>
-          <li>HMRC's 2026/27 company car percentages, with CO2 rounded down to the nearest 5g/km; the 4% diesel supplement; the £29,200 fuel benefit multiplier; Class 1A National Insurance at 15%; mileage at 55p for the first 10,000 business miles and 25p after.</li>
+          <li>HMRC’s 2026/27 company car percentages, with CO2 rounded down to the nearest 5g/km; the 4% diesel supplement; the £29,200 fuel benefit multiplier; Class 1A National Insurance at 15%; mileage at 55p for the first 10,000 business miles and 25p after.</li>
           <li>The comparison measures how much less you end up with each year. Money the company spends is money it cannot pay you as dividends, so it is converted at your dividend tax rate. The monthly cost of the car is assumed to be the same whether the company or you lease it.</li>
           <li>Leased cars over 50g/km: 15% of the lease payments are not deductible for Corporation Tax. Bought cars: new electric cars get a 100% first-year allowance until 31 March 2027; other cars get 14% a year (50g/km or less) or 6% a year (over 50g/km).</li>
-          <li>Not included: VAT (the company may reclaim some VAT on a lease), and HMRC's temporary easement for some plug-in hybrids tested under the newer Euro 6e-bis standard.</li>
+          <li>Not included: VAT (the company may reclaim some VAT on a lease), and HMRC’s temporary easement for some plug-in hybrids tested under the newer Euro 6e-bis standard.</li>
           <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts.</li>
         </ul>
       </details>
@@ -538,8 +529,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Thinking about a company car?</p>
-        <p class="ns-text">We work out the most tax-efficient way to run your car, set up the benefit reporting and mileage records, and claim every allowance for the company.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I work out the most tax-efficient way to run your car, set up the benefit reporting and mileage records, and claim every allowance for the company.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
@@ -548,7 +539,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Company car tax: <a href="https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim24705" target="_blank" rel="noopener noreferrer">company car appropriate percentages</a> (HMRC manual)</li>
           <li>Scottish Income Tax: <a href="https://www.gov.uk/scottish-income-tax" target="_blank" rel="noopener noreferrer">Scottish Income Tax rates</a></li>
@@ -557,7 +548,7 @@
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/company-car-tax-calculator. 2026/27 rates. Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">Sources: HMRC, <a href="https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim24705" target="_blank" rel="noopener noreferrer">company car appropriate percentages 2026/27</a> and <a href="https://www.gov.uk/government/publications/increase-to-van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans/van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans-for-tax-year-2026-to-2027" target="_blank" rel="noopener noreferrer">fuel benefit charge 2026/27</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Company%20car%20tax">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Company%20car%20tax">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -567,36 +558,31 @@
     <h2>How company car tax works</h2>
     <p>A company car is a perk, so HMRC treats part of its value as extra pay, called a <strong>benefit in kind</strong>. You pay Income Tax on that amount every year, and the company pays National Insurance on it. Here is how the calculator works it out, in three steps.</p>
     <ol>
-      <li><strong>Start with the list price.</strong> This is the car's price when new, including VAT and any extras, known as the P11D value. What the company actually paid, or the lease cost, does not matter.</li>
-      <li><strong>Multiply by the car's percentage.</strong> HMRC sets a percentage by fuel type and CO2 emissions. For 2026/27 it is 4% for a fully electric car and up to 37% for the most polluting petrol and diesel cars. The result is the taxable benefit.</li>
+      <li><strong>Start with the list price.</strong> This is the car’s price when new, including VAT and any extras, known as the P11D value. What the company actually paid, or the lease cost, does not matter.</li>
+      <li><strong>Multiply by the car’s percentage.</strong> HMRC sets a percentage by fuel type and CO2 emissions. For 2026/27 it is 4% for a fully electric car and up to 37% for the most polluting petrol and diesel cars. The result is the taxable benefit.</li>
       <li><strong>Apply the tax rates.</strong> You pay your Income Tax rate on the benefit, and the company pays Class 1A National Insurance at 15%.</li>
     </ol>
     <div class="car-ex">
       <p class="car-ex-h">Example: a £45,000 electric car, for a higher rate taxpayer</p>
       <p>Taxable benefit: <span class="wks"><span class="wks-calc">£45,000 × 4% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£1,800</button></span> a year.</p>
       <p>Your Income Tax: <span class="wks"><span class="wks-calc">£1,800 × 40% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£720</button></span> a year, which is <span class="wks"><span class="wks-calc">£720 ÷ 12 = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£60</button></span> a month.</p>
-      <p>The company's National Insurance: <span class="wks"><span class="wks-calc">£1,800 × 15% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£270</button></span> a year.</p>
+      <p>The company’s National Insurance: <span class="wks"><span class="wks-calc">£1,800 × 15% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£270</button></span> a year.</p>
     </div>
     <p>That is why electric cars are so popular as company cars. The same £45,000 price on a petrol car at 37% gives a taxable benefit of <span class="wks"><span class="wks-calc">£45,000 × 37% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£16,650</button></span>, and <span class="wks"><span class="wks-calc">£16,650 × 40% = </span><button type="button" class="wks-ans" aria-expanded="false" title="Show the working">£6,660</button></span> of Income Tax a year. Use the calculator above for your own car, including whether it beats running your own car and claiming 55p a mile.</p>
-    <p class="car-src">Source: HMRC company car tax rates for 2026/27, linked in the calculator's sources above.</p>
+    <p class="car-src">Source: HMRC company car tax rates for 2026/27, linked in the calculator’s sources above.</p>
   </div>
 </section>
 
 <div class="cta-band">
   <div class="wrap">
     <h2>Get the car decision right</h2>
-    <p>Lease or buy, company or personal, electric or not: the answer depends on your numbers. We look at them for every director we work with. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>Lease or buy, company or personal, electric or not: the answer depends on your numbers. I look at them for every director I work with. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -663,12 +649,12 @@
     document.getElementById('lease-box').hidden=!lease; document.getElementById('buy-box').hidden=lease;
     document.getElementById('card-b').hidden=!lease;
     var r=calc();
-    if(r.stop){ document.getElementById('h-main').textContent='n/a'; document.getElementById('h-title').textContent='Enter the car\'s details to see the result'; document.getElementById('h-sub').textContent=''; ['bik','wa','wb','workings'].forEach(function(id){ document.getElementById(id).innerHTML=''; }); return; }
+    if(r.stop){ document.getElementById('h-main').textContent='n/a'; document.getElementById('h-title').textContent='Enter the car’s details to see the result'; document.getElementById('h-sub').textContent=''; ['bik','wa','wb','workings'].forEach(function(id){ document.getElementById(id).innerHTML=''; }); return; }
     var bandTxt=r.fuel==='ev'?'fully electric: 4%':(r.co2===0?'0g/km: 4%':(r.co2<=50?r.co2+'g/km with '+r.range+' miles of electric range: '+r.pc.base+'%':(r.co2%5?r.co2+'g/km, rounded down to '+(Math.floor(r.co2/5)*5)+'g/km':r.co2+'g/km')+': '+r.pc.base+'%'));
     var b=wrow('Company car percentage',r.pc.pct+'%','',bandTxt+(r.pc.sup?'; plus the '+r.pc.sup+'% diesel supplement: '+r.pc.base+'% + '+r.pc.sup+'% = '+r.pc.pct+'%':''))
       +wrow('Taxable benefit (benefit in kind)',fmt(r.bik),'sub',fmt(r.P)+' \u00d7 '+r.pc.pct+'% = '+fmt(r.bik))
       +wrow('Your Income Tax on the car',fmt(r.itCar),'',fmt(r.bik)+' \u00d7 '+pctTxt(r.it)+'; that is '+fmt(r.itCar)+' \u00f7 12 = '+fmt(r2(r.itCar/12))+' a month')
-      +wrow('Company\'s Class 1A National Insurance',fmt(r.c1aCar),'',fmt(r.bik)+' \u00d7 15%');
+      +wrow('Company’s Class 1A National Insurance',fmt(r.c1aCar),'',fmt(r.bik)+' \u00d7 15%');
     if(r.coFuel) b+=wrow('Fuel benefit',fmt(r.fb),'sub','£29,200 \u00d7 '+r.pc.pct+'% = '+fmt(r.fb))+wrow('Your Income Tax on the fuel benefit',fmt(r.itFuel),'',fmt(r.fb)+' \u00d7 '+pctTxt(r.it))+wrow('Class 1A on the fuel benefit',fmt(r.c1aFuel),'',fmt(r.fb)+' \u00d7 15%');
     document.getElementById('bik').innerHTML=b;
     if(lease){
@@ -703,10 +689,10 @@
       document.getElementById('h-sub').textContent=fmt(r.itCar)+' \u00f7 12 = '+fmt(r2(r.itCar/12))+' a month. In its first year, the company saves '+fmt(r.caRelief)+' of Corporation Tax through capital allowances.';
       document.getElementById('a-h').textContent='Tax relief for the company in the first year';
       var rateTxt=r.rate===1?'100% first-year allowance: new, unused and fully electric (for purchases up to 31 March 2027)':(r.rate===0.14?'14% main rate: 50g/km or less'+(r.co2===0&&!r.isNew?', used':''):'6% special rate: over 50g/km');
-      document.getElementById('wa').innerHTML=wrow('Price paid',fmt(r.price))+wrow('Capital allowance in the first year',fmt(r.allowance),'',fmt(r.price)+' \u00d7 '+pctTxt(r.rate)+' ('+rateTxt+')')+wrow('Corporation Tax saved in the first year',fmt(r.caRelief),'tot',fmt(r.allowance)+' \u00d7 '+pctTxt(r.ct))+wrow('Company\'s Class 1A each year',fmt(r2(r.c1aCar+r.c1aFuel)),'info','deductible for Corporation Tax');
+      document.getElementById('wa').innerHTML=wrow('Price paid',fmt(r.price))+wrow('Capital allowance in the first year',fmt(r.allowance),'',fmt(r.price)+' \u00d7 '+pctTxt(r.rate)+' ('+rateTxt+')')+wrow('Corporation Tax saved in the first year',fmt(r.caRelief),'tot',fmt(r.allowance)+' \u00d7 '+pctTxt(r.ct))+wrow('Company’s Class 1A each year',fmt(r2(r.c1aCar+r.c1aFuel)),'info','deductible for Corporation Tax');
       document.getElementById('wb').innerHTML='';
     }
-    document.getElementById('workings').innerHTML='<h3>How the comparison works</h3><p class="aside">Money the company spends is money it cannot pay you as dividends. So each option is measured as how much less you end up with each year: the company\'s cost after Corporation Tax relief, less the dividend tax you would have paid on it, plus any tax or costs you pay yourself.</p><p class="aside">For a car the company buys, the comparison depends on how long you keep it and what it is worth when sold, so the calculator shows the yearly tax and the first-year tax relief instead.</p>';
+    document.getElementById('workings').innerHTML='<h3>How the comparison works</h3><p class="aside">Money the company spends is money it cannot pay you as dividends. So each option is measured as how much less you end up with each year: the company’s cost after Corporation Tax relief, less the dividend tax you would have paid on it, plus any tax or costs you pay yourself.</p><p class="aside">For a car the company buys, the comparison depends on how long you keep it and what it is worth when sold, so the calculator shows the yearly tax and the first-year tax relief instead.</p>';
   }
   tabs('how-lease','how-buy',function(v){ lease=!v; render(); });
   ['co2','range','p11d','rental','miles','price','running','pfuel','bfuel'].forEach(function(id){ document.getElementById(id).addEventListener('input',render); });
@@ -839,5 +825,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="h-main" data-label-from="sibling" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"company car tax calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

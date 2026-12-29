@@ -407,27 +407,18 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
     <h1>Compound interest calculator</h1>
-    <p>See how money grows when interest earns interest. Enter a starting amount, an optional monthly deposit, a rate and a number of years, and we show the final balance, how much of it is interest, and the whole working, year by year. It works for savings accounts and investments alike.</p>
+    <p>See how money grows when interest earns interest. Enter a starting amount, an optional monthly deposit, a rate and a number of years, and see the final balance, how much of it is interest, and the whole working, year by year. It works for savings accounts and investments alike.</p>
   </div>
 
   <div class="wrap calc-layout">
@@ -441,7 +432,7 @@
       <label for="monthly">Monthly deposit <span style="font-weight:400;color:var(--ink-soft);">(optional)</span></label>
       <input type="text" inputmode="numeric" class="money" id="monthly" value="0">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">How much you add every month. Leave at 0 to see just the starting amount grow. We assume it goes in at the start of each month, so it starts earning straight away.</p>
+        <p class="hint">How much you add every month. Leave at 0 to see just the starting amount grow. This assumes it goes in at the start of each month, so it starts earning straight away.</p>
       </details>
 
       <div class="row">
@@ -486,10 +477,10 @@
             <p class="hint">How much your monthly deposit goes up each year. <strong>By a percentage</strong>: for example 3% to keep pace with pay rises, so £200 a month becomes £206 the next year. <strong>By a fixed amount</strong>: for example £25, so £200 a month becomes £225, then £250. Leave at 0 to keep it the same.</p>
           </details>
 
-          <label for="infl">Show the result in today's money, using inflation of</label>
+          <label for="infl">Show the result in today’s money, using inflation of</label>
           <span class="pct-wrap"><input type="text" inputmode="decimal" id="infl" value="2"></span>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Prices rise over time, so £1 in ten years buys less than £1 today. We divide the final balance by the growth in prices to show what it is worth in today's terms. 2% is the Bank of England's long-term target. Enter 0 to switch this off.</p>
+            <p class="hint">Prices rise over time, so £1 in ten years buys less than £1 today. The final balance is divided by the growth in prices to show what it is worth in today’s terms. 2% is the Bank of England’s long-term target. Enter 0 to switch this off.</p>
           </details>
         </div>
       </details>
@@ -499,7 +490,7 @@
           <li>Deposits go in at the start of each month. Interest is added at the frequency you choose: daily, monthly, or once a year. With once a year, interest builds up on the balance through the year and is paid in at the year end.</li>
           <li>The rate stays the same for the whole period. Real savings rates and investment returns change from year to year.</li>
           <li>No tax is deducted. In reality, savings interest above your Personal Savings Allowance is taxed; investment gains and dividends above their allowances are taxed unless held in an ISA or pension; and money taken out of a pension is taxed as income, apart from the 25% tax-free part.</li>
-          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not financial advice.</li>
+          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not financial advice.</li>
         </ul>
       </details>
     </div>
@@ -515,14 +506,14 @@
           <div><dt>Total monthly deposits</dt><dd id="o-deps">£0.00</dd></div>
           <div><dt>Interest earned</dt><dd id="o-int">£5,669.87</dd></div>
           <div class="total"><dt>Final balance</dt><dd id="o-final">£15,669.87</dd></div>
-          <div id="r-real"><dt id="o-real-l">Worth in today's money (2% inflation a year)</dt><dd id="o-real">£12,854.75</dd></div>
+          <div id="r-real"><dt id="o-real-l">Worth in today’s money (2% inflation a year)</dt><dd id="o-real">£12,854.75</dd></div>
         </dl>
       </div>
 
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="share">36%</b>
         <div class="d-title" id="share-title">of your final balance is interest</div>
-        <div class="d-sub" id="share-sub">You pay in £10,000.00 and interest adds £5,669.87. Most of that arrives in the later years: the last 3 years alone add £1,975.37 of interest, which is compounding at work. Allowing for 2% inflation a year, the final balance is worth £15,669.87 ÷ (1 + 2%)^10 = £12,854.75 in today's money.</div>
+        <div class="d-sub" id="share-sub">You pay in £10,000.00 and interest adds £5,669.87. Most of that arrives in the later years: the last 3 years alone add £1,975.37 of interest, which is compounding at work. Allowing for 2% inflation a year, the final balance is worth £15,669.87 ÷ (1 + 2%)^10 = £12,854.75 in today’s money.</div>
       </div>
 
       <div class="chart">
@@ -534,13 +525,13 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Saving through a limited company?</p>
-        <p class="ns-text">Paying into a pension through your company can let more of your money grow. We work out the most efficient way for you to take and save your profits.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">Paying into a pension through your company can let more of your money grow. I work out the most efficient way for you to take and save your profits.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
         <summary>Show the workings</summary>
-        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Interest or return a year<small>before compounding and before any tax</small></span><span class="amt">4.5%</span></div><div><span class="lbl">Effective annual rate (AER)<small>(1 + 4.5% ÷ 12)^12 − 1, because interest is added monthly</small></span><span class="amt">4.59%</span></div><div><span class="lbl">Interest added each month<small>4.5% ÷ 12, added to the balance at the end of each month</small></span><span class="amt">0.37%</span></div><div><span class="lbl">Starting amount</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus monthly deposits<small>£0.00 × 12 × 10 years</small></span><span class="amt">£0.00</span></div><div class="sub"><span class="lbl">Total paid in</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus interest earned</span><span class="amt">£5,669.87</span></div><div class="tot"><span class="lbl">Final balance</span><span class="amt">£15,669.87</span></div><div class="info"><span class="lbl">In today's money<small>£15,669.87 ÷ (1 + 2%)^10</small></span><span class="amt">£12,854.75</span></div></div><div class="yr-wrap"><table class="yr-table"><thead><tr><th>Year</th><th>Paid in</th><th>Interest</th><th>Balance</th></tr></thead><tbody><tr><td>1</td><td>£0.00</td><td>£459.40</td><td>£10,459.40</td></tr><tr><td>2</td><td>£0.00</td><td>£480.49</td><td>£10,939.89</td></tr><tr><td>3</td><td>£0.00</td><td>£502.57</td><td>£11,442.46</td></tr><tr><td>4</td><td>£0.00</td><td>£525.66</td><td>£11,968.12</td></tr><tr><td>5</td><td>£0.00</td><td>£549.82</td><td>£12,517.94</td></tr><tr><td>6</td><td>£0.00</td><td>£575.08</td><td>£13,093.02</td></tr><tr><td>7</td><td>£0.00</td><td>£601.48</td><td>£13,694.50</td></tr><tr><td>8</td><td>£0.00</td><td>£629.11</td><td>£14,323.61</td></tr><tr><td>9</td><td>£0.00</td><td>£658.01</td><td>£14,981.62</td></tr><tr><td>10</td><td>£0.00</td><td>£688.25</td><td>£15,669.87</td></tr></tbody></table></div></div>
+        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Interest or return a year<small>before compounding and before any tax</small></span><span class="amt">4.5%</span></div><div><span class="lbl">Effective annual rate (AER)<small>(1 + 4.5% ÷ 12)^12 − 1, because interest is added monthly</small></span><span class="amt">4.59%</span></div><div><span class="lbl">Interest added each month<small>4.5% ÷ 12, added to the balance at the end of each month</small></span><span class="amt">0.37%</span></div><div><span class="lbl">Starting amount</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus monthly deposits<small>£0.00 × 12 × 10 years</small></span><span class="amt">£0.00</span></div><div class="sub"><span class="lbl">Total paid in</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus interest earned</span><span class="amt">£5,669.87</span></div><div class="tot"><span class="lbl">Final balance</span><span class="amt">£15,669.87</span></div><div class="info"><span class="lbl">In today’s money<small>£15,669.87 ÷ (1 + 2%)^10</small></span><span class="amt">£12,854.75</span></div></div><div class="yr-wrap"><table class="yr-table"><thead><tr><th>Year</th><th>Paid in</th><th>Interest</th><th>Balance</th></tr></thead><tbody><tr><td>1</td><td>£0.00</td><td>£459.40</td><td>£10,459.40</td></tr><tr><td>2</td><td>£0.00</td><td>£480.49</td><td>£10,939.89</td></tr><tr><td>3</td><td>£0.00</td><td>£502.57</td><td>£11,442.46</td></tr><tr><td>4</td><td>£0.00</td><td>£525.66</td><td>£11,968.12</td></tr><tr><td>5</td><td>£0.00</td><td>£549.82</td><td>£12,517.94</td></tr><tr><td>6</td><td>£0.00</td><td>£575.08</td><td>£13,093.02</td></tr><tr><td>7</td><td>£0.00</td><td>£601.48</td><td>£13,694.50</td></tr><tr><td>8</td><td>£0.00</td><td>£629.11</td><td>£14,323.61</td></tr><tr><td>9</td><td>£0.00</td><td>£658.01</td><td>£14,981.62</td></tr><tr><td>10</td><td>£0.00</td><td>£688.25</td><td>£15,669.87</td></tr></tbody></table></div></div>
       </details>
       <div class="check-hmrc">
         <h3>Check it on GOV.UK</h3>
@@ -550,8 +541,8 @@
         </ul>
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/compound-interest-calculator. Illustrative, not financial advice. SJE Capital Limited, company no. 15837169.</p>
-      <p class="related">Run a limited company? See how much further profit goes when the company pays it into your pension, in our <a href="/pension-vs-dividends-calculator">pension vs dividends calculator</a>, and read <a href="/blog/company-pension-contributions-directors">should your company pay into your pension?</a></p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Compound%20interest">Tell us</a> and we will check it straight away.</p>
+      <p class="related">Run a limited company? See how much further profit goes when the company pays it into your pension, in the <a href="/pension-vs-dividends-calculator">pension vs dividends calculator</a>, and read <a href="/blog/company-pension-contributions-directors">should your company pay into your pension?</a></p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Compound%20interest">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -559,18 +550,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Saving through a limited company?</h2>
-    <p>How you take money out of your company decides how much of it gets to compound. We work out the most efficient mix of salary, dividends and pension for every director we look after. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>How you take money out of your company decides how much of it gets to compound. I work out the most efficient mix of salary, dividends and pension for every director I look after. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -624,12 +610,12 @@
            taxable:false, band:'basic', inc:Math.min(dec('inc'),50), incAmt:num('inc-amt'), incMode:incMode, infl:Math.min(dec('infl'),50)};
     var r=sim(i), real=r2(r.bal/Math.pow(1+i.infl/100,i.years)), netInt=r2(r.totInt-r.totTax);
     set('k-years',i.years); set('final',fmt(r.bal)); set('o-final',fmt(r.bal)); set('o-start',fmt(i.start)); set('o-deps',fmt(r.deps)); set('o-int',fmt(r.totInt)); set('o-real',fmt(real));
-    show('r-real', i.infl>0); set('o-real-l','Worth in today\'s money ('+i.infl+'% inflation a year)');
+    show('r-real', i.infl>0); set('o-real-l','Worth in today’s money ('+i.infl+'% inflation a year)');
     set('final-label', 'from '+fmt(r.paid)+' paid in, at '+i.rate+'% a year ('+pct(r.aer)+' AER)');
     var share=r.bal>0?netInt/r.bal:0;
     set('share', Math.round(share*100)+'%');
     set('share-title', 'of your final balance is interest');
-    set('share-sub', 'You pay in '+fmt(r.paid)+' and interest adds '+fmt(netInt)+'. '+(i.years>=10?'Most of that arrives in the later years: the last '+Math.max(1,Math.round(i.years/3))+' years alone add '+fmt(r.bals[i.years]-r.bals[i.years-Math.max(1,Math.round(i.years/3))]-(r.paids[i.years]-r.paids[i.years-Math.max(1,Math.round(i.years/3))]))+' of interest, which is compounding at work.':'Leave it longer and the interest grows faster, because interest starts earning interest of its own.')+(i.infl>0?' Allowing for '+i.infl+'% inflation a year, the final balance is worth '+fmt(r.bal)+' \u00f7 (1 + '+i.infl+'%)^'+i.years+' = '+fmt(real)+' in today\'s money.':''));
+    set('share-sub', 'You pay in '+fmt(r.paid)+' and interest adds '+fmt(netInt)+'. '+(i.years>=10?'Most of that arrives in the later years: the last '+Math.max(1,Math.round(i.years/3))+' years alone add '+fmt(r.bals[i.years]-r.bals[i.years-Math.max(1,Math.round(i.years/3))]-(r.paids[i.years]-r.paids[i.years-Math.max(1,Math.round(i.years/3))]))+' of interest, which is compounding at work.':'Leave it longer and the interest grows faster, because interest starts earning interest of its own.')+(i.infl>0?' Allowing for '+i.infl+'% inflation a year, the final balance is worth '+fmt(r.bal)+' \u00f7 (1 + '+i.infl+'%)^'+i.years+' = '+fmt(real)+' in today’s money.':''));
     chart(document.getElementById('chart'), [{values:r.bals,color:'#1E6B4A',fill:true,opacity:0.85},{values:r.paids,color:'#C7D4C6',fill:true,opacity:0.95}], i.years);
     var fname={12:'monthly',1:'once a year',365:'daily'}[i.n];
     var w='<div class="wk">'
@@ -641,7 +627,7 @@
       +wrow('Total paid in',fmt(r.paid),'sub')
       +wrow('Plus interest earned',fmt(r.totInt))
       +wrow('Final balance',fmt(r.bal),'tot')
-      +(i.infl>0?wrow('In today\'s money',fmt(real),'info',fmt(r.bal)+' \u00f7 (1 + '+i.infl+'%)^'+i.years):'')
+      +(i.infl>0?wrow('In today’s money',fmt(real),'info',fmt(r.bal)+' \u00f7 (1 + '+i.infl+'%)^'+i.years):'')
       +'</div><div class="yr-wrap"><table class="yr-table"><thead><tr><th>Year</th><th>Paid in</th><th>Interest</th>'+'<th>Balance</th></tr></thead><tbody>'
       +r.rows.map(function(x){ return '<tr><td>'+x.y+'</td><td>'+fmt(x.paid)+'</td><td>'+fmt(x.int)+'</td>'+'<td>'+fmt(x.bal)+'</td></tr>'; }).join('')
       +'</tbody></table></div>';
@@ -769,5 +755,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="final" data-label="Final balance:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"compound interest calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

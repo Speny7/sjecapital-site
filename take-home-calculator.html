@@ -402,27 +402,18 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
     <h1>Director take-home calculator 2026/27</h1>
-    <p>If you own a limited company you can pay yourself a salary, dividends, or a mix. Enter your company's expected profit and we compare the two main ways of doing it, in plain English, with every line of the working shown.</p>
+    <p>If you own a limited company you can pay yourself a salary, dividends, or a mix. Enter your company’s expected profit and compare the two main ways of doing it, in plain English, with every line of the working shown.</p>
   </div>
 
   <div class="wrap calc-layout">
@@ -437,7 +428,7 @@
         <p class="slide-note" id="slide-note"></p>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Your company's profit for the year before you take any salary, dividends or pension out of it. If you are not sure, use last year's profit from your accounts, or your best estimate.</p>
+        <p class="hint">Your company’s profit for the year before you take any salary, dividends or pension out of it. If you are not sure, use last year’s profit from your accounts, or your best estimate.</p>
       </details>
 
       <label for="salary">Director salary in Route A</label>
@@ -458,7 +449,7 @@
         <label for="pension">Employer pension contribution from the company (per year)</label>
         <input type="text" inputmode="numeric" class="money" id="pension" value="0">
         <details class="info"><summary><span>More info</span></summary>
-          <p class="hint">Money the company pays straight into your pension. It reduces the company's Corporation Tax, and nobody pays National Insurance or Income Tax on it. You can normally put in up to £60,000 a year this way. Leave at 0 if none.</p>
+          <p class="hint">Money the company pays straight into your pension. It reduces the company’s Corporation Tax, and nobody pays National Insurance or Income Tax on it. You can normally put in up to £60,000 a year this way. Leave at 0 if none.</p>
         </details>
         <label for="other">Your other taxable income (per year)</label>
         <input type="text" inputmode="numeric" class="money" id="other" value="0">
@@ -473,9 +464,9 @@
           <option value="33795">Plan 4: Scottish student loan</option>
           <option value="25000">Plan 5: started September 2023 or later</option>
         </select>
-        <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master's or PhD)</span></label>
+        <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master’s or PhD)</span></label>
         <details class="info"><summary><span>More info</span></summary>
-          <p class="hint">Student loan repayments are 9% (6% for a Postgraduate Loan) of income above your plan's threshold. On a salary they come through payroll. Dividends count too once your unearned income is over £2,000 in a year, and that part is collected through Self Assessment in January. This is one reason the all-salary route can look better for graduates with large loans: the repayment is spread through the year instead of arriving as one bill.</p>
+          <p class="hint">Student loan repayments are 9% (6% for a Postgraduate Loan) of income above your plan’s threshold. On a salary they come through payroll. Dividends count too once your unearned income is over £2,000 in a year, and that part is collected through Self Assessment in January. This is one reason the all-salary route can look better for graduates with large loans: the repayment is spread through the year instead of arriving as one bill.</p>
         </details>
         <label for="kids">Number of children you receive Child Benefit for</label>
         <select id="kids"><option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
@@ -499,9 +490,9 @@
           <li>Tax year 2026/27 rates. National Insurance is the same UK-wide.</li>
           <li>Corporation Tax uses the full-year limits of £50,000 and £250,000, for a company with a 12-month accounting period and no associated companies. Shorter periods and associated companies reduce both limits.</li>
           <li>Everything not retained or pensioned is taken out of the company in the year.</li>
-          <li>Other income is treated as non-savings income taxed before your company income; we show only the extra tax your company income adds.</li>
+          <li>Other income is treated as non-savings income taxed before your company income; this shows only the extra tax your company income adds.</li>
           <li>Student loan repayments, if a plan is chosen, apply to salary through payroll and to dividends through Self Assessment once unearned income passes £2,000. Ignores benefits in kind and other reliefs.</li>
-          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
+          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
         </ul>
       </details>
     </div>
@@ -546,7 +537,7 @@
           </dl>
         </div>
       </div>
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="saving">£4,894.67</b>
         <div class="d-title" id="saving-title">more in your pocket each year with Route A (£12,570.00 salary + dividends)</div>
         <div class="d-sub" id="saving-label">£46,091.20 versus £41,196.53 on the same £60,000.00 of profit.</div>
@@ -564,8 +555,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Want your salary and dividends set up like this?</p>
-        <p class="ns-text">We check the right split for your company, then run your payroll and dividend paperwork every month, so it stays right all year.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I check the right split for your company, then run your payroll and dividend paperwork every month, so it stays right all year.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <details class="workings">
         <summary>Show the workings</summary>
@@ -573,7 +564,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Income Tax rates and bands: <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer">Income Tax rates and Personal Allowances</a></li>
           <li>Income over £100,000: <a href="https://www.gov.uk/income-tax-rates/income-over-100000" target="_blank" rel="noopener noreferrer">how the Personal Allowance is reduced</a></li>
@@ -587,7 +578,7 @@
         </ul>
       </div>
       <p class="related">Employing staff, or want your own PAYE figures? Try the <a href="/salary-calculator">salary take-home calculator</a>. For the reasoning behind these numbers, read <a href="/blog/director-salary-dividends-2026-27">why £12,570 is usually the right salary, and when it is not</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Director%20take-home">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Director%20take-home">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -595,18 +586,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Your situation is never quite the standard case</h2>
-    <p>Send us your numbers and we will run the real calculation, including anything this tool leaves out, free.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>Send me your numbers and I will run the real calculation, including anything this tool leaves out, free.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
@@ -637,7 +623,7 @@
     if(p>=250000){ var t2=r2(p*0.25); return {tax:t2,note:'main rate 25%',calc:fmt(p)+' \u00d7 25% = '+fmt(t2)}; }
     var exact=p*0.25-(250000-p)*0.015, t=r2(exact), above=r2(p-50000), gross=p*0.25, relief=(250000-p)*0.015;
     var roundNote=Math.abs(exact*100-Math.round(exact*100))>1e-6?', which is '+fmtX(exact)+' before rounding to the penny':'';
-    return {tax:t,note:'19% on the first £50,000 and 26.5% on each pound between £50,000 and £250,000',calc:'£50,000.00 \u00d7 19% = £9,500.00, plus '+fmt(above)+' \u00d7 26.5% = '+fmt(r2(t-9500))+', total '+fmt(t)+'. HMRC\'s formula gives the same: '+fmt(p)+' \u00d7 25% = '+fmtX(gross)+', less marginal relief of (£250,000.00 \u2212 '+fmt(p)+') \u00d7 3/200 = '+fmtX(relief)+roundNote}; }
+    return {tax:t,note:'19% on the first £50,000 and 26.5% on each pound between £50,000 and £250,000',calc:'£50,000.00 \u00d7 19% = £9,500.00, plus '+fmt(above)+' \u00d7 26.5% = '+fmt(r2(t-9500))+', total '+fmt(t)+'. HMRC’s formula gives the same: '+fmt(p)+' \u00d7 25% = '+fmtX(gross)+', less marginal relief of (£250,000.00 \u2212 '+fmt(p)+') \u00d7 3/200 = '+fmtX(relief)+roundNote}; }
   function employerNI(s, ea){ var n=r2(Math.max(0,(s-ST)*0.15)); return ea ? Math.max(0,r2(n-EA)) : n; }
   function personal(other, salary, dividends, region, kids){
     var B = region==='scot' ? SCOT : UK;
@@ -924,5 +910,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="a-take" data-label="Take-home, salary and dividends:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"director take-home calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

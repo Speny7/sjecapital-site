@@ -412,27 +412,18 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
     <h1>Corporation Tax calculator 2026/27</h1>
-    <p>Work out your company's Corporation Tax, including marginal relief, associated companies and shorter accounting periods, with the dates it must be paid and filed. Every step of the working is shown.</p>
+    <p>Work out your company’s Corporation Tax, including marginal relief, associated companies and shorter accounting periods, with the dates it must be paid and filed. Every step of the working is shown.</p>
   </div>
 
   <div class="wrap calc-layout">
@@ -440,14 +431,14 @@
       <label for="profit">Taxable profits for the accounting period</label>
       <input type="text" inputmode="numeric" class="money" id="profit" value="100,000">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Your company's profit after allowable expenses and capital allowances, the figure Corporation Tax is charged on. If you are not sure, your accounts' profit before tax is a reasonable starting point.</p>
+        <p class="hint">Your company’s profit after allowable expenses and capital allowances, the figure Corporation Tax is charged on. If you are not sure, your accounts’ profit before tax is a reasonable starting point.</p>
       </details>
 
       <label for="assoc">Number of associated companies</label>
       <input type="text" inputmode="numeric" id="assoc" value="0">
       <p class="warn" id="assoc-warn" hidden></p>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Companies are usually "associated" if one controls the other, or both are controlled by the same person or group of people. The £50,000 and £250,000 profit limits are shared between associated companies, so each one reaches the higher rates sooner. Count a company even if it was only associated for part of the period: HMRC treats it as associated for the whole period. Dormant companies, and some holding companies that only hold shares, do not count.</p>
+        <p class="hint">Companies are usually “associated” if one controls the other, or both are controlled by the same person or group of people. The £50,000 and £250,000 profit limits are shared between associated companies, so each one reaches the higher rates sooner. Count a company even if it was only associated for part of the period: HMRC treats it as associated for the whole period. Dormant companies, and some holding companies that only hold shares, do not count.</p>
       </details>
 
       <label>Length of the accounting period</label>
@@ -461,7 +452,7 @@
         <p class="warn" id="len-warn" hidden></p>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">An accounting period for Corporation Tax can be up to 12 months long. For a shorter period, such as a company's first period or after changing its year end, the £50,000 and £250,000 limits are reduced in proportion to the number of days, measured against the days in each financial year (366 in a year containing 29 February), as HMRC does.</p>
+        <p class="hint">An accounting period for Corporation Tax can be up to 12 months long. For a shorter period, such as a company’s first period or after changing its year end, the £50,000 and £250,000 limits are reduced in proportion to the number of days, measured against the days in each financial year (366 in a year containing 29 February), as HMRC does.</p>
       </details>
 
       <label for="end">Accounting period ends</label>
@@ -502,8 +493,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Running more than one company?</p>
-        <p class="ns-text">Associated companies, group structures and year-end timing all change how much Corporation Tax you pay. We plan it for every company we look after.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">Associated companies, group structures and year-end timing all change how much Corporation Tax you pay. I plan it for every company I look after.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
@@ -512,18 +503,18 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These calculations follow HMRC's rules. To read them in full, or to check a figure:</p>
+        <p>These calculations follow HMRC’s rules. To read them in full, or to check a figure:</p>
         <ul>
           <li>Rates and limits: <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener noreferrer">Corporation Tax rates and reliefs</a> (GOV.UK)</li>
-          <li>How marginal relief works: <a href="https://www.gov.uk/guidance/corporation-tax-marginal-relief" target="_blank" rel="noopener noreferrer">Marginal Relief for Corporation Tax</a>, and HMRC's own <a href="https://www.gov.uk/marginal-relief-calculator" target="_blank" rel="noopener noreferrer">Marginal Relief calculator</a> (GOV.UK)</li>
-          <li>Associated companies and shorter periods: HMRC's <a href="https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm03900" target="_blank" rel="noopener noreferrer">Company Taxation Manual, CTM03900</a></li>
+          <li>How marginal relief works: <a href="https://www.gov.uk/guidance/corporation-tax-marginal-relief" target="_blank" rel="noopener noreferrer">Marginal Relief for Corporation Tax</a>, and HMRC’s own <a href="https://www.gov.uk/marginal-relief-calculator" target="_blank" rel="noopener noreferrer">Marginal Relief calculator</a> (GOV.UK)</li>
+          <li>Associated companies and shorter periods: HMRC’s <a href="https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm03900" target="_blank" rel="noopener noreferrer">Company Taxation Manual, CTM03900</a></li>
           <li>When to pay: <a href="https://www.gov.uk/pay-corporation-tax/deadline" target="_blank" rel="noopener noreferrer">Pay your Corporation Tax bill: deadlines</a> (GOV.UK)</li>
         </ul>
         <p>For a plain-English walk-through with examples, read <a href="/blog/corporation-tax-marginal-relief-explained">Corporation Tax marginal relief explained</a>.</p>
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/corporation-tax-calculator. Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">Planning how to take the profit out? Try the <a href="/take-home-calculator">director take-home calculator</a>. Source: HMRC, <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener noreferrer">Corporation Tax rates and reliefs</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Corporation%20Tax">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Corporation%20Tax">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -531,18 +522,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Want your Corporation Tax planned, not just calculated?</h2>
-    <p>Timing expenses and pension contributions, capital allowances and how your companies are structured can all reduce your bill. We look at them for every company we look after. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>Timing expenses and pension contributions, capital allowances and how your companies are structured can all reduce your bill. I look at them for every company I look after. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -624,7 +610,7 @@
       if(r.A>r.large) dt+=wrow('Quarterly instalments may apply','','info','profits above '+fmt(r.large)+' ('+limitTxt(LARGE,r).replace(/ = .*$/,'')+') usually mean paying in quarterly instalments instead, unless it is the first period the company has been this large'); }
     document.getElementById('dates').innerHTML=dt;
     var wk='<h3>How marginal relief works</h3><p class="aside">Between the lower and upper limits, tax is charged at the 25% main rate and then reduced by marginal relief: 3/200 \u00d7 (upper limit '+M+' profits). The result is that each pound of profit between the limits is effectively taxed at 26.5%: the 25% main rate plus 1.5% as the relief is withdrawn (25% + 1.5% = 26.5%).</p>';
-    wk+='<p class="aside"><strong>Associated companies</strong> share the limits: with '+r.n+' associated '+(r.n===1?'company':'companies')+', the limits are divided by '+r.share+'.</p>';
+    wk+='<p class="aside"><strong>Associated companies</strong> share the limits: '+(r.n?'with '+r.n+' associated '+(r.n===1?'company':'companies')+', the limits are divided by '+r.share:'you have none, so your company has the full limits')+'.</p>';
     document.getElementById('workings').innerHTML=wk;
   }
   tabs('len-full','len-short',function(v){ shortOn=v; render(); });
@@ -789,5 +775,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
   })();
 })();
 </script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"Corporation Tax calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

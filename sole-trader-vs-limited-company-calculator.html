@@ -387,22 +387,13 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -415,7 +406,7 @@
       <label for="profit">Business profit for the year</label>
       <input type="text" inputmode="numeric" class="money" id="profit" value="60,000" aria-label="Business profit for the year">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Your sales minus your business costs, before any tax and before you pay yourself anything. If you already trade, use last year's figure from your accounts or tax return. If you are starting out, use your best estimate.</p>
+        <p class="hint">Your sales minus your business costs, before any tax and before you pay yourself anything. If you already trade, use last year’s figure from your accounts or tax return. If you are starting out, use your best estimate.</p>
       </details>
 
       <label>How much of it do you need to take out to live on?</label>
@@ -436,7 +427,7 @@
       <label for="costs">Extra yearly cost of running a company</label>
       <input type="text" inputmode="numeric" class="money" id="costs" value="1,000">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">A company needs statutory accounts, a Corporation Tax return, a confirmation statement, payroll for your salary and dividend paperwork, on top of your personal tax return. Accountancy fees are usually several hundred to over a thousand pounds a year more than for a sole trader. We treat this as a company cost, so it reduces the company's tax too. Leave at 0 if you want to compare tax alone.</p>
+        <p class="hint">A company needs statutory accounts, a Corporation Tax return, a confirmation statement, payroll for your salary and dividend paperwork, on top of your personal tax return. Accountancy fees are usually several hundred to over a thousand pounds a year more than for a sole trader. This is treated as a company cost, so it reduces the company’s tax too. Leave at 0 if you want to compare tax alone.</p>
       </details>
 
       <details class="more">
@@ -445,21 +436,21 @@
           <label for="pension">Pension contribution you want to make (per year, the gross amount landing in your pension)</label>
           <input type="text" inputmode="numeric" class="money" id="pension" value="0">
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">How much you want to end up in your pension this year. The two structures get there differently. A sole trader pays in personally: you pay 80% and the provider adds 20% relief, and HMRC extends your basic rate band by the gross amount. A company pays the whole amount in as an employer contribution, which reduces the company's profit before Corporation Tax and carries no National Insurance or personal tax. Leave at 0 to compare without pensions.</p>
+            <p class="hint">How much you want to end up in your pension this year. The two structures get there differently. A sole trader pays in personally: you pay 80% and the provider adds 20% relief, and HMRC extends your basic rate band by the gross amount. A company pays the whole amount in as an employer contribution, which reduces the company’s profit before Corporation Tax and carries no National Insurance or personal tax. Leave at 0 to compare without pensions.</p>
           </details>
           <label for="other">Your other taxable income (per year)</label>
           <input type="text" inputmode="numeric" class="money" id="other" value="0">
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Any income outside this business, such as a part-time job, a pension or rent from a property. HMRC taxes it alongside your business profit or salary, and before any dividends. We show only the extra tax your business adds on top of it. Leave at 0 if none.</p>
+            <p class="hint">Any income outside this business, such as a part-time job, a pension or rent from a property. HMRC taxes it alongside your business profit or salary, and before any dividends. This shows only the extra tax your business adds on top of it. Leave at 0 if none.</p>
           </details>
           <label for="kids">Number of children you receive Child Benefit for</label>
           <select id="kids"><option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">If the higher earner's income goes over £60,000, some Child Benefit is taken back through tax, and all of it once you reach £80,000. A company can help here, because profit left in the company does not count as your income.</p>
+            <p class="hint">If the higher earner’s income goes over £60,000, some Child Benefit is taken back through tax, and all of it once you reach £80,000. A company can help here, because profit left in the company does not count as your income.</p>
           </details>
           <label class="check"><input type="checkbox" id="ea"> <span>The company would have two or more directors, or other employees</span></label>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">By default we assume you would be the company's only director and only employee. A company like that cannot claim the Employment Allowance. If there would be two or more directors, or you would employ staff, the company can usually claim it: a discount of up to £10,500 a year on the National Insurance it pays as an employer, which wipes out the £1,136 charged on your £12,570 salary. It can also make a higher salary worth considering, which you can explore in the director take-home calculator.</p>
+            <p class="hint">By default this assumes you would be the company’s only director and only employee. A company like that cannot claim the Employment Allowance. If there would be two or more directors, or you would employ staff, the company can usually claim it: a discount of up to £10,500 a year on the National Insurance it pays as an employer, which wipes out the £1,136 charged on your £12,570 salary. It can also make a higher salary worth considering, which you can explore in the director take-home calculator.</p>
           </details>
           <label for="region">Where you pay Income Tax</label>
           <select id="region"><option value="uk">England, Wales or Northern Ireland</option><option value="scot">Scotland</option></select>
@@ -473,10 +464,10 @@
         <ul>
           <li>Tax year 2026/27 rates. The company pays you the usual £12,570 salary and the rest as dividends.</li>
           <li>Corporation Tax uses the full-year limits of £50,000 and £250,000, for a company with a 12-month accounting period and no associated companies. Shorter periods and associated companies reduce both limits.</li>
-          <li>Assumes you would be the company's sole director and only employee, so no Employment Allowance, unless you tick the option under "Tailor it to you".</li>
+          <li>Assumes you would be the company’s sole director and only employee, so no Employment Allowance, unless you tick the option under “Tailor it to you”.</li>
           <li>Sole traders pay Class 4 NI only; Class 2 is no longer payable for most.</li>
           <li>Pension contributions, if entered, are personal (relief at source) for the sole trader and employer contributions for the company. Ignores student loans, VAT and the one-off costs of setting up a company.</li>
-          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
+          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
         </ul>
       </details>
     </div>
@@ -502,7 +493,7 @@
             <div class="sched-row"><strong>31 July 2028</strong><p id="s-d2">Second payment on account towards 2027/28.</p><span id="s-a2">£6,944.30</span></div>
             <div class="sched-row"><strong>31 January 2029 onwards</strong><p id="s-d3">The balance for 2027/28, plus the first payment on account for 2028/29. The pattern then repeats each year.</p><span></span></div>
           </div>
-          <p class="note" id="s-sched-note">That first 31 January is £20,832.90, one and a half years of tax at once, which is why we tell every new sole trader to set money aside monthly. If you already pay on account, HMRC will have collected estimates on 31 January and 31 July 2027 and you settle only the difference.</p>
+          <p class="note" id="s-sched-note">That first 31 January is £20,832.90, one and a half years of tax at once, which is why every new sole trader should set money aside monthly. If you already pay on account, HMRC will have collected estimates on 31 January and 31 July 2027 and you settle only the difference.</p>
         </div>
         <div class="route best" id="card-ltd">
           <p class="kicker">Limited company</p>
@@ -526,7 +517,7 @@
           <p class="note" id="l-note" hidden="">Money kept in the company is still yours. It has paid Corporation Tax but no personal tax yet, and you only pay dividend tax if and when you take it out, ideally in a year when your income is lower. Think of it as saved for later rather than lost.</p>
         </div>
       </div>
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="diff">£743.13</b>
         <div class="d-title" id="diff-title">more kept overall as a sole trader on £60,000.00 of profit</div>
         <div class="d-sub" id="diff-sub">£45,368.27 as a company versus £46,111.40 as a sole trader, all of it taken out and spent in the year. Includes £1,000.00 of extra company running costs.</div>
@@ -534,8 +525,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Thinking about setting up a limited company?</p>
-        <p class="ns-text">We check the numbers for your business first, and if a company is right for you, we set it up and run everything from day one.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I check the numbers for your business first, and if a company is right for you, I set it up and run everything from day one.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <details class="workings">
         <summary>Show the workings</summary>
@@ -543,7 +534,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Income Tax rates and bands: <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer">Income Tax rates and Personal Allowances</a></li>
           <li>Self-employed National Insurance: <a href="https://www.gov.uk/self-employed-national-insurance-rates" target="_blank" rel="noopener noreferrer">Self-employed National Insurance rates</a></li>
@@ -553,27 +544,22 @@
           <li>Employment Allowance: <a href="https://www.gov.uk/claim-employment-allowance" target="_blank" rel="noopener noreferrer">Employment Allowance</a></li>
         </ul>
       </div>
-      <p class="related">Already a company director? Fine-tune your salary and dividends in the <a href="/take-home-calculator">director take-home calculator</a>. For the full reasoning behind these numbers, read <a href="/blog/sole-trader-vs-limited-company-2026-27">our article on the choice in 2026/27</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Sole%20trader%20vs%20limited%20company">Tell us</a> and we will check it straight away.</p>
+      <p class="related">Already a company director? Fine-tune your salary and dividends in the <a href="/take-home-calculator">director take-home calculator</a>. For the full reasoning behind these numbers, read <a href="/blog/sole-trader-vs-limited-company-2026-27">my article on the choice in 2026/27</a>.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Sole%20trader%20vs%20limited%20company">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
 
 <div class="cta-band">
   <div class="wrap">
-    <h2>If the numbers point to a company, we will set it up and run it</h2>
-    <p>SJE Capital works with limited companies. If incorporating makes sense for you, we handle the formation, the payroll, the dividends and every filing from day one. Free initial conversation, no obligation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <h2>If the numbers point to a company, I will set it up and run it</h2>
+    <p>SJE Capital works with limited companies. If incorporating makes sense for you, I handle the formation, the payroll, the dividends and every filing from day one. Free initial conversation, no obligation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
@@ -591,7 +577,7 @@
     if(p>=250000){ var t2=r2(p*0.25); return {tax:t2,note:'main rate 25%',calc:fmt(p)+' \u00d7 25% = '+fmt(t2)}; }
     var exact=p*0.25-(250000-p)*0.015, t=r2(exact), above=r2(p-50000), gross=p*0.25, relief=(250000-p)*0.015;
     var roundNote=Math.abs(exact*100-Math.round(exact*100))>1e-6?', which is '+fmtX(exact)+' before rounding to the penny':'';
-    return {tax:t,note:'19% on the first £50,000 and an effective 26.5% above it',calc:'£50,000.00 \u00d7 19% = £9,500.00, plus '+fmt(above)+' \u00d7 26.5% = '+fmt(r2(t-9500))+', total '+fmt(t)+'. HMRC\'s formula gives the same: '+fmt(p)+' \u00d7 25% = '+fmtX(gross)+', less marginal relief of (£250,000.00 \u2212 '+fmt(p)+') \u00d7 3/200 = '+fmtX(relief)+roundNote}; }
+    return {tax:t,note:'19% on the first £50,000 and an effective 26.5% above it',calc:'£50,000.00 \u00d7 19% = £9,500.00, plus '+fmt(above)+' \u00d7 26.5% = '+fmt(r2(t-9500))+', total '+fmt(t)+'. HMRC’s formula gives the same: '+fmt(p)+' \u00d7 25% = '+fmtX(gross)+', less marginal relief of (£250,000.00 \u2212 '+fmt(p)+') \u00d7 3/200 = '+fmtX(relief)+roundNote}; }
   function wrow(label,amt,cls,small){ return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
   var M='\u2212';
   function set(id,v){ var e=document.getElementById(id); if(e) e.textContent=v; }
@@ -647,7 +633,7 @@
       set('s-d1','The full '+fmt(liab)+' for 2026/27, plus a first payment on account of '+fmt(poa)+' towards 2027/28.');
       set('s-d2','Second payment on account towards 2027/28.');
       set('s-d3','The balance for 2027/28, plus the first payment on account for 2028/29. The pattern then repeats each year.');
-      set('s-sched-note','That first 31 January is '+fmt(liab+poa)+', one and a half years of tax at once, which is why we tell every new sole trader to set money aside monthly. If you already pay on account, HMRC will have collected estimates on 31 January and 31 July 2027 and you settle only the difference.');
+      set('s-sched-note','That first 31 January is '+fmt(liab+poa)+', one and a half years of tax at once, which is why every new sole trader should set money aside monthly. If you already pay on account, HMRC will have collected estimates on 31 January and 31 July 2027 and you settle only the difference.');
     } else {
       set('s-poa','How you pay it: the full '+fmt(liab)+' through Self Assessment by 31 January 2028. Bills under £1,000 do not trigger payments on account.');
     }
@@ -684,7 +670,7 @@
       +wrow('Taxable profit',fmt(l.taxableProfit),'sub',l.loss?'a loss: the costs are more than the profit':'')
       +wrow('Less Corporation Tax',M+fmt(l.ct.tax),'',l.ct.calc)
       +wrow('Available after tax',fmt(l.loss?-l.loss:l.avail),'sub')
-      +(l.loss?wrow('Plus loss carried forward',fmt(l.loss),'','there is nothing to pay out this year; the loss can reduce the company\'s Corporation Tax in later years'):'')
+      +(l.loss?wrow('Plus loss carried forward',fmt(l.loss),'','there is nothing to pay out this year; the loss can reduce the company’s Corporation Tax in later years'):'')
       +(l.retained>0?wrow('Less kept in the company',M+fmt(l.retained),'','to reach your '+fmt(drawings)+' target'):'')
       +wrow('Dividends paid to you',fmt(l.div),'sub')
       +'</div><div class="wk">'
@@ -861,5 +847,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="s-take" data-label="Sole trader keeps:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"sole trader vs limited company calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

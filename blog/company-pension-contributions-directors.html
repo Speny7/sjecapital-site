@@ -392,22 +392,13 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources">Free calculators</a><a href="/blog" aria-current="page">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap article">
@@ -468,12 +459,12 @@
         <li>The other <span class="wk"><span class="wk-calc">£10,000 &minus; £2,500 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£7,500,</button></span> taxed at 20%: <span class="wk"><span class="wk-calc">£7,500 &times; 80% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£6,000</button></span> left.</li>
         <li>Total: <span class="wk"><span class="wk-calc">£2,500 + £6,000 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£8,500</button></strong></span>, against £5,204.25 through dividends and £4,086.96 through salary.</li>
       </ul>
-      <p>That gap, before any investment growth, is why pensions are so powerful for directors. You can run your own numbers, with growth over time, in our <a href="/pension-vs-dividends-calculator">pension vs dividends calculator</a>.</p>
+      <p>That gap, before any investment growth, is why pensions are so powerful for directors. You can run your own numbers, with growth over time, in the <a href="/pension-vs-dividends-calculator">pension vs dividends calculator</a>.</p>
 
       <h2>How much the company can pay in</h2>
       <p><strong>The annual allowance is £60,000</strong> for 2026/27. That is the total that can go into all your pensions in a tax year from every source: company contributions, your own contributions and the tax relief added to them. Go over it and you face an annual allowance charge that claws back the relief.</p>
       <p><strong>It is not capped by your salary.</strong> Personal contributions only get tax relief up to 100% of your earnings, which is a real limit for a director on a £12,570 salary. Employer contributions have no such cap, so the company can pay in up to the full allowance however little salary you take.</p>
-      <p><strong>Carry forward</strong> lets you use allowance you did not use in the previous three tax years, once you have used the current year's in full. With the allowance at £60,000 in each of those years, someone who paid nothing in could in principle contribute up to <span class="wk"><span class="wk-calc">£60,000 &times; 4 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£240,000</button></strong></span> in 2026/27. The condition is that you were a member of a registered pension scheme in each year you are carrying forward from, even if nothing was paid in.</p>
+      <p><strong>Carry forward</strong> lets you use allowance you did not use in the previous three tax years, once you have used the current year’s in full. With the allowance at £60,000 in each of those years, someone who paid nothing in could in principle contribute up to <span class="wk"><span class="wk-calc">£60,000 &times; 4 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£240,000</button></strong></span> in 2026/27. The condition is that you were a member of a registered pension scheme in each year you are carrying forward from, even if nothing was paid in.</p>
       <p><strong>High earners have a lower limit.</strong> If your threshold income is over £200,000 and your adjusted income (which includes employer contributions) is over £260,000, the allowance falls by £1 for every £2 above £260,000, down to a minimum of £10,000 at £360,000:</p>
       <ul>
         <li>Reduction: <span class="wk"><span class="wk-calc">(£360,000 &minus; £260,000) &divide; 2 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£50,000</button></span>.</li>
@@ -486,9 +477,9 @@
       <p>For a director who genuinely runs the business, that test is almost always met, even for large contributions. Where HMRC does look harder is where the package seems out of proportion to the work, such as a large contribution for a family member with a minor role, or a big payment made just before a company is closed down. If a contribution fails the test, the company loses its Corporation Tax deduction for the part that fails. It is not taxed on you as a benefit: employer contributions to a registered pension scheme are not a taxable benefit.</p>
 
       <h2>Timing: pay it before the year end</h2>
-      <p>Corporation Tax relief is given in the accounting period in which the contribution is <strong>actually paid</strong>, not when it is agreed or accrued in the accounts. If you want a contribution to reduce this year's Corporation Tax, the money must leave the company bank account before the year end. A decision recorded in the board minutes to pay next month does not count.</p>
+      <p>Corporation Tax relief is given in the accounting period in which the contribution is <strong>actually paid</strong>, not when it is agreed or accrued in the accounts. If you want a contribution to reduce this year’s Corporation Tax, the money must leave the company bank account before the year end. A decision recorded in the board minutes to pay next month does not count.</p>
       <p>This makes the weeks before your year end a natural time to decide, once you know roughly what profit the year has made. It also means you can choose the rate you get relief at: a company with profits between £50,000 and £250,000 is in the marginal relief band, where each extra pound of profit is effectively taxed at 26.5% (the 25% main rate plus 1.5% as marginal relief is withdrawn: <span class="wk"><span class="wk-calc">25% + 1.5% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">26.5%</button></span>), so a contribution that brings profit down saves 26.5p in every pound.</p>
-      <p><strong>Very large jumps in contributions.</strong> If the company suddenly pays far more than it did the year before, HMRC can make it wait for part of the tax relief. This only happens when both of these apply: this year's contributions are more than 210% of last year's, and the "excess" (this year's contributions minus 110% of last year's) is £500,000 or more. For example, a company that paid £100,000 last year and pays £700,000 this year:</p>
+      <p><strong>Very large jumps in contributions.</strong> If the company suddenly pays far more than it did the year before, HMRC can make it wait for part of the tax relief. This only happens when both of these apply: this year’s contributions are more than 210% of last year’s, and the “excess” (this year’s contributions minus 110% of last year’s) is £500,000 or more. For example, a company that paid £100,000 last year and pays £700,000 this year:</p>
       <ul>
         <li>110% of last year: <span class="wk"><span class="wk-calc">£100,000 &times; 110% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£110,000</button></span>.</li>
         <li>The excess: <span class="wk"><span class="wk-calc">£700,000 &minus; £110,000 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£590,000</button></span>. That is over £500,000, so the relief on it is spread over two years.</li>
@@ -510,7 +501,7 @@
 
       <h2>The honest summary</h2>
       <p>If you can afford to lock the money away, an employer pension contribution is the most tax-efficient way to take profit out of your company: the full amount goes in, the company saves Corporation Tax, and nobody pays National Insurance. The limits are generous for most directors, the deductibility test is rarely a problem for working directors, and the timing rule is simple: pay before the year end. The trade-offs are access and the tax when you draw it, which is why the right amount is a balance with salary, dividends and money kept in the company.</p>
-      <p>We work out that balance for every director we look after at the start of each year and again before each year end, and make sure every contribution is paid in time to count.</p>
+      <p>I work out that balance for every director I look after at the start of each year and again before each year end, and make sure every contribution is paid in time to count.</p>
 
       <h2>Common questions</h2>
       <div class="faq">
@@ -523,12 +514,12 @@
         <h3>When can I take money out of my pension?</h3>
         <p>From age 55 at present. The minimum pension age rises to 57 on 6 April 2028.</p>
         <h3>Can I use allowance I did not use in earlier years?</h3>
-        <p>Yes. Carry forward lets you use unused allowance from the previous three tax years, once this year's allowance is used, provided you were a member of a registered pension scheme in each of those years.</p>
+        <p>Yes. Carry forward lets you use unused allowance from the previous three tax years, once this year’s allowance is used, provided you were a member of a registered pension scheme in each of those years.</p>
         <h3>Do directors get tax relief on pension contributions?</h3>
         <p>Yes. When your company pays into your pension, it deducts the contribution from its profits, so it saves Corporation Tax, and you pay no Income Tax or National Insurance on it going in. The total from all sources must stay within your annual allowance, £60,000 in 2026/27.</p>
       </div>
 
-      <p class="sources">Sources: HMRC guidance on GOV.UK for the <a href="https://www.gov.uk/tax-on-your-private-pension/annual-allowance" target="_blank" rel="noopener noreferrer">pension annual allowance</a>, <a href="https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief" target="_blank" rel="noopener noreferrer">pension tax relief</a> and HMRC's Business Income Manual on <a href="https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim46035" target="_blank" rel="noopener noreferrer">employer pension contributions</a>. Figures correct for the 2026/27 tax year and reviewed September 2026. General guidance, not financial advice. For pension investment decisions, speak to a regulated financial adviser.</p>
+      <p class="sources">Sources: HMRC guidance on GOV.UK for the <a href="https://www.gov.uk/tax-on-your-private-pension/annual-allowance" target="_blank" rel="noopener noreferrer">pension annual allowance</a>, <a href="https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief" target="_blank" rel="noopener noreferrer">pension tax relief</a> and HMRC’s Business Income Manual on <a href="https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim46035" target="_blank" rel="noopener noreferrer">employer pension contributions</a>. Figures correct for the 2026/27 tax year and reviewed September 2026. General guidance, not financial advice. For pension investment decisions, speak to a regulated financial adviser.</p>
 
       <div class="author-box"><p class="kicker">About the author</p><p><strong>Spencer Elbert</strong> is the founder of SJE Capital, a UK accountancy and bookkeeping practice for limited companies. He is an ICB Certified bookkeeper, a Xero Certified Advisor and holds the CIMA Diploma in Management Accounting, with more than eight years of experience helping directors keep their numbers right. <a href="https://www.linkedin.com/in/spencerelbert/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p></div>
 
@@ -543,7 +534,7 @@
       <div class="aside-card">
         <strong>Rather have this handled?</strong>
         <p>Fixed monthly fees, plain-English advice, and every deadline tracked for you.</p>
-        <a class="btn" href="/#contact">Get a free consultation</a>
+        <a class="btn" href="/#quote">Get my price</a>
       </div>
       <div class="aside-links">
         <p class="toc-title">Useful references</p>
@@ -560,18 +551,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Want your pension contributions planned properly?</h2>
-    <p>We work out how much to pay in alongside your salary and dividends, check your allowances, and make sure every contribution is paid in time to count. Free initial conversation. See <a href="/blog/accountant-cost-growing-limited-company">what limited company accounts cost</a> with us.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>I work out how much to pay in alongside your salary and dividends, check your allowances, and make sure every contribution is paid in time to count. Free initial conversation. See <a href="/blog/accountant-cost-growing-limited-company">what limited company accounts cost</a> with me.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -609,7 +595,7 @@
   var WPM = 220;
   var mins = Math.max(1, Math.round(words / WPM));
   el.textContent = mins + ' minute read';
-  el.setAttribute('data-tip', 'How we calculate this: the article is ' + words.toLocaleString('en-GB') + ' words, and most adults read around ' + WPM + ' words a minute, so we divide one by the other and round. The 1-minute read is a summary, not a speed test.');
+  el.setAttribute('data-tip', 'How this is worked out: the article is ' + words.toLocaleString('en-GB') + ' words, and most adults read around ' + WPM + ' words a minute, so one is divided by the other and rounded. The 1-minute read is a summary, not a speed test.');
 })();
 </script>
 
@@ -670,5 +656,19 @@
 })();
 </script>
 <script src="/consent.js" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"company pension contributions directors",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

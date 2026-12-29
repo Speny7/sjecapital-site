@@ -369,22 +369,13 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -421,7 +412,7 @@
       </div>
       <details class="info"><summary><span>More info</span></summary>
         <p class="hint">Most employees are put into a pension automatically once they earn over £10,000 a year.</p>
-      <div class="findit"><strong>Where to find it</strong>Look for a pension line on your payslip. If there is one, choose Yes. The percentages are usually on your pension provider's welcome letter or app.</div>
+      <div class="findit"><strong>Where to find it</strong>Look for a pension line on your payslip. If there is one, choose Yes. The percentages are usually on your pension provider’s welcome letter or app.</div>
       </details>
 
       <div class="sub" id="pen-box" hidden>
@@ -459,10 +450,10 @@
         <option value="25000">Plan 5: started September 2023 or later</option>
       </select>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Repayments are taken automatically from your pay once you earn over your plan's threshold: 9% of everything above it. Your plan depends on when and where you studied.</p>
-      <div class="findit"><strong>Where to find it</strong>Log in to your Student Loans Company account, or <a href="https://www.gov.uk/repaying-your-student-loan/which-repayment-plan-you-are-on" target="_blank" rel="noopener noreferrer">check which plan you are on at GOV.UK</a>. Your payslip may also show "SL" or "PGL" deductions.</div>
+        <p class="hint">Repayments are taken automatically from your pay once you earn over your plan’s threshold: 9% of everything above it. Your plan depends on when and where you studied.</p>
+      <div class="findit"><strong>Where to find it</strong>Log in to your Student Loans Company account, or <a href="https://www.gov.uk/repaying-your-student-loan/which-repayment-plan-you-are-on" target="_blank" rel="noopener noreferrer">check which plan you are on at GOV.UK</a>. Your payslip may also show “SL” or “PGL” deductions.</div>
       </details>
-      <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master's or PhD)</span></label>
+      <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master’s or PhD)</span></label>
       <p class="hint">Repaid at 6% of pay above £21,000, on top of any undergraduate loan.</p>
 
       <details class="more">
@@ -471,19 +462,19 @@
           <label for="bonus">One-off bonus this tax year</label>
           <input type="text" inputmode="numeric" class="money" id="bonus" value="0">
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Any extra one-off pay, such as a Christmas or performance bonus. It is taxed like normal pay. Leave at 0 if none. We assume no pension is taken from it.</p>
+            <p class="hint">Any extra one-off pay, such as a Christmas or performance bonus. It is taxed like normal pay. Leave at 0 if none. This assumes no pension is taken from it.</p>
           </details>
 
           <label for="car">Company car: P11D value</label>
           <input type="text" inputmode="numeric" class="money" id="car" value="0">
           <details class="info"><summary><span>More info</span></summary>
             <p class="hint">Leave at 0 if you do not have a company car. The P11D value is what the car cost <em>new</em>, including VAT, delivery and any optional extras, but not the first registration fee or road tax. It is not what your employer actually paid for it.</p>
-          <div class="findit"><strong>Where to find it</strong>Your employer's P11D form (they give you one each July), the car's original order form, or search the make, model and trim on the manufacturer's website or a site like Parkers.</div>
+          <div class="findit"><strong>Where to find it</strong>Your employer’s P11D form (they give you one each July), the car’s original order form, or search the make, model and trim on the manufacturer’s website or a site like Parkers.</div>
           </details>
           <label for="car-pct">Car benefit rate</label>
           <span class="pct-wrap"><input type="text" inputmode="decimal" id="car-pct" value="4" aria-label="Car benefit rate"></span>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">HMRC taxes you on a percentage of the car's value every year, as if it were extra salary. The percentage depends on the car's CO2 emissions: fully electric cars are 4% in 2026/27; plug-in hybrids are 4% to 16% depending on their electric-only range; petrol and diesel cars are 17% to 37% depending on CO2, with 4% more for older diesels that do not meet the RDE2 standard (still capped at 37%).</p>
+            <p class="hint">HMRC taxes you on a percentage of the car’s value every year, as if it were extra salary. The percentage depends on the car’s CO2 emissions: fully electric cars are 4% in 2026/27; plug-in hybrids are 4% to 16% depending on their electric-only range; petrol and diesel cars are 17% to 37% depending on CO2, with 4% more for older diesels that do not meet the RDE2 standard (still capped at 37%).</p>
           <div class="findit"><strong>Where to find it</strong>Your P11D form shows the exact percentage. Enter it above; 4% is the rate for a fully electric car.</div>
           </details>
 
@@ -497,12 +488,12 @@
           <label for="other">Your other taxable income (per year)</label>
           <input type="text" inputmode="numeric" class="money" id="other" value="0">
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Income outside this job, such as a second job, a pension in payment or rent from a property. HMRC taxes it alongside your salary, so it can push your salary into a higher band and counts towards the Child Benefit charge. We show only the extra tax your salary carries as a result; the tax on the other income itself is collected separately. Leave at 0 if none.</p>
+            <p class="hint">Income outside this job, such as a second job, a pension in payment or rent from a property. HMRC taxes it alongside your salary, so it can push your salary into a higher band and counts towards the Child Benefit charge. This shows only the extra tax your salary carries as a result; the tax on the other income itself is collected separately. Leave at 0 if none.</p>
           </details>
           <label for="kids">Number of children you receive Child Benefit for</label>
           <select id="kids"><option value="0">None</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Child Benefit is a payment for parents of children under 16 (or under 20 if still in education). If you or your partner earn over £60,000 a year, some of it is taken back through tax, and all of it once you earn £80,000. Only the higher earner's income counts. Pension contributions reduce the income that is counted.</p>
+            <p class="hint">Child Benefit is a payment for parents of children under 16 (or under 20 if still in education). If you or your partner earn over £60,000 a year, some of it is taken back through tax, and all of it once you earn £80,000. Only the higher earner’s income counts. Pension contributions reduce the income that is counted.</p>
           </details>
 
           <label for="region">Where you pay Income Tax</label>
@@ -515,11 +506,11 @@
 
       <details class="assume"><summary><strong>Assumptions</strong> <span class="assume-count">(5)</span></summary>
         <ul>
-          <li>Tax year 2026/27. Other income is taxed alongside your salary; we show the extra tax it causes on your salary, not the tax on the other income itself. Tax codes are applied as a simple allowance; HMRC uses them slightly differently in payroll, so pennies may differ.</li>
+          <li>Tax year 2026/27. Other income is taxed alongside your salary; this shows the extra tax it causes on your salary, not the tax on the other income itself. Tax codes are applied as a simple allowance; HMRC uses them slightly differently in payroll, so pennies may differ.</li>
           <li>Pension percentages apply to your whole basic salary, as most schemes do. Some schemes use a narrower band of earnings.</li>
           <li>NI is worked out on an annual basis; a bonus paid in one month can attract slightly different NI for monthly-paid employees.</li>
           <li>Benefits in kind carry Income Tax for you and 15% Class 1A NI for the employer, but no employee NI.</li>
-          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
+          <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
         </ul>
       </details>
     </div>
@@ -568,7 +559,7 @@
         </div>
       </div>
 
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="keep">72p</b>
         <div class="d-title">For every extra £1 you earn, this is what you keep</div>
         <div class="d-sub" id="keep-sub">The other 28p goes on Income Tax and National Insurance. Accountants call this your marginal rate.</div>
@@ -577,8 +568,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Employing staff through your company?</p>
-        <p class="ns-text">We run payroll, workplace pensions and the monthly submissions to HMRC for limited companies, for one fixed monthly fee.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I run payroll, workplace pensions and the monthly submissions to HMRC for limited companies, for one fixed monthly fee.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <details class="workings">
         <summary>Show the workings</summary>
@@ -586,7 +577,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Income Tax rates and bands: <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer">Income Tax rates and Personal Allowances</a></li>
           <li>Income over £100,000: <a href="https://www.gov.uk/income-tax-rates/income-over-100000" target="_blank" rel="noopener noreferrer">how the Personal Allowance is reduced</a></li>
@@ -598,7 +589,7 @@
         </ul>
       </div>
       <p class="related">Paying yourself through your own company? Use the <a href="/take-home-calculator">director take-home calculator</a> instead, and read <a href="/blog/director-salary-dividends-2026-27">why £12,570 is usually the right salary for a director</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Salary%20take-home">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Salary%20take-home">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -606,18 +597,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Hiring your first employee?</h2>
-    <p>Payroll, pensions auto-enrolment and RTI submissions are included in every SJE Capital plan. We will set it up and run it for you.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>Payroll, pensions auto-enrolment and RTI submissions are included in every SJE Capital plan. I will set it up and run it for you.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
@@ -688,7 +674,7 @@
   function render(){
     var i=read(), r=calc(i), r2=calc(Object.assign({},i,{g:i.g+1000})), r0=calc(Object.assign({},i,{bonus:0}));
     var keep=Math.max(0,(r2.take-r.take)/1000);
-    show('tc-warn', ownCode && !r.tcOk); set('tc-warn','We do not recognise that tax code, so the standard 1257L is being used. Check it against your payslip.');
+    show('tc-warn', ownCode && !r.tcOk); set('tc-warn','That tax code is not recognised, so the standard 1257L is being used. Check it against your payslip.');
     set('gross-out',fmt(i.g)); set('gross-out2',fmt(r.pay)); set('bonus-out',fmt(i.bonus)); set('bik-out',fmt(r.bik));
     set('take-month',fmt(Math.round(r.take/12*100)/100)); set('take-year',fmt(r.take)); set('take',fmt(r.take));
     set('it',fmt(r.it.tax)); set('ni',fmt(r.ni)); set('emp-pen',fmt(r.empPen)); set('sl',fmt(r.sl)); set('cb',fmt(r.cb)); set('bonus-net',fmt(r.take-r0.take));
@@ -852,5 +838,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="take-month" data-label="Take-home a month:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"salary calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

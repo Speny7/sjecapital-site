@@ -432,22 +432,13 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -463,13 +454,13 @@
         <button type="button" id="mode-dir" aria-pressed="false">Salary and dividends</button>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Choose <strong>Salary and dividends</strong> if you are a company director who pays yourself partly in dividends. Dividend tax is part of Income Tax, so it is included in the split, just as it is in HMRC's summary.</p>
+        <p class="hint">Choose <strong>Salary and dividends</strong> if you are a company director who pays yourself partly in dividends. Dividend tax is part of Income Tax, so it is included in the split, just as it is in HMRC’s summary.</p>
       </details>
 
       <label for="salary">Salary (per year, before tax)</label>
       <input type="text" inputmode="numeric" class="money" id="salary" value="35,000">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Your gross pay for the year, before Income Tax and National Insurance. Include any bonus. Your P60 or your final payslip of the tax year shows it as "pay" or "taxable pay to date".</p>
+        <p class="hint">Your gross pay for the year, before Income Tax and National Insurance. Include any bonus. Your P60 or your final payslip of the tax year shows it as “pay” or “taxable pay to date”.</p>
       </details>
 
       <label>Tax code</label>
@@ -508,10 +499,10 @@
       <details class="assume"><summary><strong>Assumptions</strong> <span class="assume-count">(6)</span></summary>
         <ul>
           <li>Your tax includes Income Tax and National Insurance on salary, and dividend tax on dividends. If you enter your own tax code, it is applied to your salary; any tax-free allowance your salary does not use counts towards your dividends.</li>
-          <li><strong>Two different years.</strong> Your tax is worked out at this year's (2026/27) rates. The spending split is from 2024/25, the most recent year the government has published. A year's split can only be worked out after that year ends, so it is always a year or two behind. The shares change only slowly, and we update the split as soon as a newer one is published.</li>
-          <li><strong>How your tax is split.</strong> We give each area the same share of your tax as its share of government spending. For example, the government spent £241.8 billion on health out of £1,156.2 billion in total: £241.8bn ÷ £1,156.2bn = 0.2091, so 20.9p of every £1 of your tax is counted as health. HM Treasury also shows rounded percentages, but they add up to 100.1%, so using them would split slightly more than all of your tax; using the actual £ billion amounts splits it exactly.</li>
+          <li><strong>Two different years.</strong> Your tax is worked out at this year’s (2026/27) rates. The spending split is from 2024/25, the most recent year the government has published. A year’s split can only be worked out after that year ends, so it is always a year or two behind. The shares change only slowly, and I update the split as soon as a newer one is published.</li>
+          <li><strong>How your tax is split.</strong> I give each area the same share of your tax as its share of government spending. For example, the government spent £241.8 billion on health out of £1,156.2 billion in total: £241.8bn ÷ £1,156.2bn = 0.2091, so 20.9p of every £1 of your tax is counted as health. HM Treasury also shows rounded percentages, but they add up to 100.1%, so using them would split slightly more than all of your tax; using the actual £ billion amounts splits it exactly.</li>
           <li>The split is illustrative: taxes are not earmarked for particular services, and spending is also paid for by other taxes and by borrowing (a £153 billion deficit in 2024/25).</li>
-          <li>Covers Income Tax and National Insurance only, like HMRC's summary. VAT, Council Tax, student loan repayments and your employer's National Insurance are not included.</li>
+          <li>Covers Income Tax and National Insurance only, like HMRC’s summary. VAT, Council Tax, student loan repayments and your employer’s National Insurance are not included.</li>
           <li>Figures are worked to the penny. Each area is rounded to the nearest penny; if the rounded areas differ from your total by a penny or two, that difference is shown as its own line so everything adds up exactly.</li>
         </ul>
       </details>
@@ -522,7 +513,7 @@
         <p class="fu-title">Figures used</p>
         <div class="fu-row"><span>Your tax</span><b>2026/27 rates</b></div>
         <div class="fu-row"><span>How it is split</span><b>2024/25 government spending</b></div>
-        <p class="fu-note">The split is published by HM Treasury (updated 4 March 2026) and is the latest available. A year's split can only be worked out after that year ends, so there is no 2026/27 split yet. We will update it when the next one is published.</p>
+        <p class="fu-note">The split is published by HM Treasury (updated 4 March 2026) and is the latest available. A year’s split can only be worked out after that year ends, so there is no 2026/27 split yet. I will update it when the next one is published.</p>
       </div>
       <div class="headline-diff">
         <b id="h-total">£6,280.40</b>
@@ -543,17 +534,17 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Run a limited company?</p>
-        <p class="ns-text">How you pay yourself, through salary, dividends and pension, changes how much tax you pay. We plan it for every director we look after.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">How you pay yourself, through salary, dividends and pension, changes how much tax you pay. I plan it for every director I look after.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
         <summary>Show the workings</summary>
-        <div class="inner" id="workings"><h3>1. Your tax for 2026/27</h3><div class="wk"><div><span class="lbl">Salary</span><span class="amt">£35,000.00</span></div><div><span class="lbl">Personal Allowance<small>the first £12,570 of income is tax-free</small></span><span class="amt">£12,570.00</span></div><div><span class="lbl">UK Income Tax on salary<small>£22,430.00 at 20% = £4,486.00</small></span><span class="amt">£4,486.00</span></div><div><span class="lbl">National Insurance on salary<small>8% of salary between £12,570 and £50,270 = £1,794.40</small></span><span class="amt">£1,794.40</span></div><div class="tot"><span class="lbl">Your total tax<small>£4,486.00 + £1,794.40 = £6,280.40</small></span><span class="amt">£6,280.40</span></div></div><h3>2. How it is split</h3><p class="aside">In 2024/25, the latest year published, the government spent £246.1bn + £241.8bn + £137.8bn + £124.7bn + £118.7bn + £63.6bn + £51.4bn + £46.4bn + £40.4bn + £23.0bn + £22.3bn + £17.1bn + £14.5bn + £7.7bn + £0.7bn = <strong>£1,156.2bn</strong> across the 15 areas. Each area gets the same share of your tax as its share of that spending: <strong>your tax × the area's spending ÷ total spending</strong>. For health: £241.8bn ÷ £1,156.2bn = 0.2091, or 20.9p in every £1, and your share is £6,280.40 × £241.8bn ÷ £1,156.2bn = £1,313.44. Each line in the list shows the same working for its area. We use the £ billion amounts because they add up exactly; HM Treasury's rounded percentages add up to 100.1%.</p></div>
+        <div class="inner" id="workings"><h3>1. Your tax for 2026/27</h3><div class="wk"><div><span class="lbl">Salary</span><span class="amt">£35,000.00</span></div><div><span class="lbl">Personal Allowance<small>the first £12,570 of income is tax-free</small></span><span class="amt">£12,570.00</span></div><div><span class="lbl">UK Income Tax on salary<small>£22,430.00 at 20% = £4,486.00</small></span><span class="amt">£4,486.00</span></div><div><span class="lbl">National Insurance on salary<small>8% of salary between £12,570 and £50,270 = £1,794.40</small></span><span class="amt">£1,794.40</span></div><div class="tot"><span class="lbl">Your total tax<small>£4,486.00 + £1,794.40 = £6,280.40</small></span><span class="amt">£6,280.40</span></div></div><h3>2. How it is split</h3><p class="aside">In 2024/25, the latest year published, the government spent £246.1bn + £241.8bn + £137.8bn + £124.7bn + £118.7bn + £63.6bn + £51.4bn + £46.4bn + £40.4bn + £23.0bn + £22.3bn + £17.1bn + £14.5bn + £7.7bn + £0.7bn = <strong>£1,156.2bn</strong> across the 15 areas. Each area gets the same share of your tax as its share of that spending: <strong>your tax × the area’s spending ÷ total spending</strong>. For health: £241.8bn ÷ £1,156.2bn = 0.2091, or 20.9p in every £1, and your share is £6,280.40 × £241.8bn ÷ £1,156.2bn = £1,313.44. Each line in the list shows the same working for its area. I use the £ billion amounts because they add up exactly; HM Treasury’s rounded percentages add up to 100.1%.</p></div>
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Income Tax rates and bands: <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer">Income Tax rates and Personal Allowances</a></li>
           <li>Employee National Insurance: <a href="https://www.gov.uk/national-insurance/how-much-you-pay" target="_blank" rel="noopener noreferrer">National Insurance: how much you pay</a></li>
@@ -561,7 +552,7 @@
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/where-do-my-taxes-go. Spending split: HM Treasury, How public spending was calculated in your tax summary (2024/25). Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">Run a limited company? Read <a href="/blog/director-salary-dividends-2026-27">how to pay yourself tax-efficiently as a director</a>. See your full take-home pay in the <a href="/salary-calculator">salary calculator</a>, or compare salary and dividends in the <a href="/take-home-calculator">director take-home calculator</a>. Source: HM Treasury, <a href="https://www.gov.uk/government/publications/how-public-spending-was-calculated-in-your-tax-summary" target="_blank" rel="noopener noreferrer">How public spending was calculated in your tax summary</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Where%20do%20my%20taxes%20go">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Where%20do%20my%20taxes%20go">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -569,18 +560,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Want to keep more of it, legally?</h2>
-    <p>For company directors, how you take money out of the business makes a real difference to the tax you pay. We plan salary, dividends and pension contributions for every director we look after. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>For company directors, how you take money out of the business makes a real difference to the tax you pay. I plan salary, dividends and pension contributions for every director I look after. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -590,7 +576,7 @@
   var PA_FULL=12570, PT=12570, UEL=50270, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]}, DIV={tops:[37700,125140,Infinity],rates:[0.1075,0.3575,0.3935]};
   // HM Treasury, 2024/25 spending by area (£bn), as used in HMRC Annual Tax Summaries
   var AREAS=[['Welfare',246.1,21.3,'Benefits, tax credits, public sector pensions and social care, excluding the State Pension'],['Health',241.8,20.9,'The NHS and all public spending on health'],['State Pension',137.8,11.9,'State Pension payments'],['National debt interest',124.7,10.8,'Interest on the money the government has borrowed'],['Education',118.7,10.3,'Schools, colleges and universities'],['Defence',63.6,5.5,'The armed forces and defence'],['Public order and safety',51.4,4.4,'Police, courts, prisons and fire services'],['Transport',46.4,4.0,'Roads, railways and public transport'],['Business and industry',40.4,3.5,'Support for business, industry and the economy'],['Government administration',23.0,2.0,'Running central government'],['Housing and utilities',22.3,1.9,'Housing and community services, such as street lights'],['Environment',17.1,1.5,'Environmental protection, such as waste and pollution control'],['Culture',14.5,1.3,'Sport, libraries, museums and the arts'],['Overseas aid',7.7,0.7,'International development'],['Payments to the EU',0.7,0.1,'Outstanding payments to the European Union']];
-  var INC={"Welfare": ["Benefits for people of working age, including Universal Credit and unemployment benefits", "Tax credits", "Support for people who are sick or disabled", "Housing Benefit and other help with housing costs", "Child Benefit and other support for families", "Social care, such as care homes and help at home", "Pensions for retired public sector workers, such as nurses, teachers and the armed forces", "It does not include the State Pension, which is shown separately"], "Health": ["NHS hospitals", "GPs, dentists and other community and outpatient services", "Prescriptions, medicines and medical equipment", "Public health services, such as vaccinations and screening", "Medical research funded by the government"], "State Pension": ["State Pension payments to pensioners in Great Britain and abroad, including the basic and new State Pension", "HM Treasury takes this figure from the Office for Budget Responsibility, because it is not published separately in the main spending statistics"], "National debt interest": ["Interest the government pays on the money it has borrowed, such as government bonds (gilts) and National Savings", "It is the cost of past and present borrowing, not repayment of the debt itself"], "Education": ["Nursery and primary schools", "Secondary schools", "Colleges and universities", "Support services, such as school transport", "Research in education"], "Defence": ["The Army, Royal Navy and Royal Air Force", "Military equipment and bases", "Civil defence and emergency planning", "Military aid to other countries and defence research"], "Public order and safety": ["Police", "Fire and rescue services", "Courts and the justice system", "Prisons", "Research in public order and safety"], "Transport": ["Roads and motorways", "Railways", "Local public transport, such as buses and trams", "Air and water transport"], "Business and industry": ["Employment services and support for the economy", "Agriculture, forestry and fishing", "Energy, including fuel and power", "Manufacturing, construction and communications", "Research and development for business and industry"], "Government administration": ["Running Parliament and central government departments", "Collecting taxes, including the cost of HMRC", "The UK\'s diplomatic service and foreign affairs", "It does not include debt interest, overseas aid or payments to the EU, which are shown separately"], "Housing and utilities": ["Building and improving housing", "Community development", "Water supply", "Street lighting"], "Environment": ["Waste collection and management", "Sewerage and waste water", "Reducing pollution", "Protecting wildlife and the countryside"], "Culture": ["Sport and recreation facilities", "Libraries, museums, galleries and the arts", "Broadcasting and publishing services", "Religious and other community services"], "Overseas aid": ["Aid and development support for other countries"], "Payments to the EU": ["Outstanding payments under the UK\'s financial settlement for leaving the European Union"]};
+  var INC={"Welfare": ["Benefits for people of working age, including Universal Credit and unemployment benefits", "Tax credits", "Support for people who are sick or disabled", "Housing Benefit and other help with housing costs", "Child Benefit and other support for families", "Social care, such as care homes and help at home", "Pensions for retired public sector workers, such as nurses, teachers and the armed forces", "It does not include the State Pension, which is shown separately"], "Health": ["NHS hospitals", "GPs, dentists and other community and outpatient services", "Prescriptions, medicines and medical equipment", "Public health services, such as vaccinations and screening", "Medical research funded by the government"], "State Pension": ["State Pension payments to pensioners in Great Britain and abroad, including the basic and new State Pension", "HM Treasury takes this figure from the Office for Budget Responsibility, because it is not published separately in the main spending statistics"], "National debt interest": ["Interest the government pays on the money it has borrowed, such as government bonds (gilts) and National Savings", "It is the cost of past and present borrowing, not repayment of the debt itself"], "Education": ["Nursery and primary schools", "Secondary schools", "Colleges and universities", "Support services, such as school transport", "Research in education"], "Defence": ["The Army, Royal Navy and Royal Air Force", "Military equipment and bases", "Civil defence and emergency planning", "Military aid to other countries and defence research"], "Public order and safety": ["Police", "Fire and rescue services", "Courts and the justice system", "Prisons", "Research in public order and safety"], "Transport": ["Roads and motorways", "Railways", "Local public transport, such as buses and trams", "Air and water transport"], "Business and industry": ["Employment services and support for the economy", "Agriculture, forestry and fishing", "Energy, including fuel and power", "Manufacturing, construction and communications", "Research and development for business and industry"], "Government administration": ["Running Parliament and central government departments", "Collecting taxes, including the cost of HMRC", "The UK’s diplomatic service and foreign affairs", "It does not include debt interest, overseas aid or payments to the EU, which are shown separately"], "Housing and utilities": ["Building and improving housing", "Community development", "Water supply", "Street lighting"], "Environment": ["Waste collection and management", "Sewerage and waste water", "Reducing pollution", "Protecting wildlife and the countryside"], "Culture": ["Sport and recreation facilities", "Libraries, museums, galleries and the arts", "Broadcasting and publishing services", "Religious and other community services"], "Overseas aid": ["Aid and development support for other countries"], "Payments to the EU": ["Outstanding payments under the UK’s financial settlement for leaving the European Union"]};
   var SRC_HMT='https://www.gov.uk/government/publications/how-public-spending-was-calculated-in-your-tax-summary/how-public-spending-was-calculated-in-your-tax-summary', SRC_OBR='https://obr.uk/efo/economic-and-fiscal-outlook-march-2025/';
   var TOTAL_BN=0; AREAS.forEach(function(a){ TOTAL_BN=Math.round((TOTAL_BN+a[1])*10)/10; });
   var COLS=['#14382B','#9FD8B7','#1E6B4A','#DCE5DA','#2A5340','#7FC9A4','#155238','#C7D4C6','#3E7A5E','#B5DCC4','#0F2A20','#8FB39D','#4E8A6C','#E8EFE6','#5F9C7E'];
@@ -622,7 +608,7 @@
   function calc(){
     var sal=num('salary'), div=mode==='dir'?num('div'):0, region=document.getElementById('region').value;
     var tc=ownCode?parseTaxCode(document.getElementById('taxcode').value):null, tcBad=ownCode&&!(tc&&tc.ok);
-    var w=document.getElementById('tc-warn'); w.hidden=!tcBad; if(tcBad) w.textContent='We do not recognise that tax code, so the standard 1257L has been used. Check it against your payslip.';
+    var w=document.getElementById('tc-warn'); w.hidden=!tcBad; if(tcBad) w.textContent='That tax code is not recognised, so the standard 1257L has been used. Check it against your payslip.';
     if(tcBad) tc=null; if(tc&&tc.scot) region='scot';
     var B=region==='scot'?SCOT:UK, P, ndt, left, it, codeNote='';
     if(tc&&tc.mode==='none'){ P=0; ndt=0; left=0; it={tax:0,lines:[]}; codeNote=tc.label; }
@@ -702,7 +688,7 @@
       +wrow('National Insurance on salary',fmt(r.ni),'','8% of salary between '+fmtR(PT)+' and '+fmtR(UEL)+' = '+fmt(r.ni1)+(r.ni2?'; 2% above '+fmtR(UEL)+' = '+fmt(r.ni2):''))
       +(r.div?wrow('Dividend tax',fmt(r.dt.tax),'','first '+fmt(r.allow)+' tax-free (dividend allowance)'+(r.dt.lines.length?'; '+r.dt.lines.join('; '):'')):'')
       +wrow('Your total tax',fmt(r.total),'tot',fmt(r.it.tax)+' + '+fmt(r.ni)+(r.div?' + '+fmt(r.dt.tax):'')+' = '+fmt(r.total))
-      +'</div><h3>2. How it is split</h3><p class="aside">In 2024/25, the latest year published, the government spent '+AREAS.map(function(a){ return bnS(a[1]); }).join(' + ')+' = <strong>'+bnS(TOTAL_BN)+'</strong> across the 15 areas. Each area gets the same share of your tax as its share of that spending: <strong>your tax \u00d7 the area\'s spending \u00f7 total spending</strong>. For health: £241.8bn \u00f7 '+bnS(TOTAL_BN)+' = 0.2091, or 20.9p in every £1, and your share is '+fmt(r.total)+' \u00d7 £241.8bn \u00f7 '+bnS(TOTAL_BN)+' = '+fmt(r.shares[1])+'. Each line in the list shows the same working for its area. We use the £ billion amounts because they add up exactly; HM Treasury\'s rounded percentages add up to 100.1%.</p>';
+      +'</div><h3>2. How it is split</h3><p class="aside">In 2024/25, the latest year published, the government spent '+AREAS.map(function(a){ return bnS(a[1]); }).join(' + ')+' = <strong>'+bnS(TOTAL_BN)+'</strong> across the 15 areas. Each area gets the same share of your tax as its share of that spending: <strong>your tax \u00d7 the area’s spending \u00f7 total spending</strong>. For health: £241.8bn \u00f7 '+bnS(TOTAL_BN)+' = 0.2091, or 20.9p in every £1, and your share is '+fmt(r.total)+' \u00d7 £241.8bn \u00f7 '+bnS(TOTAL_BN)+' = '+fmt(r.shares[1])+'. Each line in the list shows the same working for its area. I use the £ billion amounts because they add up exactly; HM Treasury’s rounded percentages add up to 100.1%.</p>';
     document.getElementById('workings').innerHTML=w;
   }
   function setMode(m){ mode=m; document.getElementById('mode-emp').setAttribute('aria-pressed',m==='emp'); document.getElementById('mode-dir').setAttribute('aria-pressed',m==='dir');
@@ -832,5 +818,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="h-total" data-label="Your Income Tax and NI:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"“Where do my taxes go?” calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

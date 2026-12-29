@@ -11,3 +11,7 @@ https://sjecapital.netlify.app/*    https://www.sjecapital.co.uk/:splat    301!
 # Clean address for the blog listing (the /blog/ folder holds the articles)
 /blog    /blog.html    200
 /blog/   /blog.html    200
+
+# The quote questions are now on the homepage
+/get-a-quote        /#quote    301
+/get-a-quote.html   /#quote    301

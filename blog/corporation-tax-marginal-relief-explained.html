@@ -384,22 +384,13 @@
  ]
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources">Free calculators</a><a href="/blog" aria-current="page">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap article">
@@ -428,13 +419,13 @@
     </div>
     <div class="article-body">
 
-      <p>Corporation Tax is 19% on small profits and 25% on large ones. In between, the rules say each extra pound of profit is effectively taxed at 26.5%, more than either. That sounds wrong, and it is one of the most common questions directors ask us. The good news: nobody actually pays 26.5% on their profit. Here is what is really going on, with the sums.</p>
+      <p>Corporation Tax is 19% on small profits and 25% on large ones. In between, the rules say each extra pound of profit is effectively taxed at 26.5%, more than either. That sounds wrong, and it is one of the most common questions directors ask me. The good news: nobody actually pays 26.5% on their profit. Here is what is really going on, with the sums.</p>
 
       <h2>The three bands</h2>
       <ul>
         <li><strong>Profits up to £50,000:</strong> the small profits rate of 19%.</li>
         <li><strong>Profits of £250,000 or more:</strong> the main rate of 25%.</li>
-        <li><strong>Profits in between:</strong> the 25% main rate, reduced by <strong>marginal relief</strong>. HMRC's formula for the relief is 3/200 &times; (£250,000 &minus; your profits).</li>
+        <li><strong>Profits in between:</strong> the 25% main rate, reduced by <strong>marginal relief</strong>. HMRC’s formula for the relief is 3/200 &times; (£250,000 &minus; your profits).</li>
       </ul>
 
       <h2>Why a 26.5% rate appears</h2>
@@ -482,7 +473,7 @@
       <ul>
         <li>The first £50,000: <span class="wk"><span class="wk-calc">£50,000 &times; 19% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£9,500</button></span>.</li>
         <li>The rest: <span class="wk"><span class="wk-calc">(£100,000 &minus; £50,000) &times; 26.5% = £50,000 &times; 26.5% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£13,250</button></span>.</li>
-        <li>Total: <span class="wk"><span class="wk-calc">£9,500 + £13,250 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£22,750</button></strong></span>, exactly what HMRC's formula gives.</li>
+        <li>Total: <span class="wk"><span class="wk-calc">£9,500 + £13,250 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£22,750</button></strong></span>, exactly what HMRC’s formula gives.</li>
       </ul>
 
       <h2>Why it matters: the 26.5% band is where planning pays most</h2>
@@ -492,19 +483,19 @@
         <li><span class="wk"><span class="wk-calc">£10,000 &times; 26.5% = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,650</button></strong></span> for a company with profits between £50,000 and £250,000,</li>
         <li><span class="wk"><span class="wk-calc">£10,000 &times; 25% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,500</button></span> for a company with profits over £250,000.</li>
       </ul>
-      <p>The same applies to equipment purchases, salaries and other allowable costs. Timing them into a year where profits sit in the middle band gets the most relief. Our <a href="/blog/company-pension-contributions-directors">pension guide</a> explains how company pension contributions work.</p>
+      <p>The same applies to equipment purchases, salaries and other allowable costs. Timing them into a year where profits sit in the middle band gets the most relief. My <a href="/blog/company-pension-contributions-directors">pension guide</a> explains how company pension contributions work.</p>
 
       <h2>More than one company, or a short year</h2>
-      <p>The £50,000 and £250,000 limits are shared between <strong>associated companies</strong>: companies under common control, such as two companies owned by the same director. With one associated company, each company's limits are halved to <span class="wk"><span class="wk-calc">£50,000 &divide; 2 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£25,000</button></span> and <span class="wk"><span class="wk-calc">£250,000 &divide; 2 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£125,000,</button></span> so marginal relief starts much sooner. For £100,000 of profit, using the halved upper limit of £125,000:</p>
+      <p>The £50,000 and £250,000 limits are shared between <strong>associated companies</strong>: companies under common control, such as two companies owned by the same director. With one associated company, each company’s limits are halved to <span class="wk"><span class="wk-calc">£50,000 &divide; 2 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£25,000</button></span> and <span class="wk"><span class="wk-calc">£250,000 &divide; 2 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£125,000,</button></span> so marginal relief starts much sooner. For £100,000 of profit, using the halved upper limit of £125,000:</p>
       <ul>
         <li>Tax at the main rate: <span class="wk"><span class="wk-calc">£100,000 &times; 25% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£25,000</button></span>.</li>
-        <li>Marginal relief: <span class="wk"><span class="wk-calc">(£125,000 &minus; £100,000) &times; 3/200 = £25,000 &times; 3/200 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£375</button></span>. The 3/200 is HMRC's marginal relief fraction, the same as 1.5%.</li>
+        <li>Marginal relief: <span class="wk"><span class="wk-calc">(£125,000 &minus; £100,000) &times; 3/200 = £25,000 &times; 3/200 = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£375</button></span>. The 3/200 is HMRC’s marginal relief fraction, the same as 1.5%.</li>
         <li>Tax to pay: <span class="wk"><span class="wk-calc">£25,000 &minus; £375 = </span><strong><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£24,625</button></strong></span>, compared with £22,750 for a company on its own.</li>
       </ul>
-      <p>The limits are also reduced in proportion for an accounting period shorter than 12 months, such as a company's first period or after changing its year end.</p>
+      <p>The limits are also reduced in proportion for an accounting period shorter than 12 months, such as a company’s first period or after changing its year end.</p>
 
       <h2>Work out your own</h2>
-      <p>Our <a href="/corporation-tax-calculator">Corporation Tax calculator</a> works out your bill with HMRC's formula, including associated companies and shorter periods, and shows every step of the working and your payment date.</p>
+      <p>The <a href="/corporation-tax-calculator">Corporation Tax calculator</a> works out your bill with HMRC’s formula, including associated companies and shorter periods, and shows every step of the working and your payment date.</p>
 
       <h2>Common questions</h2>
       <div class="faq">
@@ -517,10 +508,10 @@
         <h3>Why does marginal relief make planning more valuable?</h3>
         <p>Because each extra pound of profit between £50,000 and £250,000 costs 26.5p in tax, reducing profit in that band saves 26.5p in every pound. A £10,000 pension contribution saves <span class="wk"><span class="wk-calc">£10,000 &times; 26.5% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£2,650</button></span> there, compared with £1,900 at 19%.</p>
         <h3>Do associated companies affect marginal relief?</h3>
-        <p>Yes. The £50,000 and £250,000 limits are shared between associated companies. With one associated company, each company's limits are halved to £25,000 and £125,000, so higher rates start sooner.</p>
+        <p>Yes. The £50,000 and £250,000 limits are shared between associated companies. With one associated company, each company’s limits are halved to £25,000 and £125,000, so higher rates start sooner.</p>
       </div>
 
-      <p class="sources">Sources: HMRC guidance on GOV.UK: <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener noreferrer">Corporation Tax rates and reliefs</a> and HMRC's Company Taxation Manual on marginal relief (CTM03955 and CTM03956). Figures correct for the financial year from 1 April 2026. General guidance, not personal advice.</p>
+      <p class="sources">Sources: HMRC guidance on GOV.UK: <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener noreferrer">Corporation Tax rates and reliefs</a> and HMRC’s Company Taxation Manual on marginal relief (CTM03955 and CTM03956). Figures correct for the financial year from 1 April 2026. General guidance, not personal advice.</p>
 
       <div class="author-box"><p class="kicker">About the author</p><p><strong>Spencer Elbert</strong> is the founder of SJE Capital, a UK accountancy and bookkeeping practice for limited companies. He is an ICB Certified bookkeeper, a Xero Certified Advisor and holds the CIMA Diploma in Management Accounting, with more than eight years of experience helping directors keep their numbers right. <a href="https://www.linkedin.com/in/spencerelbert/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p></div>
     </div>
@@ -533,7 +524,7 @@
       <div class="aside-card">
         <strong>Rather have this handled?</strong>
         <p>Fixed monthly fees, plain-English advice, and every deadline tracked for you.</p>
-        <a class="btn" href="/#contact">Get a free consultation</a>
+        <a class="btn" href="/#quote">Get my price</a>
       </div>
       <div class="aside-links">
         <p class="toc-title">Useful references</p>
@@ -550,18 +541,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Want your Corporation Tax worked out properly?</h2>
-    <p>We calculate your company's Corporation Tax, including marginal relief, and show you the timing of each payment. Free initial conversation. See <a href="/blog/accountant-cost-growing-limited-company">what limited company accounts cost</a> with us.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>I calculate your company’s Corporation Tax, including marginal relief, and show you the timing of each payment. Free initial conversation. See <a href="/blog/accountant-cost-growing-limited-company">what limited company accounts cost</a> with me.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -599,7 +585,7 @@
   var WPM = 220;
   var mins = Math.max(1, Math.round(words / WPM));
   el.textContent = mins + ' minute read';
-  el.setAttribute('data-tip', 'How we calculate this: the article is ' + words.toLocaleString('en-GB') + ' words, and most adults read around ' + WPM + ' words a minute, so we divide one by the other and round. The 1-minute read is a summary, not a speed test.');
+  el.setAttribute('data-tip', 'How this is worked out: the article is ' + words.toLocaleString('en-GB') + ' words, and most adults read around ' + WPM + ' words a minute, so one is divided by the other and rounded. The 1-minute read is a summary, not a speed test.');
 })();
 </script>
 
@@ -660,5 +646,19 @@
 })();
 </script>
 <script src="/consent.js" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"corporation tax marginal relief explained",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

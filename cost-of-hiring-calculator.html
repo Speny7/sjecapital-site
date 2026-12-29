@@ -419,22 +419,13 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -447,13 +438,13 @@
       <label for="salary">Salary (per year, before tax)</label>
       <input type="text" inputmode="numeric" class="money" id="salary" value="35,000">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">The employee's gross pay for the year, including any bonus. Their own Income Tax and National Insurance come out of this salary, so they are not an extra cost to you.</p>
+        <p class="hint">The employee’s gross pay for the year, including any bonus. Their own Income Tax and National Insurance come out of this salary, so they are not an extra cost to you.</p>
       </details>
 
       <label for="start">Start date <span class="opt">(optional)</span></label>
       <input type="text" class="datefield" id="start" value="" inputmode="numeric" placeholder="DD/MM/YYYY" autocomplete="off">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Add their start date to also see the cost for the rest of this tax year, from that date to 5 April 2027. It assumes they are paid monthly, with the first month paid for the days they work. National Insurance and pension are worked out month by month, using HMRC's monthly thresholds, as payroll does.</p>
+        <p class="hint">Add their start date to also see the cost for the rest of this tax year, from that date to 5 April 2027. It assumes they are paid monthly, with the first month paid for the days they work. National Insurance and pension are worked out month by month, using HMRC’s monthly thresholds, as payroll does.</p>
       </details>
       <p class="warn" id="start-warn" hidden></p>
 
@@ -468,7 +459,7 @@
         <p class="warn" id="ea-warn" hidden></p>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">The Employment Allowance takes up to £10,500 a year off your company's employer National Insurance bill. Most employers can claim it, but not a company whose only employee paid above £5,000 a year is a director, and connected companies can only claim one allowance between them. If your existing staff already use it up, choose "None left".</p>
+        <p class="hint">The Employment Allowance takes up to £10,500 a year off your company’s employer National Insurance bill. Most employers can claim it, but not a company whose only employee paid above £5,000 a year is a director, and connected companies can only claim one allowance between them. If your existing staff already use it up, choose “None left”.</p>
       </details>
 
       <label for="pen-basis">Workplace pension</label>
@@ -479,16 +470,16 @@
         <p class="warn" id="pct-warn" hidden></p>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Staff earning over £10,000 a year must be automatically enrolled into a workplace pension. The minimum employer contribution is 3% of "qualifying earnings": the part of the salary between £6,240 and £50,270. Many employers pay more, or pay a percentage of the whole salary.</p>
+        <p class="hint">Staff earning over £10,000 a year must be automatically enrolled into a workplace pension. The minimum employer contribution is 3% of “qualifying earnings”: the part of the salary between £6,240 and £50,270. Many employers pay more, or pay a percentage of the whole salary.</p>
       </details>
 
       <details class="more">
         <summary>Tailor it to you: Corporation Tax relief</summary>
         <div class="more-body">
-          <label for="ct">Your company's Corporation Tax rate</label>
+          <label for="ct">Your company’s Corporation Tax rate</label>
           <select id="ct"><option value="0.19">19% (profits up to £50,000)</option><option value="0.265">26.5% (profits between £50,000 and £250,000)</option><option value="0.25">25% (profits over £250,000)</option><option value="0">Do not show the tax saving</option></select>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Salary, employer National Insurance and pension contributions are all business costs, so they reduce your company's Corporation Tax. 26.5% is the effective rate on each extra pound of profit between £50,000 and £250,000.</p>
+            <p class="hint">Salary, employer National Insurance and pension contributions are all business costs, so they reduce your company’s Corporation Tax. 26.5% is the effective rate on each extra pound of profit between £50,000 and £250,000.</p>
           </details>
         </div>
       </details>
@@ -496,7 +487,7 @@
       <details class="assume"><summary><strong>Assumptions</strong> <span class="assume-count">(4)</span></summary>
         <ul>
           <li>2026/27 rates: employer National Insurance of 15% on pay above £5,000 a year; Employment Allowance up to £10,500; automatic enrolment on pay above £10,000, with qualifying earnings between £6,240 and £50,270.</li>
-          <li>A full year's employment. For someone joining part-way through the year, the costs are lower in the first year.</li>
+          <li>A full year’s employment. For someone joining part-way through the year, the costs are lower in the first year.</li>
           <li>Not included: recruitment, equipment, training and other running costs. The Apprenticeship Levy only applies to employers with a pay bill over £3 million.</li>
           <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly.</li>
         </ul>
@@ -519,8 +510,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Hiring your first employees?</p>
-        <p class="ns-text">We set up payroll and workplace pensions, claim the Employment Allowance where you can, and run everything each month for one fixed fee.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I set up payroll and workplace pensions, claim the Employment Allowance where you can, and run everything each month for one fixed fee.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
@@ -529,7 +520,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>National Insurance and payroll thresholds: <a href="https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027" target="_blank" rel="noopener noreferrer">Rates and thresholds for employers 2026 to 2027</a></li>
           <li>Employment Allowance: <a href="https://www.gov.uk/claim-employment-allowance" target="_blank" rel="noopener noreferrer">Employment Allowance</a></li>
@@ -537,7 +528,7 @@
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/cost-of-hiring-calculator. 2026/27 rates. Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">See what the employee takes home in the <a href="/salary-calculator">salary calculator</a>. Sources: HMRC, <a href="https://www.gov.uk/claim-employment-allowance" target="_blank" rel="noopener noreferrer">Employment Allowance</a>; The Pensions Regulator, <a href="https://www.thepensionsregulator.gov.uk/en/employers/new-employers/im-an-employer-who-has-to-provide-a-pension/declare-your-compliance/ongoing-duties-for-employers/earnings-thresholds" target="_blank" rel="noopener noreferrer">automatic enrolment earnings thresholds</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Cost%20of%20hiring%20an%20employee">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Cost%20of%20hiring%20an%20employee">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -545,18 +536,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Growing your team?</h2>
-    <p>We run payroll, pensions and the monthly submissions to HMRC for growing limited companies, and make sure you claim every allowance available. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>I run payroll, pensions and the monthly submissions to HMRC for growing limited companies, and make sure you claim every allowance available. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -633,7 +619,7 @@
     var py=partYear(r), box=document.getElementById('part-year'); box.hidden=!py; if(!py) return;
     set('py-title','This tax year: '+dstr(py.start)+' to 5 April 2027');
     var n=py.rows.length;
-    document.getElementById('py-sub').textContent='Total cost for the rest of the tax year: '+fmt(py.total)+', over '+n+' monthly pay period'+(n===1?'':'s')+'. A full month\'s pay is '+fmt(r.sal)+' \u00f7 12 = '+fmt(py.monthly)+'. Payroll works out employer National Insurance each month above £417, HMRC\'s monthly threshold (£5,000 \u00f7 12 = £416.67, rounded up), so twelve months come to slightly less than the yearly figure above: 12 \u00d7 £417 = £5,004 of pay is free of it, not £5,000.';
+    document.getElementById('py-sub').textContent='Total cost for the rest of the tax year: '+fmt(py.total)+', over '+n+' monthly pay period'+(n===1?'':'s')+'. A full month’s pay is '+fmt(r.sal)+' \u00f7 12 = '+fmt(py.monthly)+'. Payroll works out employer National Insurance each month above £417, HMRC’s monthly threshold (£5,000 \u00f7 12 = £416.67, rounded up), so twelve months come to slightly less than the yearly figure above: 12 \u00d7 £417 = £5,004 of pay is free of it, not £5,000.';
     document.getElementById('py-rows').innerHTML=py.rows.map(function(x){
       var lbl=dstr(x.from)+' to '+dstr(x.to);
       var payTxt=x.last?fmt(x.pay)+'<small>last month absorbs the rounding: '+fmt(r.sal)+' '+M+' (11 \u00d7 '+fmt(py.monthly)+') = '+fmt(x.pay)+'</small>':x.part?fmt(x.pay)+'<small>'+fmt(py.monthly)+' \u00d7 '+x.worked+' \u00f7 '+x.daysIn+' days = '+fmt(x.pay)+'</small>':fmt(x.pay);
@@ -643,7 +629,7 @@
     }).join('')+'<tr class="tot"><td>Total</td><td>'+fmt(py.pay)+'</td><td>'+fmt(py.ni)+'</td><td>'+fmt(py.pen)+'</td></tr>';
     var h=wrow('Pay to 5 April 2027',fmt(py.pay))
       +wrow('Plus employer National Insurance',fmt(py.ni),'','month by month, 15% of pay above £417 a month')
-      +(py.ea>0?wrow('Less Employment Allowance',M+fmt(py.ea),'',py.ea<py.ni?'uses '+fmt(py.ea)+' of the allowance you have left':'covers all of this employee\'s employer National Insurance this tax year'):'')
+      +(py.ea>0?wrow('Less Employment Allowance',M+fmt(py.ea),'',py.ea<py.ni?'uses '+fmt(py.ea)+' of the allowance you have left':'covers all of this employee’s employer National Insurance this tax year'):'')
       +wrow('Plus employer pension',fmt(py.pen))
       +wrow('Cost for the rest of this tax year',fmt(py.total),'tot',fmt(py.pay)+' + '+fmt(py.ni)+(py.ea>0?' '+M+' '+fmt(py.ea):'')+' + '+fmt(py.pen)+' = '+fmt(py.total))
       +(py.ct?wrow('Less Corporation Tax saved',M+fmt(py.relief),'',fmt(py.total)+' \u00d7 '+(py.ct*100).toFixed(1).replace('.0','')+'%')+wrow('Cost after Corporation Tax relief',fmt(py.after),'sub',fmt(py.total)+' '+M+' '+fmt(py.relief)+' = '+fmt(py.after)):'');
@@ -659,12 +645,12 @@
     document.getElementById('h-sub').textContent = r.sal>0 ? 'That is '+fmt(r.total)+' \u00f7 12 = '+fmt(r2(r.total/12))+' a month, and '+fmt(r.extra)+' on top of the salary ('+fmt(r.total)+' '+M+' '+fmt(r.sal)+'). Every £1 of salary costs £'+per+' in total ('+fmt(r.total)+' \u00f7 '+fmt(r.sal)+', rounded).' : 'Enter a salary to see the full cost.';
     var h=wrow('Salary',fmt(r.sal))
       +wrow('Plus employer National Insurance',fmt(r.ni),'',r.niBase>0?'('+fmt(r.sal)+' '+M+' '+fmtR(ST)+') \u00d7 15% = '+fmt(r.niBase)+' \u00d7 15%':'salary not above £5,000, so none')
-      +(r.ea>0?wrow('Less Employment Allowance',M+fmt(r.ea),'',r.ea<r.ni?'uses '+fmt(r.ea)+' of the allowance you have left':'covers all of this employee\'s employer National Insurance; '+fmt(r.eaLeft)+' '+M+' '+fmt(r.ea)+' = '+fmt(r2(r.eaLeft-r.ea))+' of allowance left for other staff'):'')
+      +(r.ea>0?wrow('Less Employment Allowance',M+fmt(r.ea),'',r.ea<r.ni?'uses '+fmt(r.ea)+' of the allowance you have left':'covers all of this employee’s employer National Insurance; '+fmt(r.eaLeft)+' '+M+' '+fmt(r.ea)+' = '+fmt(r2(r.eaLeft-r.ea))+' of allowance left for other staff'):'')
       +wrow('Plus employer pension',fmt(r.pen),'',r.penNote)
       +wrow('Total cost to your company',fmt(r.total),'tot',fmt(r.sal)+' + '+fmt(r.ni)+(r.ea>0?' '+M+' '+fmt(r.ea):'')+' + '+fmt(r.pen)+' = '+fmt(r.total))
       +(r.ct?wrow('Less Corporation Tax saved',M+fmt(r.relief),'',fmt(r.total)+' \u00d7 '+(r.ct*100).toFixed(1).replace('.0','')+'%')+wrow('Cost after Corporation Tax relief',fmt(r.after),'sub',fmt(r.total)+' '+M+' '+fmt(r.relief)+' = '+fmt(r.after)):'');
     document.getElementById('ledger').innerHTML=h;
-    document.getElementById('workings').innerHTML='<h3>How each cost is worked out</h3><p class="aside"><strong>Employer National Insurance</strong> is 15% of the salary above £5,000 a year. The employee\'s own National Insurance and Income Tax are paid out of their salary, so they are not an extra cost to you.</p><p class="aside"><strong>Employment Allowance</strong> reduces your company\'s employer National Insurance bill by up to £10,500 a year in total, across all your staff.</p><p class="aside"><strong>Workplace pension:</strong> the legal minimum is 3% of qualifying earnings, the part of the salary between £6,240 and £50,270. For '+fmt(r.sal)+', qualifying earnings are '+fmt(r.qe)+'.</p><p class="aside"><strong>Monthly cost:</strong> '+fmt(r.total)+' \u00f7 12 = '+fmt(r2(r.total/12))+'.</p>';
+    document.getElementById('workings').innerHTML='<h3>How each cost is worked out</h3><p class="aside"><strong>Employer National Insurance</strong> is 15% of the salary above £5,000 a year. The employee’s own National Insurance and Income Tax are paid out of their salary, so they are not an extra cost to you.</p><p class="aside"><strong>Employment Allowance</strong> reduces your company’s employer National Insurance bill by up to £10,500 a year in total, across all your staff.</p><p class="aside"><strong>Workplace pension:</strong> the legal minimum is 3% of qualifying earnings, the part of the salary between £6,240 and £50,270. For '+fmt(r.sal)+', qualifying earnings are '+fmt(r.qe)+'.</p><p class="aside"><strong>Monthly cost:</strong> '+fmt(r.total)+' \u00f7 12 = '+fmt(r2(r.total/12))+'.</p>';
   }
   tabs('ea-no','ea-yes',function(v){ eaOn=v; render(); });
   ['salary','ea-left','pen-pct','start'].forEach(function(id){ document.getElementById(id).addEventListener('input',render); });
@@ -829,5 +815,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="h-total" data-label="Full cost a year:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"cost of hiring calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

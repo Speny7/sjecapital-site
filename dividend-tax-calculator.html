@@ -389,27 +389,18 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
     <h1>Dividend tax calculator 2026/27</h1>
-    <p>Enter your salary and the dividends you plan to take, and see the tax band by band at this year's higher rates, how much more you could take before the higher rate bites, and exactly when the bill is due. Every line of the working is shown.</p>
+    <p>Enter your salary and the dividends you plan to take, and see the tax band by band at this year’s higher rates, how much more you could take before the higher rate bites, and exactly when the bill is due. Every line of the working is shown.</p>
     <p><strong>Live in Scotland?</strong> Dividends are taxed at the same rates across the UK, but your salary is taxed at Scottish rates. Choose Scotland under &ldquo;Tailor it to you&rdquo; and the calculator uses both.</p>
   </div>
 
@@ -424,7 +415,7 @@
       <label for="div">Dividends you plan to take (per year)</label>
       <input type="text" inputmode="numeric" class="money" id="div" value="37,700">
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">Dividends are paid out of the company's profit after Corporation Tax. Each one needs the directors' decision recorded in board minutes, a dividend voucher for each shareholder, and enough profit in the company to cover it. £37,700 on top of a £12,570 salary takes you exactly to the top of the basic rate band.</p>
+        <p class="hint">Dividends are paid out of the company’s profit after Corporation Tax. Each one needs the directors’ decision recorded in board minutes, a dividend voucher for each shareholder, and enough profit in the company to cover it. £37,700 on top of a £12,570 salary takes you exactly to the top of the basic rate band.</p>
       </details>
 
       <details class="more">
@@ -447,7 +438,7 @@
             <option value="employer">Straight from the company into my SIPP (employer contribution)</option>
           </select>
           <details class="info"><summary><span>Which one do I have?</span></summary>
-            <p class="hint"><strong>Relief at source</strong> (most personal pensions and SIPPs): you pay from your own bank, the provider adds 20%, and higher rate relief comes through your tax return by extending your basic rate band. Enter the amount that leaves your bank. <strong>Net pay</strong> (most workplace schemes): the contribution comes off your salary before tax is worked out, so relief is immediate and there is no band extension. Enter the amount shown on your payslip. <strong>Employer contribution</strong> (paid by the company directly into your SIPP): the company pays the gross amount; there is no National Insurance and nothing on your personal tax return, and it reduces the company's profit before Corporation Tax. Enter the amount the company pays. For a director this is usually the most efficient of the three. If you are not sure which you have, your pension provider's welcome letter or your payslip will say.</p>
+            <p class="hint"><strong>Relief at source</strong> (most personal pensions and SIPPs): you pay from your own bank, the provider adds 20%, and higher rate relief comes through your tax return by extending your basic rate band. Enter the amount that leaves your bank. <strong>Net pay</strong> (most workplace schemes): the contribution comes off your salary before tax is worked out, so relief is immediate and there is no band extension. Enter the amount shown on your payslip. <strong>Employer contribution</strong> (paid by the company directly into your SIPP): the company pays the gross amount; there is no National Insurance and nothing on your personal tax return, and it reduces the company’s profit before Corporation Tax. Enter the amount the company pays. For a director this is usually the most efficient of the three. If you are not sure which you have, your pension provider’s welcome letter or your payslip will say.</p>
           </details>
 
           <label for="plan">Student loan</label>
@@ -458,9 +449,9 @@
             <option value="33795">Plan 4: Scottish student loan</option>
             <option value="25000">Plan 5: started September 2023 or later</option>
           </select>
-          <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master's or PhD)</span></label>
+          <label class="check"><input type="checkbox" id="pg"> <span>I also have a Postgraduate Loan (for a Master’s or PhD)</span></label>
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">Dividends count as income for student loan repayments once your unearned income is over £2,000 in the year. HMRC then charges 9% (6% for a Postgraduate Loan) of everything above your plan's threshold, on your total income, through Self Assessment. Because a director's £12,570 salary is below every threshold, nothing is taken through payroll, so the whole repayment lands in the January bill. Repayments are not included in payments on account.</p>
+            <p class="hint">Dividends count as income for student loan repayments once your unearned income is over £2,000 in the year. HMRC then charges 9% (6% for a Postgraduate Loan) of everything above your plan’s threshold, on your total income, through Self Assessment. Because a director’s £12,570 salary is below every threshold, nothing is taken through payroll, so the whole repayment lands in the January bill. Repayments are not included in payments on account.</p>
           </details>
 
           <label for="kids">Number of children you receive Child Benefit for</label>
@@ -482,8 +473,8 @@
           <li>Salary and other income are taxed first; dividends sit on top. Personal Allowance tapers above £100,000 of total income.</li>
           <li>Dividend tax is paid through Self Assessment, not payroll. Payments on account apply when the bill is over £1,000.</li>
           <li>Pension contributions follow the method chosen: relief at source (grossed up by 20%, bands extended), net pay (deducted from salary before tax) or employer contribution (no personal tax effect; saves the company Corporation Tax at 19%, an effective 26.5% or 25% depending on its profits).</li>
-          <li>Student loan repayments: 9% (6% for a Postgraduate Loan) of total income above your plan's threshold once unearned income is over £2,000, collected through Self Assessment and excluded from payments on account.</li>
-          <li>Ignores other reliefs. Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
+          <li>Student loan repayments: 9% (6% for a Postgraduate Loan) of total income above your plan’s threshold once unearned income is over £2,000, collected through Self Assessment and excluded from payments on account.</li>
+          <li>Ignores other reliefs. Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence. Illustrative, not advice.</li>
         </ul>
       </details>
     </div>
@@ -511,7 +502,7 @@
         <p class="note" id="o-pen" hidden=""></p>
       </div>
 
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="room">£0.00</b>
         <div class="d-title" id="room-title">left at 10.75%. Your next £1 of dividend is taxed at 35.75%</div>
         <div class="d-sub" id="room-sub">Your salary and dividends reach the £50,270 higher rate threshold to the pound, so you have used every pound of the basic rate band. From here dividends are taxed at 35.75% (higher rate) for the next £87,440.00, then 39.35% (additional rate) above £125,140 of total income. The three dividend rates for 2026/27: 10.75% (basic rate, total income up to £50,270), 35.75% (higher rate, up to £125,140), 39.35% (additional rate, above £125,140).</div>
@@ -527,8 +518,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Want your dividends planned for the year?</p>
-        <p class="ns-text">We work out how much you can take and when, keep the board minutes and vouchers right, and forecast your January tax bill months ahead.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I work out how much you can take and when, keep the board minutes and vouchers right, and forecast your January tax bill months ahead.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
@@ -537,7 +528,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Dividends: <a href="https://www.gov.uk/tax-on-dividends" target="_blank" rel="noopener noreferrer">Tax on dividends</a></li>
           <li>Income Tax rates and bands: <a href="https://www.gov.uk/income-tax-rates" target="_blank" rel="noopener noreferrer">Income Tax rates and Personal Allowances</a></li>
@@ -547,7 +538,7 @@
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/dividend-tax-calculator. Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">Deciding how much salary to take alongside dividends? Use the <a href="/take-home-calculator">director take-home calculator</a>, or read <a href="/blog/director-salary-dividends-2026-27">why £12,570 is usually the right salary, and when it is not</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Dividend%20tax">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Dividend%20tax">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -556,17 +547,12 @@
   <div class="wrap">
     <h2>Want the dividends done properly?</h2>
     <p>Every SJE Capital plan covers the salary and dividend mix, the paperwork for each dividend, and your Self Assessment return, with the January bill forecast months ahead. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
@@ -614,7 +600,7 @@
     show('r-pen', penNet>0&&!r.employer); set('o-pensave',fmt(penSave));
     show('o-pen', penNet>0&&!r.employer);
     if(penNet>0&&!r.employer){ set('o-pen', r.ras
-      ? 'How your pension changes the bill: without the contribution you would pay '+fmt(r0.tax+r0.sl)+'; with it you pay '+fmt(r.tax+r.sl)+', a saving of '+fmt(penSave)+'. Your '+fmt(penNet)+' becomes '+fmt(r.penGross)+' in the pension with the provider\'s 20% added, and HMRC moves your higher rate threshold from '+fmtR(50270)+' to '+fmtR(50270+r.ext)+' of total income, so '+fmt(Math.min(r.ext, Math.max(0,r0.dt.parts[1]+r0.dt.parts[2])))+' more of your dividends are taxed at 10.75% instead of 35.75%'+(kids&&r0.cb>r.cb?', and less Child Benefit is clawed back':'')+'.'
+      ? 'How your pension changes the bill: without the contribution you would pay '+fmt(r0.tax+r0.sl)+'; with it you pay '+fmt(r.tax+r.sl)+', a saving of '+fmt(penSave)+'. Your '+fmt(penNet)+' becomes '+fmt(r.penGross)+' in the pension with the provider’s 20% added, and HMRC moves your higher rate threshold from '+fmtR(50270)+' to '+fmtR(50270+r.ext)+' of total income, so '+fmt(Math.min(r.ext, Math.max(0,r0.dt.parts[1]+r0.dt.parts[2])))+' more of your dividends are taxed at 10.75% instead of 35.75%'+(kids&&r0.cb>r.cb?', and less Child Benefit is clawed back':'')+'.'
       : 'How your pension changes the bill: without the contribution you would pay '+fmt(r0.tax+r0.sl)+'; with it you pay '+fmt(r.tax+r.sl)+', a saving of '+fmt(penSave)+'. The '+fmt(penNet)+' comes off your salary before tax, so your taxable salary falls to '+fmt(Math.max(0,sal-penNet))+', which frees up allowance and band for your dividends'+(penSave===0?'. At a £12,570 salary there is no Income Tax to save, so the benefit here is nil; a personal or employer contribution would do more':'')+'.'); }
     show('o-emp', r.employer&&penNet>0); if(r.employer&&penNet>0) set('o-emp','Your '+fmt(penNet)+' employer pension contribution does not appear above because it has no effect on your personal tax. It saves the company Corporation Tax of '+fmt(r.ctSaveLo)+' if its profits are up to £50,000 (19%), '+fmt(r.ctSaveMid)+' if they are between £50,000 and £250,000 (an effective 26.5% because of marginal relief), or '+fmt(r.ctSaveHi)+' above £250,000 (25%), and carries no National Insurance. To see the company side in full, use the <a href="/take-home-calculator">director take-home calculator</a>.'); document.getElementById('o-emp').innerHTML=document.getElementById('o-emp').textContent;
     var rM=calc(sal,div+100,other,region,kids,penNet,method,planT,pg), mp=(Math.round(((rM.tax+rM.sl)-(r.tax+r.sl))*100)/100).toString();
@@ -780,5 +766,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="tax" data-label="Dividend tax:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"dividend tax calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

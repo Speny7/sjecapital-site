@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light">
 <title>Limited Company Bookkeeping UK, Fixed Fees | SJE Capital</title>
 <link rel="canonical" href="https://www.sjecapital.co.uk/">
-<link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
+<link rel="icon" href="/favicon-512.png" type="image/png" sizes="512x512">
 <meta property="og:site_name" content="SJE Capital">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Limited Company Bookkeeping UK, Fixed Fees | SJE Capital">
@@ -49,7 +49,7 @@
     "sameAs": [
      "https://www.linkedin.com/in/spencerelbert/"
     ],
-    "url": "https://www.sjecapital.co.uk/#about",
+    "url": "https://www.sjecapital.co.uk/about",
     "hasCredential": [
      {
       "@type": "EducationalOccupationalCredential",
@@ -107,1028 +107,196 @@
  ]
 }
 </script>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Bookkeepers for growing UK limited companies and their directors, working across the UK. Fixed monthly fees, plain-English advice and every deadline tracked.">
 <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-  @font-face{ font-family:"EB Garamond"; src:url(/fonts/eb-garamond.woff2) format("woff2"); font-weight:500 700; font-style:normal; font-display:swap; }
-  @font-face{ font-family:"Source Serif 4"; src:url(/fonts/source-serif-4.woff2) format("woff2"); font-weight:400 700; font-style:normal; font-display:swap; }
-  @font-face{ font-family:"Source Serif 4 Fallback"; src:local("Times New Roman"), local("TimesNewRomanPSMT"), local("Liberation Serif"), local("Tinos"); size-adjust:109.3%; ascent-override:94.79%; descent-override:30.65%; line-gap-override:0%; }
-  @font-face{ font-family:"EB Garamond Fallback"; src:local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT"), local("Times New Roman"), local("Liberation Serif Bold"); font-weight:500 700; size-adjust:95.92%; ascent-override:104.98%; descent-override:31.07%; line-gap-override:0%; }
-
-  :root{ color-scheme:light;
-    --ink:      #14382B;
-    --ink-soft: #2A5340;
-    --leaf:     #1E6B4A;
-    --leaf-deep:#155238;
-    --paper:    #F2F5EF;
-    --paper-hi: #FBFCF9;
-    --rule:     #C7D4C6;
-    --rule-soft:#DCE5DA;
-    --focus:    #0E8A5F;
-  }
-  *{ margin:0; padding:0; box-sizing:border-box; }
-  html{ scroll-behavior:smooth; background:var(--paper); }
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    *,*::before,*::after{ animation:none !important; transition:none !important; }
-  }
-  body{
-    font-family:"Source Serif 4", "Source Serif 4 Fallback", Georgia, serif;
-    background:var(--paper);
-    color:var(--ink);
-    font-size:1.0625rem;
-    line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{ color:var(--leaf); text-decoration-thickness:1px; text-underline-offset:3px; }
-  a:hover{ color:var(--leaf-deep); }
-  h1,h2,h3{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; line-height:1.2; }
-  :focus-visible{ outline:3px solid var(--focus); outline-offset:3px; border-radius:2px; }
-  .wrap{ max-width:1200px; margin:0 auto; padding:0 24px; }
-
-  /* ---------- header ---------- */
-  header{ background:var(--ink); border-bottom:1px solid #2A5340; }
-  .masthead{ display:flex; align-items:center; justify-content:space-between; gap:24px; padding-top:18px; padding-bottom:18px; }
-  .wordmark{ display:flex; align-items:center; gap:13px; text-decoration:none; color:var(--ink); }
-  .wordmark svg{ flex:none; }
-  .wordmark .name{ font-weight:600; font-size:1.3rem; letter-spacing:-.01em; line-height:1.12; }
-  .wordmark .desc{ display:block; font-weight:400; font-size:.78rem; color:var(--ink-soft); letter-spacing:.14em; }
-  nav{ display:flex; gap:26px; align-items:center; }
-  nav a{ color:#DCE8DE; text-decoration:none; font-size:.9375rem; font-weight:500; border-bottom:2px solid transparent; padding-bottom:2px; }
-  nav a:hover{ border-bottom-color:#9FD8B7; color:#fff; }
-  .nav-cta{ background:var(--paper-hi); color:var(--ink) !important; padding:9px 18px 10px; border-radius:3px; border-bottom:none !important; }
-  .nav-cta:hover{ background:#fff; color:var(--leaf-deep) !important; }
-  @media (max-width:760px){
-    .masthead{ flex-direction:column; align-items:center; gap:16px; padding-top:18px; padding-bottom:18px; }
-    .wordmark{ justify-content:center; }
-    nav{ width:100%; justify-content:center; gap:10px 18px; flex-wrap:wrap; align-items:center; }
-    nav a{ padding:4px 0; font-size:.9rem; }
-    .nav-cta{ flex:1 0 100%; text-align:center; margin-top:6px; padding:12px 16px 13px; }
-  }
-
-  /* ---------- hero ---------- */
-  .hero{ position:relative; padding:84px 0 78px; border-bottom:1px solid var(--rule); overflow:hidden; }
-  .hero .wrap{ position:relative; display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:48px; align-items:center; }
-  .hero h1{ font-size:clamp(2.4rem, 5.4vw, 3.8rem); font-weight:600; line-height:1.08; letter-spacing:-.015em; max-width:16ch; }
-  .hero p.lede{ margin-top:22px; max-width:48ch; font-size:1.125rem; color:var(--ink-soft); }
-  .hero .actions{ margin-top:32px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; }
-  .btn{ display:inline-block; background:var(--leaf); color:#fff; text-decoration:none; padding:14px 26px 15px; font-weight:600; font-size:1rem; border-radius:3px; border:1px solid var(--leaf-deep); cursor:pointer; font-family:inherit; }
-  .btn:hover{ background:var(--leaf-deep); color:#fff; }
-  .btn.ghost{ background:transparent; color:var(--ink); border:1px solid var(--ink); }
-  .btn.ghost:hover{ background:var(--ink); color:var(--paper-hi); }
-  .hero .assurances{ margin-top:34px; display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; max-width:580px; }
-  .hero .assurances span{ font-size:.9rem; color:var(--ink-soft); padding-top:10px; border-top:2px solid var(--leaf); }
-  @media (max-width:560px){ .hero .assurances{ grid-template-columns:1fr; max-width:none; } }
-  .rosette{ justify-self:end; }
-  @media (max-width:820px){
-    .hero{ padding:60px 0 64px; }
-    .hero .wrap{ grid-template-columns:1fr; }
-    .rosette{ display:none; }
-  }
-  @keyframes rise{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:none;} }
-  .hero h1, .hero .lede, .hero .actions, .hero .assurances{ animation:rise .6s ease both; }
-  .hero .lede{ animation-delay:.08s; }
-  .hero .actions{ animation-delay:.16s; }
-  .hero .assurances{ animation-delay:.24s; }
-
-  /* ---------- credentials strip ---------- */
-  .credentials{ background:var(--paper-hi); border-bottom:1px solid var(--rule); padding:34px 0; }
-  .credentials .wrap{ display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; }
-  @media (max-width:760px){ .credentials{ padding:22px 0; } .credentials .wrap{ grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; align-items:start; } .cred{ gap:6px; } .cred img{ height:32px; max-width:100%; object-fit:contain; } .cred img.icb{ height:44px; margin:0; } .cred b{ font-size:.78rem; line-height:1.25; } .cred > div > span{ display:none; } .cred .icb-crest .icb-no{ font-size:.56rem; letter-spacing:.03em; margin-top:4px; } }
-  .cred{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px; }
-  .cred img{ height:48px; width:auto; }
-  .cred img.icb{ height:60px; margin:-6px 0; }
-  .cred > img, .cred > img.icb{ height:60px !important; width:auto !important; margin:0 !important; }
-  @media (max-width:720px){ .cred > img, .cred > img.icb{ height:44px !important; } }
-  .cred .icb-crest{ display:flex; flex-direction:column; align-items:center; margin:0; }
-  .cred .icb-crest .icb-no{ font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); margin-top:6px; }
-  .cred b{ font-weight:600; font-size:1rem; display:block; }
-  .cred span{ font-size:.875rem; color:var(--ink-soft); display:block; margin-top:2px; }
-
-  /* ---------- section scaffolding ---------- */
-  section{ padding:74px 0; border-bottom:1px solid var(--rule); }
-  h2{ font-size:clamp(1.7rem, 3vw, 2.25rem); font-weight:600; letter-spacing:-.01em; margin-bottom:14px; }
-  .section-intro{ max-width:58ch; color:var(--ink-soft); margin-bottom:44px; }
-
-  /* ---------- services as ledger ---------- */
-  .ledger{ border-top:2px solid var(--ink); }
-  .ledger-row{
-    display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1fr);
-    gap:24px; padding:24px 4px; border-bottom:1px solid var(--rule); align-items:start;
-  }
-  .ledger-row h3{ font-size:1.1875rem; font-weight:600; line-height:1.3; }
-  .ledger-row p{ font-size:.9875rem; color:var(--ink-soft); }
-  .ledger-row ul{ list-style:none; font-size:.9375rem; color:var(--ink); }
-  .ledger-row li{ padding:3px 0 3px 18px; position:relative; }
-  .ledger-row li:first-child{ padding-top:0; }
-  .ledger-row li::before{ content:"\2013"; position:absolute; left:0; top:3px; color:var(--leaf); }
-  .ledger-row li:first-child::before{ top:0; }
-  @media (max-width:760px){ .ledger-row{ grid-template-columns:1fr; gap:10px; } }
-
-  /* ---------- about / trust ---------- */
-  .about-grid{ display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:40px 56px; align-items:center; }
-  .about-grid .section-intro{ margin-bottom:20px; }
-  .about-grid p + p{ margin-top:16px; color:var(--ink-soft); }
-  .about-grid .figures{ margin-top:26px; }
-  .about-grid .figures-row{ grid-column:1 / -1; margin-top:8px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 32px; }
-  .about-grid .figures-row div{ flex-direction:column; align-items:flex-start; justify-content:flex-start; gap:4px; padding:18px 4px; }
-  .about-grid .figures-row span{ text-align:left; }
-  @media (max-width:820px){ .about-grid .figures-row{ grid-template-columns:1fr; } .about-grid .figures-row div{ flex-direction:row; align-items:baseline; justify-content:space-between; } .about-grid .figures-row span{ text-align:right; } }
-  .portrait{ border:1px solid var(--rule); background:var(--paper-hi); padding:10px 10px 8px; margin:8px 0 0; }
-  .portrait img{ display:block; width:100%; height:auto; }
-  .portrait figcaption{ font-size:.875rem; color:var(--ink-soft); text-align:center; padding-top:8px; }
-  .promises{ margin-top:26px; list-style:none; }
-  .promises li{ padding:10px 0; border-bottom:1px solid var(--rule-soft); font-size:.9875rem; }
-  .figures{ border-top:2px solid var(--ink); }
-  .figures div{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding:16px 4px; border-bottom:1px solid var(--rule); }
-  .figures b{ font-size:1.7rem; font-weight:600; font-variant-numeric:tabular-nums; letter-spacing:-.01em; }
-  .figures span{ font-size:.9375rem; color:var(--ink-soft); text-align:right; }
-  @media (max-width:820px){ .about-grid{ grid-template-columns:1fr; } }
-
-
-  #about{ background:var(--paper-hi); }
-  #calculator{ background:var(--ink); }
-  #calculator h2{ color:#fff; }
-  #calculator .section-intro{ color:#CBDACD; }
-  #calculator .calc-inputs label{ color:#fff; }
-  #calculator .calc-note{ color:#9FBFA8; }
-  #calculator .figures{ border-top-color:var(--paper-hi); }
-  #calculator .figures div{ border-bottom-color:#2A5340; }
-  #calculator .figures b{ color:#fff; }
-  #calculator .figures span{ color:#9FBFA8; }
-
-  /* ---------- calculator ---------- */
-  .calc{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; }
-  .calc-inputs label{ display:block; font-size:.9875rem; font-weight:600; margin:0 0 6px; }
-  .calc-inputs .home-in{ width:100%; font-family:inherit; font-size:1rem; padding:10px 12px; border:1px solid #4A6B5A; border-radius:3px; background:var(--paper-hi); color:var(--ink); margin-bottom:22px; font-variant-numeric:tabular-nums; }
-  .calc-inputs .home-in:focus{ outline:none; border-color:#9FD8B7; box-shadow:0 0 0 3px rgba(159,216,183,.25); }
-  .home-money{ position:relative; display:block; }
-  .home-money::before{ content:"£"; position:absolute; left:12px; top:21px; transform:translateY(-50%); color:var(--ink-soft); pointer-events:none; }
-  .home-money .home-in{ padding-left:26px; }
-  .calc-note{ font-size:.875rem; color:var(--ink-soft); margin-top:6px; }
-  @media (max-width:820px){ .calc{ grid-template-columns:1fr; gap:36px; } }
-
-  /* ---------- pricing ---------- */
-  .billing-toggle{ display:flex; align-items:center; gap:14px; margin-bottom:8px; flex-wrap:wrap; }
-  .billing-toggle .switch{
-    display:inline-flex; border:1px solid var(--ink); border-radius:3px; overflow:hidden;
-  }
-  .billing-toggle button{
-    font-family:inherit; font-size:.9375rem; font-weight:600; padding:9px 20px 10px;
-    background:transparent; color:var(--ink); border:none; cursor:pointer;
-  }
-  .billing-toggle button[aria-pressed="true"]{ background:var(--ink); color:var(--paper-hi); }
-  .billing-toggle .note{ font-size:.9rem; color:var(--ink-soft); }
-  .plans{ display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:1px solid var(--rule); border-top:2px solid var(--ink); background:var(--paper-hi); margin-top:28px; }
-  .plan{ padding:34px 30px 38px; border-right:1px solid var(--rule); display:flex; flex-direction:column; }
-  .plan:last-child{ border-right:none; }
-  .plan.popular{ background:var(--ink); color:var(--paper-hi); margin:-14px -1px 0; padding-top:48px; border:1px solid var(--ink); }
-  .plan.popular .for, .plan.popular li{ color:#CBDACD; }
-  .plan.popular .flag{ font-size:.8125rem; font-weight:600; color:#9FD8B7; margin-bottom:10px; }
-  .plan h3{ font-size:1.375rem; font-weight:600; }
-  .plan .for{ font-size:.9rem; color:var(--ink-soft); margin:2px 0 18px; }
-  .plan .price{ font-size:2.3rem; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; line-height:1; }
-  .plan .price small{ font-size:.9375rem; font-weight:400; letter-spacing:0; }
-  .plan .annual-note{ font-size:.8125rem; color:var(--ink-soft); min-height:1.4em; margin-top:6px; }
-  .plan.popular .annual-note{ color:#9FBFA8; }
-  .plan ul{ list-style:none; margin:22px 0 28px; font-size:.9375rem; flex:1; }
-  .plan li{ padding:6px 0 6px 18px; position:relative; border-bottom:1px solid var(--rule-soft); }
-  .plan.popular li{ border-bottom-color:#2A5340; }
-  .plan li::before{ content:"\2013"; position:absolute; left:0; top:6px; color:var(--leaf); }
-  .plan.popular li::before{ color:#9FD8B7; }
-  .plan .btn{ text-align:center; }
-  .plan.popular .btn{ background:var(--paper-hi); color:var(--ink); border-color:var(--paper-hi); }
-  .plan.popular .btn:hover{ background:#fff; color:var(--leaf-deep); }
-  @media (max-width:880px){
-    .plans{ grid-template-columns:1fr; }
-    .plan{ border-right:none; border-bottom:1px solid var(--rule); }
-    .plan.popular{ margin:0 -1px; }
-  }
-
-
-  /* ---------- enquiry form ---------- */
-  .enquiry .f-row{ margin-bottom:16px; }
-  .enquiry label{ display:block; font-size:.9375rem; font-weight:600; color:#fff; margin-bottom:6px; }
-  .enquiry label .opt{ font-weight:400; color:#CBDACD; }
-  .enquiry input, .enquiry select, .enquiry textarea{ width:100%; font-family:inherit; font-size:1rem; padding:11px 12px; border:1px solid #4A6B5A; border-radius:3px; background:var(--paper-hi); color:var(--ink); }
-  .enquiry textarea{ resize:vertical; }
-  .enquiry input:focus, .enquiry select:focus, .enquiry textarea:focus{ outline:none; border-color:#9FD8B7; box-shadow:0 0 0 3px rgba(159,216,183,.25); }
-  .enquiry .btn{ width:100%; text-align:center; margin-top:4px; cursor:pointer; font-family:inherit; }
-  .enquiry .f-note{ font-size:.85rem; color:#9FBFA8; margin-top:12px; line-height:1.5; }
-  .enquiry .f-note a{ color:#9FD8B7; }
-  .enquiry .hp{ position:absolute; left:-9999px; }
-  .contact-grid dl{ margin-top:8px; }
-  /* ---------- contact ---------- */
-  .contact{ background:var(--ink); color:var(--paper-hi); }
-  .contact h2{ color:#fff; }
-  .contact .section-intro{ color:#CBDACD; }
-  .contact a{ color:#9FD8B7; }
-  .contact a:hover{ color:#fff; }
-  .contact .btn{ background:var(--paper-hi); color:var(--ink); border-color:var(--paper-hi); }
-  .contact .btn:hover{ background:#fff; color:var(--leaf-deep); }
-  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
-  .contact-grid dl div{ padding:14px 0; border-bottom:1px solid #2A5340; }
-  .contact-grid dl div:first-child{ padding-top:2px; }
-  .contact-grid dt{ font-size:.8125rem; color:#9FBFA8; margin-bottom:2px; }
-  .contact-grid dd{ font-size:1.0625rem; }
-  @media (max-width:720px){ .contact-grid{ grid-template-columns:1fr; } }
-
-  footer{ background:var(--ink); color:#9FBFA8; font-size:.875rem; padding:26px 0; border-top:1px solid #2A5340; }
-  footer .wrap{ display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-
-  /* ---------- motion ---------- */
-  .pre-reveal{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
-  .pre-reveal.revealed{ opacity:1; transform:none; }
-
-  /* hero conversion layout */
-  .hero .actions{ display:flex; flex-wrap:wrap; align-items:center; gap:14px 20px; }
-  .text-link{ color:var(--leaf-deep); text-decoration:underline; text-underline-offset:3px; font-size:1rem; }
-  .objections{ list-style:none; margin:26px 0 0; padding:0; display:grid; gap:10px; max-width:560px; }
-  .objections li{ position:relative; padding-left:26px; font-size:.98rem; line-height:1.5; color:var(--ink-soft); }
-  .objections li::before{ content:""; position:absolute; left:6px; top:.32em; width:6px; height:11px; border:solid var(--leaf); border-width:0 2px 2px 0; transform:rotate(45deg); }
-  .objections b{ color:var(--ink); }
-  .hero-quote{ display:block; margin-top:10px; font-style:italic; color:var(--ink); quotes:"\201C" "\201D"; }
-  .hero-quote-by{ font-size:.8rem !important; }
-  /* ---------- hero portrait ---------- */
-  .hero-portrait{ justify-self:center; align-self:center; width:min(380px,100%); margin:0; background:var(--paper-hi); border:1px solid var(--rule); box-shadow:0 10px 28px rgba(20,56,43,.10); animation:rise .6s ease both; animation-delay:.12s; }
-  .hero-portrait img{ display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
-  .hero-portrait figcaption{ border-top:3px solid var(--leaf); padding:14px 18px 16px; }
-  .hero-portrait figcaption b{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.15rem; color:var(--ink); }
-  .hero-portrait figcaption span{ display:block; font-size:.85rem; line-height:1.45; color:var(--ink-soft); margin-top:2px; }
-  @media (max-width:900px){
-    .hero-portrait{ justify-self:start; width:100%; max-width:none; display:flex; align-items:center; gap:16px; margin:30px 0 0; background:none; border:none; box-shadow:none; }
-    .hero-portrait img{ width:88px; height:88px; border-radius:50%; flex:none; }
-    .hero-portrait figcaption{ border-top:none; padding:0; }
-  }
-  /* ---------- ledger write-in animation ---------- */
-  @media (prefers-reduced-motion: no-preference){
-    .ledger-anim .e, .ledger-anim .sep, .ledger-anim .dbl{
-      stroke-dasharray:1; stroke-dashoffset:1;
-      animation:draw .5s ease forwards;
-    }
-    .ledger-anim .e:nth-of-type(1){ animation-delay:.3s; }
-    .ledger-anim .e:nth-of-type(2){ animation-delay:.5s; }
-    .ledger-anim .e:nth-of-type(3){ animation-delay:.8s; }
-    .ledger-anim .e:nth-of-type(4){ animation-delay:1.0s; }
-    .ledger-anim .e:nth-of-type(5){ animation-delay:1.3s; }
-    .ledger-anim .e:nth-of-type(6){ animation-delay:1.5s; }
-    .ledger-anim .e:nth-of-type(7){ animation-delay:1.8s; }
-    .ledger-anim .e:nth-of-type(8){ animation-delay:2.0s; }
-    .ledger-anim .sep{ animation-delay:2.3s; }
-    .ledger-anim .tot{ opacity:0; animation:appear .5s ease forwards 2.5s; }
-    .ledger-anim .dbl:nth-of-type(10){ animation-delay:2.9s; }
-    .ledger-anim .dbl:nth-of-type(11){ animation-delay:3.05s; }
-    .ledger-anim .badge{ opacity:0; transform:scale(.5); transform-box:fill-box; transform-origin:center; animation:badgepop .35s ease forwards 3.35s; }
-  }
-  @keyframes draw{ to{ stroke-dashoffset:0; } }
-  @keyframes appear{ to{ opacity:1; } }
-  @keyframes badgepop{ to{ opacity:1; transform:scale(1); } }
-  .hero-kicker{ font-size:.85rem; letter-spacing:.08em; text-transform:uppercase; color:var(--leaf); font-weight:600; margin-bottom:14px; }
-  .row-link{ display:inline-block; margin-top:12px; color:var(--leaf); font-weight:600; text-decoration:none; font-size:.95rem; }
-  .row-link:hover{ text-decoration:underline; }
-  .section-intro a{ color:var(--leaf); font-weight:600; }
-  .sec-head{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:10px 56px; align-items:baseline; margin-bottom:44px; }
-  .sec-head h2, .sec-head .section-intro{ margin-bottom:0; max-width:none; }
-  .faq-grid{ display:grid; grid-template-columns:minmax(0,4fr) minmax(0,7fr); gap:24px 56px; align-items:start; }
-  .faq-head .section-intro{ margin-bottom:0; }
-  .faq-home .faq-list details{ max-width:none; }
-  .faq-home .faq-list details:first-child{ padding-top:0; }
-  @media (max-width:860px){ .sec-head, .faq-grid{ grid-template-columns:1fr; } .sec-head{ margin-bottom:32px; } }
-  .tools{ padding-top:72px; padding-bottom:72px; }
-  .tools-grid{ display:grid; grid-template-columns:1fr 1fr; gap:48px; }
-  .tools h3{ font-size:1.25rem; font-weight:600; margin-bottom:12px; }
-  .tools ul{ list-style:none; border-top:2px solid var(--ink); }
-  .tools li{ border-bottom:1px solid var(--rule); }
-  .tools li a{ display:flex; justify-content:space-between; gap:14px; padding:13px 0; text-decoration:none; color:var(--ink); font-weight:600; }
-  .tools li a:hover{ color:var(--leaf); }
-  .tools li a span{ color:var(--ink-soft); font-weight:400; font-size:.9rem; white-space:nowrap; }
-  .tools .more{ display:inline-block; margin-top:14px; color:var(--leaf); font-weight:600; text-decoration:none; }
-  .tools .more:hover{ text-decoration:underline; }
-  @media (max-width:760px){ .tools-grid{ grid-template-columns:1fr; gap:34px; } .tools li a{ flex-direction:column; gap:2px; } }
-  footer a{ color:#CBDACD; }
-  footer a:hover{ color:#fff; }
-  /* brand select on the enquiry form (matches the calculators) */
-  .enquiry .bs{ position:relative; }
-  .enquiry .bs select{ position:absolute; opacity:0; pointer-events:none; width:1px; height:1px; bottom:0; left:12px; }
-  .enquiry .bs-btn{ width:100%; text-align:left; font-family:inherit; font-size:1rem; padding:11px 40px 11px 12px; border:1px solid #4A6B5A; border-radius:3px; background:var(--paper-hi); color:var(--ink); cursor:pointer; position:relative; }
-  .enquiry .bs-btn.placeholder{ color:var(--ink-soft); }
-  .enquiry .bs-btn::after{ content:"\25BE"; position:absolute; right:12px; top:50%; transform:translateY(-50%); color:var(--ink-soft); }
-  .enquiry .bs-btn:focus-visible, .enquiry .bs.open .bs-btn{ outline:none; border-color:#9FD8B7; box-shadow:0 0 0 3px rgba(159,216,183,.25); }
-  .enquiry .bs-list{ position:absolute; z-index:30; top:calc(100% + 6px); left:0; right:0; background:var(--paper-hi); border:1px solid var(--rule); border-top:2px solid var(--ink); box-shadow:0 10px 30px rgba(20,56,43,.25); padding:6px; }
-  .enquiry .bs-list[hidden]{ display:none; }
-  .enquiry .bs-list button{ display:block; width:100%; text-align:left; font-family:inherit; font-size:.95rem; padding:9px 10px; border:none; border-radius:3px; background:none; color:var(--ink); cursor:pointer; }
-  .enquiry .bs-list button:hover{ background:var(--rule-soft); }
-  .enquiry .bs-list button.sel{ background:var(--ink); color:var(--paper-hi); }
-/* sje-motion */
-  .res-card, .thanks-card, .plan, .posts article, .next-step, .tools li a{ transition:transform .2s cubic-bezier(.2,.7,.2,1), box-shadow .2s cubic-bezier(.2,.7,.2,1), border-color .2s ease, color .2s ease; }
-  @media (hover:hover){ .res-card:hover, .thanks-card:hover, .plan:hover, .posts article:hover{ transform:translateY(-3px); box-shadow:0 10px 24px rgba(20,56,43,.10); border-top-color:var(--leaf); } }
-  @media (hover:hover){ .plan.popular:hover{ border-top-color:var(--mint, #9FD8B7); } }
-  .arr{ display:inline-block; transition:transform .2s cubic-bezier(.2,.7,.2,1); }
-  a:hover .arr, button:hover .arr, a:focus-visible .arr{ transform:translateX(4px); }
-  .btn, .ns-btn, .thanks-book-btn, .tabs button, .bs-btn, .row-link, .more{ transition:background-color .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease; }
-  .wk > div{ transition:background-color .15s ease; }
-  .wk > div:hover{ background-color:rgba(30,107,74,.06); }
-  details[open] > *:not(summary){ animation:sje-reveal .25s cubic-bezier(.2,.7,.2,1); }
-  .bs-list:not([hidden]){ animation:sje-drop .16s cubic-bezier(.2,.7,.2,1); }
-  .sje-flash{ animation:sje-flash .8s ease; border-radius:3px; }
-  .sje-reveal{ opacity:0; transform:translateY(14px); transition:opacity .5s cubic-bezier(.2,.7,.2,1), transform .5s cubic-bezier(.2,.7,.2,1); }
-  .sje-reveal.in{ opacity:1; transform:none; }
-  @keyframes sje-reveal{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
-  @keyframes sje-drop{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
-  @keyframes sje-flash{ 0%{ background-color:rgba(159,216,183,.45); } 100%{ background-color:transparent; } }
-  @media (prefers-reduced-motion: reduce){
-    *, *::before, *::after{ animation:none !important; transition:none !important; }
-    .sje-reveal{ opacity:1 !important; transform:none !important; }
-    .res-card:hover, .thanks-card:hover, .plan:hover, .posts article:hover, a:hover .arr, button:hover .arr{ transform:none !important; }
-  }
-  @media print{ .sje-reveal{ opacity:1 !important; transform:none !important; } }
-
-  /* ---------- preview additions ---------- */
-  .x-chooser{ margin-top:26px; }
-  .chooser-q{ font-size:.85rem; letter-spacing:.08em; text-transform:uppercase; color:var(--leaf); font-weight:600; margin-bottom:10px; }
-  .chooser-opts{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-  .chooser-opts a{ display:block; background:var(--paper-hi); border:1px solid var(--rule); border-top:2px solid var(--ink); padding:10px 12px; text-decoration:none; color:var(--ink); transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-  @media (hover:hover){ .chooser-opts a:hover{ transform:translateY(-2px); box-shadow:0 8px 20px rgba(20,56,43,.10); border-top-color:var(--leaf); } }
-  .chooser-opts b{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.15rem; font-weight:600; }
-  .chooser-opts span{ font-size:.85rem; color:var(--ink-soft); }
-  .flow{ padding:72px 0; }
-  .steps{ list-style:none; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; margin-top:22px; counter-reset:none; }
-  .steps li{ background:var(--paper-hi); border-top:2px solid var(--ink); padding:18px 18px 20px; transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-  @media (hover:hover){ .steps li:hover{ transform:translateY(-3px); box-shadow:0 10px 24px rgba(20,56,43,.10); border-top-color:var(--leaf); } }
-  .steps .num{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.9rem; font-weight:600; color:var(--leaf); line-height:1; }
-  .steps h3{ font-size:1.25rem; margin:10px 0 6px; }
-  .steps p{ font-size:.95rem; color:var(--ink-soft); margin:0; }
-  .faq-home{ padding:56px 0 64px; }
-  .faq-home details{ max-width:820px; border-bottom:1px solid var(--rule); padding:12px 0; }
-  .faq-home summary span{ font-weight:600; }
-  @media (max-width:860px){ .steps{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  @media (max-width:560px){ .chooser-opts, .steps{ grid-template-columns:1fr; } .quote blockquote{ font-size:1.35rem; } }
-  .mobile-cta{ display:none; }
-  @media (max-width:760px){
-    .mobile-cta{ display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; align-items:center; justify-content:space-between; gap:12px; background:var(--ink); padding:10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); box-shadow:0 -6px 18px rgba(20,56,43,.18); }
-    .mobile-cta .mc-btn{ flex:1; text-align:center; background:var(--leaf); color:#fff; border:1px solid #9FD8B7; padding:11px 12px; border-radius:3px; text-decoration:none; font-weight:600; font-size:.95rem; }
-    .mobile-cta .mc-link{ color:#CBDACD; font-size:.9rem; text-decoration:underline; white-space:nowrap; }
-    body{ padding-bottom:calc(72px + env(safe-area-inset-bottom, 0px)); }
-    .mobile-cta.js-wait{ transform:translateY(110%); visibility:hidden; transition:transform .25s ease, visibility 0s linear .25s; }
-    .mobile-cta.js-wait.show{ transform:none; visibility:visible; transition:transform .25s ease, visibility 0s; }
-  }
-  @media print{ .mobile-cta{ display:none !important; } }
-  .proof{ padding:56px 0; }
-  .proof-grid{ display:grid; grid-template-columns:minmax(0,1fr); max-width:820px; margin:0 auto; gap:22px; align-items:stretch; }
-  .meet{ display:flex; gap:18px; align-items:flex-start; background:var(--paper-hi); border-top:2px solid var(--ink); padding:22px 22px; }
-  .meet img{ width:76px; height:76px; border-radius:50%; object-fit:cover; flex:none; }
-  .meet-title{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.35rem; font-weight:600; color:var(--ink); margin:0 0 6px; }
-  .meet-text{ color:var(--ink-soft); font-size:.95rem; line-height:1.55; margin:0; }
-  .meet-text b{ color:var(--ink); }
-  .meet-title{ line-height:1.25; }
-  @media (max-width:560px){ .meet{ flex-direction:column; gap:14px; } }
-  .quote{ margin:0; background:var(--paper-hi); border-top:2px solid var(--leaf); padding:22px 26px 20px; position:relative; }
-  .proof-kicker{ font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--leaf); font-weight:600; margin:0 0 8px; }
-  .quote blockquote{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.22rem; line-height:1.45; color:var(--ink); margin:0; }
-  .quote blockquote::before{ content:"\201C"; color:var(--leaf); }
-  .quote blockquote::after{ content:"\201D"; color:var(--leaf); }
-  .quote figcaption{ margin-top:12px; color:var(--ink-soft); font-size:.9rem; display:flex; align-items:center; gap:10px; }
-  .quote figcaption b{ color:var(--ink); }
-  .q-rule{ display:inline-block; width:24px; height:2px; background:var(--leaf); }
-  @media (max-width:860px){ .proof-grid{ grid-template-columns:1fr; } }
-  /* alternating section backgrounds: page colour, then lighter */
-  .flow, #services, .faq-home{ background:var(--paper-hi); border-top:1px solid var(--rule-soft); border-bottom:1px solid var(--rule-soft); }
-  #about{ background:var(--paper); }
-  .flow .steps li{ background:var(--paper); }
-  .faq-home details{ border-bottom-color:var(--rule); }
-  .listed{ margin-top:14px; font-size:.92rem; color:var(--ink-soft); }
-  .listed a{ color:var(--leaf); font-weight:600; }
-  .vat-note{ margin-top:18px; font-size:.88rem; color:var(--ink-soft); text-align:center; }
-  /* compact phone header: logo and quote button on one row, links beneath */
-  @media (max-width:760px){
-    .masthead{ display:block; position:relative; padding-top:12px; padding-bottom:12px; }
-    .masthead .wordmark{ display:flex; justify-content:flex-start; }
-    .masthead .wordmark img{ width:150px; height:auto; }
-    .masthead nav{ display:flex; justify-content:center; flex-wrap:nowrap; gap:0 20px; width:100%; margin-top:12px; }
-    .masthead .nav-cta{ position:absolute; top:19px; right:24px; height:36px; display:flex; align-items:center; margin:0; padding:0 12px; font-size:.85rem; white-space:nowrap; flex:none; }
-    .masthead nav a:not(.nav-cta){ font-size:.88rem; padding:2px 0; white-space:nowrap; }
-  }
-  @media (max-width:380px){
-    .masthead{ padding-left:16px; padding-right:16px; }
-    .masthead .wordmark img{ width:132px; }
-    .masthead .nav-cta{ top:16px; right:16px; font-size:.8rem; padding:0 10px; }
-    .masthead nav{ gap:0 14px; }
-    .masthead nav a:not(.nav-cta){ font-size:.8rem; }
-  }
-  .step-label{ font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#9FD8B7; margin-bottom:12px; }
-  .step-actions{ display:flex; gap:12px; align-items:center; }
-  .step-actions .back{ background:none; border:none; color:#9FD8B7; text-decoration:underline; cursor:pointer; font:inherit; padding:0; }
-  .js .step2{ display:none; }
-  .js .on-step2 .step1{ display:none; }
-  .js .on-step2 .step2{ display:block; }
-  /* hero quick check */
-  .mini-calc{ margin-top:26px; max-width:560px; background:var(--paper-hi); border:1px solid var(--rule); border-top:3px solid var(--leaf); padding:16px 18px 14px; }
-  .mc-kicker{ font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; color:var(--leaf-deep); font-weight:600; margin:0 0 6px; }
-  .mc-label{ display:block; font-weight:600; font-size:.95rem; margin-bottom:6px; }
-  .mc-row{ display:flex; align-items:center; border:1px solid var(--rule); background:#fff; border-radius:3px; max-width:240px; }
-  .mc-pound{ padding:0 4px 0 12px; color:var(--ink-soft); }
-  .mc-row input{ border:0; outline:0; font:inherit; font-size:1.05rem; padding:9px 10px 9px 2px; width:100%; background:transparent; color:var(--ink); }
-  .mc-row:focus-within{ border-color:var(--leaf); box-shadow:0 0 0 3px rgba(31,107,74,.15); }
-  .mc-out{ margin:12px 0 6px; line-height:1.5; }
-  .mc-out b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.25rem; color:var(--leaf-deep); font-variant-numeric:tabular-nums; }
-  .mc-work summary{ cursor:pointer; color:var(--leaf-deep); text-decoration:underline; text-underline-offset:3px; font-size:.9rem; }
-  .mc-work div{ font-size:.88rem; color:var(--ink-soft); margin-top:6px; }
-  .mc-work div p{ margin:3px 0; }
-  .mc-link{ display:inline-block; margin-top:8px; font-size:.92rem; color:var(--leaf-deep); }
-
-  /* ---------- homepage refresh (18 Nov 2026) ---------- */
-  @media (min-width:901px){ .hero .wrap{ grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:56px; } }
-  @media (max-width:900px){ .hero-side{ margin-top:30px; } .hero-side .mini-calc{ padding:20px 18px 18px; } .mc-row{ max-width:none; } }
-  .founder-line{ display:flex; align-items:center; gap:14px; margin-top:26px; }
-  .founder-line img{ width:56px; height:56px; border-radius:50%; object-fit:cover; border:2px solid var(--paper-hi); flex:none; }
-  .founder-line p{ margin:0; font-size:.95rem; color:var(--ink-soft); }
-  .founder-line b{ color:var(--ink); }
-  .hero-side .mini-calc{ margin-top:0; max-width:none; border-top-width:4px; padding:26px 26px 22px; box-shadow:0 16px 40px rgba(20,56,43,.10); }
-  .mc-result{ border-top:1px solid var(--rule-soft); margin-top:14px; padding-top:12px; }
-  .mc-lead{ margin:0; color:var(--ink-soft); }
-  .mc-big{ margin:2px 0; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:clamp(2rem,3.4vw,2.6rem); font-weight:600; line-height:1.1; color:var(--leaf-deep); }
-  .mc-big b{ font-weight:600; }
-  .mc-sub{ margin:0; color:var(--ink-soft); font-size:.95rem; }
-  .mc-sub b{ color:var(--ink); font-weight:600; }
-  .credentials .wrap{ grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; align-items:center; }
-  .credentials .cred{ flex-direction:row; align-items:center; text-align:left; gap:14px; }
-  .credentials .cred > img, .credentials .cred > img.icb{ height:52px !important; }
-  .credentials .cred > img[src*="cima"], .credentials .cred > img[alt*="CIMA"]{ height:40px !important; }
-  .cred-figure{ flex-direction:column !important; align-items:flex-start !important; gap:0 !important; }
-  .cred-figure b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:2rem; line-height:1.1; }
-  @media (max-width:900px){ .credentials .wrap{ grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  @media (max-width:900px){
-    .credentials .wrap{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 14px; }
-    .credentials .cred, .credentials .cred-figure{ flex-direction:column !important; align-items:center !important; justify-content:flex-start; text-align:center; gap:8px !important; }
-    .credentials .cred > img, .credentials .cred > img.icb{ height:44px !important; width:auto !important; max-width:100%; object-fit:contain; }
-    .credentials .cred > img[src*="cima"], .credentials .cred > img[alt*="CIMA"]{ height:44px !important; padding:8px 0; box-sizing:border-box; margin:0 !important; }
-    .credentials .cred div{ display:flex; flex-direction:column; align-items:center; }
-    .credentials .cred b{ font-size:.98rem; line-height:1.3; }
-    .credentials .cred span{ display:block !important; font-size:.8rem; line-height:1.35; }
-    .credentials .cred-figure b{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:2.3rem; line-height:44px; height:44px; display:block; }
-    .cred-figure{ justify-content:center; }
-  }
-  #pricing{ background:var(--ink); color:var(--paper-hi); }
-  #pricing h2{ color:#fff; }
-  #pricing .section-intro, #pricing .billing-toggle .note, #pricing .fine, #pricing p{ color:#DCE5DA; }
-  #pricing a{ color:#9FD8B7; }
-  #pricing .billing-toggle .switch{ border:1.5px solid #9FD8B7; border-radius:999px; padding:4px; gap:4px; background:rgba(255,255,255,.06); }
-  #pricing .billing-toggle button{ color:#E8EFE9; background:transparent; border-radius:999px; padding:10px 24px 11px; min-height:44px; font-size:1rem; transition:background .15s, color .15s; }
-  #pricing .billing-toggle button:hover{ background:rgba(255,255,255,.12); color:#fff; }
-  #pricing .billing-toggle button[aria-pressed="true"]{ background:var(--paper-hi); color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.3); }
-  #pricing .billing-toggle button:focus-visible{ outline:3px solid #9FD8B7; outline-offset:2px; }
-  #pricing .plans{ background:transparent; border:0; gap:20px; }
-  #pricing .plan, #pricing .plan.popular{ background:var(--paper-hi); color:var(--ink); border:0; margin:0; padding:30px 28px 32px; }
-  #pricing .plan.popular{ position:relative; box-shadow:0 14px 34px rgba(0,0,0,.35); border-top:6px solid var(--leaf); }
-  @media (min-width:821px){ #pricing .plan.popular{ transform:translateY(-10px); } }
-  #pricing .plan .for, #pricing .plan li, #pricing .plan .annual-note, #pricing .plan p{ color:var(--ink-soft); }
-  #pricing .plan.popular .flag{ position:absolute; top:-15px; left:28px; background:var(--leaf); color:#fff; font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; padding:5px 12px; border-radius:999px; margin:0; box-shadow:0 2px 6px rgba(0,0,0,.25); }
-  #pricing .plan li{ border-bottom-color:var(--rule-soft); }
-  #pricing .plan li::before{ color:var(--leaf); }
-  #pricing .plan a.btn{ color:#fff; background:var(--leaf); border:1px solid var(--leaf-deep); }
-  #pricing .plan a.btn:hover{ background:var(--leaf-deep); color:#fff; }
-  #pricing .plan a.btn.ghost{ background:transparent; color:var(--ink); border:1px solid var(--ink); }
-  #pricing .plan a.btn.ghost:hover{ background:var(--ink); color:var(--paper-hi); }
-  #pricing .plan.popular a.btn{ background:var(--leaf); color:#fff; border-color:var(--leaf-deep); }
-  #pricing .plan.popular a.btn:hover{ background:var(--leaf-deep); color:#fff; }
-  #pricing .plan h3, #pricing .plan .price{ color:var(--ink); font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; }
-  @media (min-width:821px){ .about-grid{ grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:center; } }
-  .about-grid .figures-row{ grid-column:auto; margin-top:22px; }
-  .about-photo .portrait{ margin:0; max-width:440px; }
-  @media (max-width:820px){ .about-photo{ order:2; } }
-  .contact .objections{ list-style:none; margin:22px 0 26px; padding:0; display:grid; gap:12px; }
-  .contact .objections li{ position:relative; padding-left:26px; color:#DCE5DA; }
-  .contact .objections li::before{ content:""; position:absolute; left:4px; top:.38em; width:6px; height:11px; border:solid #9FD8B7; border-width:0 2px 2px 0; transform:rotate(45deg); }
-  .contact .objections b{ color:#fff; }
-  .picker{ margin-top:36px; background:#174535; border:1.5px solid #9FD8B7; border-radius:6px; padding:28px 30px 30px; display:grid; gap:20px; box-shadow:0 14px 34px rgba(0,0,0,.3); counter-reset:pkq; }
-  .pk-title{ margin:0; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-weight:600; color:#fff !important; font-size:clamp(1.5rem, 3vw, 1.9rem); line-height:1.2; }
-  .pk-intro{ margin:6px 0 0; font-size:1rem; }
-  .pk-q legend{ counter-increment:pkq; }
-  .pk-q legend::before{ content:counter(pkq); display:inline-flex; align-items:center; justify-content:center; width:26px; height:26px; border-radius:50%; background:#9FD8B7; color:var(--ink); font-size:.85rem; font-weight:700; margin-right:10px; vertical-align:1px; }
-  .pk-q label:hover{ border-color:#9FD8B7; }
-  @media (max-width:600px){ .picker{ padding:22px 18px 24px; } }
-  .pk-q{ border:0; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px 10px; }
-  .pk-q legend{ font-weight:600; color:#fff; margin-bottom:8px; width:100%; }
-  .pk-q label{ display:inline-flex; align-items:center; gap:8px; border:1px solid #4A6B5A; padding:9px 13px; border-radius:3px; cursor:pointer; color:#E8EFE9; font-size:.95rem; min-height:44px; box-sizing:border-box; }
-  .pk-q label:has(input:checked){ background:var(--paper-hi); color:var(--ink); border-color:var(--paper-hi); }
-  .pk-q input{ accent-color:#1E6B4A; }
-  .pk-result{ background:var(--paper-hi); color:var(--ink); padding:20px 22px; border-radius:4px; border-left:6px solid var(--leaf); }
-  .pk-result p{ color:var(--ink-soft) !important; margin:4px 0 0; }
-  .pk-result .pk-plan{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.6rem; font-weight:600; color:var(--ink) !important; margin:0; }
-  .pk-result .btn{ margin-top:12px; display:inline-block; }
-  .pk-result a.btn{ color:var(--paper-hi) !important; }
-  /* ---------- invoice homepage (Dec 2026) ---------- */
-  .ih{ background:var(--paper); color:var(--ink); padding:48px 0 64px; border-bottom:1px solid var(--rule); }
-  .ih-grid{ display:flex; flex-wrap:wrap; gap:56px; align-items:flex-start; }
-  .ih-copy{ flex:1 1 500px; display:flex; flex-direction:column; gap:20px; min-width:0; }
-  .ih h1{ font-size:clamp(2.3rem, 4.4vw, 3.5rem); line-height:1.06; color:var(--ink); font-weight:600; margin-bottom:8px; }
-  .ih-lead{ font-size:1.2rem; line-height:1.45; color:var(--ink); }
-  .ih-sub{ font-size:1.0625rem; line-height:1.55; color:var(--ink-soft); }
-  .ih-q{ display:flex; flex-direction:column; gap:8px; }
-  .ih-q:first-of-type{ margin-top:14px; }
-  .ih-qt{ font-weight:600; font-size:1rem; color:var(--ink); }
-  .ih-opt{ color:var(--leaf); font-weight:400; }
-  .ih-opts{ display:flex; flex-wrap:wrap; gap:8px; }
-  .ih-opts button{ font:inherit; font-size:.95rem; padding:10px 14px; background:var(--paper-hi); color:var(--ink); border:1px solid #9FB5A8; border-radius:2px; cursor:pointer; }
-  .ih-opts button:hover{ border-color:var(--leaf); }
-  .ih-opts button[aria-pressed="true"]{ background:var(--ink); color:#fff; border-color:var(--ink); }
-  #ih-co{ font:inherit; font-size:1rem; padding:11px 12px; border:1px solid #9FB5A8; border-radius:2px; max-width:420px; width:100%; }
-  .ih-trust{ margin-top:18px; padding-top:18px; border-top:1px solid var(--rule); display:flex; flex-direction:column; gap:6px; font-size:.95rem; line-height:1.5; color:var(--ink-soft); }
-  .ih-trust b{ color:var(--ink); }
-
-  .inv-card{ flex:0 1 460px; width:100%; max-width:480px; background:#fff; color:var(--ink); padding:34px 32px 28px; font-size:.95rem; display:flex; flex-direction:column; gap:16px; border:1px solid var(--rule); box-shadow:0 14px 34px rgba(20,56,43,.16); }
-  .inv-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
-  .inv-logo{ height:54px; width:auto; display:block; }
-  .inv-mark{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.125rem; letter-spacing:3px; border:2px solid var(--ink); padding:4px 10px; white-space:nowrap; }
-  .inv-ttl{ text-align:right; }
-  .inv-ttl span{ display:block; font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-size:1.6rem; font-weight:600; letter-spacing:3px; line-height:1; }
-  .inv-ttl small, .inv-bill small, .cs-bill small{ display:block; font-size:.8125rem; color:var(--ink-soft); margin-top:4px; }
-  .inv-bill{ display:flex; justify-content:space-between; gap:16px; font-size:.875rem; }
-  .inv-bill b{ font-size:1rem; } .inv-bill .r{ text-align:right; }
-  .inv-billing{ display:flex; gap:6px; align-items:center; font-size:.875rem; color:var(--ink-soft); }
-  .inv-billing button{ font:inherit; font-size:.875rem; padding:7px 12px; background:#fff; color:var(--ink); border:1px solid var(--rule); cursor:pointer; }
-  .inv-billing button[aria-pressed="true"]{ background:var(--ink); color:#fff; border-color:var(--ink); }
-  .inv-t{ width:100%; border-collapse:collapse; font-size:.95rem; }
-  .inv-t thead th{ text-align:left; padding:8px 0; border-bottom:2px solid var(--ink); font-size:.8125rem; letter-spacing:1px; text-transform:uppercase; }
-  .inv-t thead th:last-child{ text-align:right; }
-  .inv-t thead th span{ text-transform:none; letter-spacing:0; font-weight:400; color:var(--ink-soft); }
-  .inv-t tbody td{ padding:7px 0; border-bottom:1px solid var(--rule-soft); vertical-align:top; }
-  .inv-t tbody td:last-child{ text-align:right; color:var(--ink-soft); white-space:nowrap; padding-left:12px; }
-  .inv-ln{ background:none; border:0; padding:0; font:inherit; color:inherit; text-align:left; cursor:pointer; text-decoration:underline dotted #9FB5A8; text-underline-offset:4px; }
-  .inv-desc{ display:block; font-size:.8125rem; line-height:1.45; color:var(--ink-soft); padding-top:4px; }
-  .inv-t tfoot th{ text-align:left; font-weight:400; padding:6px 0; vertical-align:top; }
-  .inv-t tfoot td{ text-align:right; padding:6px 0; vertical-align:top; white-space:nowrap; padding-left:12px; }
-  .inv-t tfoot small{ display:block; font-size:.8125rem; color:var(--ink-soft); line-height:1.45; }
-  .inv-total th, .inv-total td{ border-top:2px solid var(--ink); padding-top:10px !important; }
-  .inv-total th{ font-size:1.125rem; font-weight:600 !important; } .inv-total td{ font-size:1.25rem; font-weight:600; }
-  .inv-vat th, .inv-vat td{ font-size:.875rem; color:var(--ink-soft); }
-  details.workings.inv-wk{ border:1px solid var(--rule); background:var(--paper-hi); font-size:.875rem; }
-  .inv-wk summary{ cursor:pointer; padding:10px 14px; font-weight:600; list-style:none; }
-  .inv-wk summary::-webkit-details-marker{ display:none; }
-  .inv-wk summary::before{ content:"+"; display:inline-block; width:16px; color:var(--leaf); font-weight:700; }
-  details[open].inv-wk summary::before{ content:"\2212"; }
-  .inv-wk .inner{ padding:0 14px 12px; margin:0; line-height:1.5; }
-  .inv-wk dt{ font-weight:600; margin-top:8px; }
-  .inv-wk dd{ margin:2px 0 0; color:var(--ink-soft); }
-  .inv-why{ font-size:.8125rem; line-height:1.5; color:var(--ink-soft); } .inv-why b{ color:var(--ink); }
-  .inv-promise{ font-size:.875rem; line-height:1.5; background:#EAF2EC; padding:10px 12px; }
-  .inv-go{ width:100%; padding:14px; font:inherit; font-size:1.0625rem; font-weight:600; background:var(--ink); color:#fff; border:0; cursor:pointer; }
-  .inv-go:hover{ background:var(--leaf-deep); }
-  .inv-nudge{ font-size:.875rem; color:#8A3B12; margin-top:6px; }
-  .inv-fields{ display:flex; flex-direction:column; gap:6px; margin-top:12px; font-size:.95rem; }
-  .inv-fields input{ font:inherit; padding:10px; border:1px solid var(--rule); }
-  .inv-fields .inv-go{ margin-top:6px; }
-  .inv-small{ font-size:.8125rem; color:var(--ink-soft); line-height:1.45; }
-  .inv-talk{ text-align:center; font-size:.95rem; }
-  .inv-foot{ border-top:1px solid var(--rule-soft); padding-top:10px; font-size:.75rem; color:var(--ink-soft); }
-  .hp{ position:absolute; left:-9999px; }
-  .inv-card [hidden]{ display:none !important; }
-
-  .cs{ background:var(--rule-soft); padding:64px 0; }
-  .cs h2, .d90 h2, .hp-calc h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
-  .cs-intro{ font-size:1.0625rem; line-height:1.5; margin:10px 0 28px; max-width:760px; }
-  .cs-row{ display:flex; flex-wrap:wrap; gap:28px; align-items:stretch; }
-  .cs-inv{ flex:1 1 560px; position:relative; background:#fff; padding:34px 32px 28px; display:flex; flex-direction:column; gap:16px; box-shadow:0 12px 30px rgba(20,56,43,.18); font-size:.95rem; min-width:0; }
-  .cs-paid{ position:absolute; top:96px; right:34px; border:3px solid var(--leaf); color:var(--leaf); font-weight:600; letter-spacing:3px; padding:4px 10px; transform:rotate(-8deg); font-size:1.125rem; background:rgba(255,255,255,.85); }
-  .cs-bill b{ font-size:1.125rem; }
-  .cs-prob{ font-size:.875rem; line-height:1.5; background:var(--paper); padding:10px 12px; }
-  .cs-t tbody td:last-child{ color:var(--leaf); font-weight:600; }
-  .cs-t tfoot th{ border-top:2px solid var(--ink); padding-top:12px; font-size:1rem; line-height:1.45; }
-  .cs-t tfoot b{ font-size:1.125rem; }
-  .cs-quote{ flex:1 1 320px; display:flex; flex-direction:column; gap:18px; justify-content:center; background:var(--ink); color:#F2F5EF; padding:36px 32px; margin:0; }
-  .cs-k{ font-size:.8125rem; letter-spacing:2px; color:#9FD8B7; }
-  .cs-quote blockquote{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.35rem; line-height:1.4; color:#fff; margin:0; }
-  .cs-quote figcaption{ font-size:.875rem; letter-spacing:1px; text-transform:uppercase; }
-  .cs-quote p{ font-size:.95rem; line-height:1.5; color:#DCE5DA; }
-
-  .d90{ padding:64px 0 24px; }
-  .d90-grid{ list-style:none; display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:18px; }
-  .d90-grid li{ border-top:4px solid var(--ink); padding-top:16px; display:flex; flex-direction:column; gap:8px; }
-  .d90-grid span{ font-size:.8125rem; letter-spacing:2px; text-transform:uppercase; color:var(--leaf); }
-  .d90-grid h3{ font-size:1.3rem; }
-  .d90-grid p{ font-size:1rem; line-height:1.5; }
-
-  .me{ padding:40px 0 64px; }
-  .me-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
-  .me-grid img{ flex:0 1 300px; width:300px; max-width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; }
-  .me-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
-  .me h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
-  .me-q{ font-size:1.15rem; line-height:1.5; font-style:italic; color:var(--ink-soft); }
-  .me-sig{ font-family:"EB Garamond", "EB Garamond Fallback", Georgia, serif; font-style:italic; font-size:1.6rem; }
-  .me-cred{ font-size:.95rem; color:var(--ink-soft); }
-
-  .pr{ background:var(--ink); color:#F2F5EF; padding:64px 0; }
-  .pr-grid{ display:flex; flex-wrap:wrap; gap:48px; align-items:center; }
-  .pr-grid > div{ flex:1 1 420px; display:flex; flex-direction:column; gap:14px; }
-  .pr h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.1; color:#fff; }
-  .pr p{ font-size:1.0625rem; line-height:1.55; color:#DCE5DA; } .pr b{ color:#fff; }
-  .pr-btn{ align-self:flex-start; background:#F2F5EF; color:var(--ink); padding:14px 24px; font-size:1.0625rem; font-weight:600; text-decoration:none; }
-  .pr-btn:hover{ background:#fff; color:var(--leaf-deep); }
-  .pr-talk{ color:#9FD8B7; font-size:1rem; } .pr-talk:hover{ color:#fff; }
-
-  .hq{ padding:64px 0; }
-  .hq h2{ font-size:clamp(1.8rem, 3.2vw, 2.3rem); line-height:1.15; }
-  .hq-grid{ display:flex; gap:0 40px; align-items:flex-start; }
-  .hq-grid > div{ flex:1 1 0; min-width:0; border-bottom:1px solid var(--rule); }
-  .hq details{ border-top:1px solid var(--rule); padding:16px 0; break-inside:avoid; }
-  .hq summary{ cursor:pointer; list-style:none; font-weight:600; font-size:1.0625rem; padding-left:24px; position:relative; }
-  .hq summary::-webkit-details-marker{ display:none; }
-  .hq summary::before{ content:"+"; position:absolute; left:0; color:var(--leaf); font-weight:700; }
-  .hq details[open] summary::before{ content:"\2212"; }
-  .hq details p{ margin-top:8px; padding-left:24px; font-size:.95rem; line-height:1.6; color:var(--ink-soft); }
-  @media (max-width:760px){ .hq-grid{ flex-direction:column; } .hq-grid > div{ width:100%; } }
-  .hp-calc{ background:var(--rule-soft); padding:56px 0 64px; }
-  .calc-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px; }
-  .calc-grid a{ position:relative; display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid var(--rule); padding:20px 44px 20px 20px; text-decoration:none; color:var(--ink); font-size:1.0625rem; }
-  .calc-grid small{ font-size:.875rem; color:var(--ink-soft); }
-  .calc-grid span{ position:absolute; right:18px; top:50%; transform:translateY(-50%); color:var(--leaf); font-size:1.25rem; }
-  .calc-grid a:hover{ border-color:var(--leaf); color:var(--leaf-deep); }
-
-  .mobile-cta{ display:none; }
-  @media (max-width:760px){
-    .mobile-cta{ display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; align-items:center; justify-content:space-between; gap:14px; background:var(--ink); padding:10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); box-shadow:0 -6px 18px rgba(20,56,43,.18); }
-    .mobile-cta .mc-btn{ flex:1; text-align:center; background:var(--paper-hi); color:var(--ink); padding:11px 12px; border-radius:3px; text-decoration:none; font-weight:600; font-size:.95rem; }
-    .mobile-cta .mc-link{ color:#CBDACD; font-size:.9rem; text-decoration:underline; white-space:nowrap; }
-    body{ padding-bottom:calc(72px + env(safe-area-inset-bottom, 0px)); }
-    .mobile-cta.js-wait{ transform:translateY(110%); visibility:hidden; transition:transform .25s ease, visibility 0s linear .25s; }
-    .mobile-cta.js-wait.show{ transform:none; visibility:visible; transition:transform .25s ease, visibility 0s; }
-  }
-  @media print{ .mobile-cta{ display:none !important; } }
-  @media (min-width:901px){ .ih-copy{ position:sticky; top:24px; } }
-  @media (max-width:900px){
-    .ih{ padding:28px 0 48px; }
-    .ih-grid{ flex-direction:column; flex-wrap:nowrap; align-items:stretch; gap:18px; }
-    .ih-copy{ display:contents; }
-    .ih h1, .ih-lead, .ih-sub{ order:-2; }
-    .ih h1{ margin-bottom:0; }
-    .inv-card{ order:-1; max-width:none; flex:none; margin:8px 0 14px; }
-    .inv-top{ flex-wrap:wrap; align-items:center; gap:8px 12px; }
-    .inv-ttl{ display:contents; }
-    .inv-ttl span{ font-size:1.35rem; letter-spacing:2px; margin-left:auto; }
-    .inv-ttl small{ flex-basis:100%; margin-top:0; }
-    .inv-mark{ font-size:1rem; letter-spacing:2px; }
-    .inv-card, .cs-inv{ padding:24px 18px 20px; }
-    .cs-paid{ top:118px; right:18px; }
-    .inv-logo{ height:40px; }
-  }
-
-</style>
+<link rel="preload" as="image" href="/img/spencer-elbert-cutout.webp" imagesrcset="/img/spencer-elbert-cutout-640.webp 640w, /img/spencer-elbert-cutout.webp 1200w" imagesizes="(max-width:600px) 70vw, 680px" fetchpriority="high">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<header>
-  <div class="wrap masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-      <span class="name" style="position:absolute;left:-9999px;">SJE Capital, Accountancy and Bookkeeping</span>
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
+<main>
 
-<main id="top">
+<section class="hero"><div class="wrap hg">
+ <div class="hc"><h1><span class="who">Accountant for limited companies</span> <span>Here’s my invoice.</span> <span>Before we’ve</span> <span>even spoken.</span></h1><p>I’m Spencer. I do the accounts, tax and payroll for companies turning over £100k+.</p></div>
+ <img class="me" src="/img/spencer-elbert-cutout.webp" srcset="/img/spencer-elbert-cutout-640.webp 640w, /img/spencer-elbert-cutout.webp 1200w" sizes="(max-width:600px) 70vw, 680px" width="1200" height="1065" alt="Spencer Elbert, founder of SJE Capital">
+ <div class="ask" id="quote" aria-live="polite"><div class="pg"><button type="button" data-go="0" class="now" aria-label="Question 1 of 3" aria-current="step"></button><button type="button" data-go="1" class="" aria-label="Question 2 of 3"></button><button type="button" data-go="2" class="" aria-label="Question 3 of 3"></button></div><h2 tabindex="-1">How many people are on your payroll?</h2><p class="of">Include the directors.</p><div class="op"><button type="button" data-v="1" aria-pressed="false">1 to 3</button><button type="button" data-v="2" aria-pressed="false">4 to 10</button><button type="button" data-v="3" aria-pressed="false">11 to 25</button><button type="button" data-v="4" aria-pressed="false">More than 25</button></div></div>
+ <div class="pad" id="pad">
+  <div class="sheet copy" id="copy" aria-hidden="true"><div class="it"><h3 style="margin:0">The workings</h3><b style="font-size:1.05rem">Your copy</b></div><p>How your price is worked out, line by line.</p><dl id="wk"><dt>Why Scale?</dt><dd>Example figures for a typical company, until you answer the 3 questions.</dd><dt>Monthly fee</dt><dd>The Scale plan starts from £900.00 a month</dd><dt>Surprise extras</dt><dd>£900.00 + £0.00 = £900.00</dd><dt>VAT, from 1 January 2027</dt><dd>£900.00 × 20% = £180.00</dd><dt>Total with VAT</dt><dd>£900.00 + £180.00 = £1,080.00. VAT‑registered companies can usually claim the VAT back.</dd><dt>Terms</dt><dd>Cancel any time with 30 days’ notice. Your exact fee is confirmed in writing.</dd></dl><div class="sp"></div><button class="btn" id="back" type="button">Back to the invoice</button></div>
+  <div class="sheet white" id="white"><span class="stamp" id="stamp" aria-hidden="true"></span>
+   <div class="it"><img src="/logo-invoice.svg" alt="SJE Capital" width="127" height="42"><b>Invoice</b></div>
+   <div class="bt"><div><small>Bill to</small><b id="co">Your Company Ltd</b></div><div><small id="pl">Example plan</small><b id="pn">Scale</b></div></div>
+   <ul class="ln" id="ln"><li><button type="button" aria-expanded="false"><span>Bookkeeping in Xero</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>VAT and CIS returns</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>Payroll up to 10 people</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>Accounts and CT600</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>Tax returns for every director</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>Management accounts</span><span>Included</span></button></li><li><button type="button" aria-expanded="false"><span>Tax planning</span><span>Included</span></button></li></ul>
+   <div class="sum"><span>Surprise extras</span><span>£0.00</span></div>
+   <div class="tot"><div><b>Monthly total</b><small>before VAT</small></div><span class="num" id="tt">from £900.00</span></div>
+   <div class="vt"><span>VAT, from 1 January 2027</span><span id="vt">£180.00</span></div>
+   <p class="st" id="st0">Plans start from £500 a month, before VAT.</p>
+   <div id="a1"><div class="bill" role="group" aria-label="How you pay"><button type="button" id="bm">Monthly</button><button type="button" id="ba">Annual, save 15%</button></div>
+   <div class="acts"><button class="btn" id="send" type="button">Send me this quote</button><button class="btn yl" id="see" type="button">See the workings</button></div><p class="hold" id="hold" hidden>Answer the 3 questions first, so the quote is for your company.</p><a class="talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book a video call</a></div>
+   <form class="fm" id="fm" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="quote"><input type="hidden" name="plan" id="f-plan" value=""><input type="hidden" name="price" id="f-price" value=""><input type="hidden" name="billing" id="f-billing" value=""><input type="hidden" name="payroll" id="f-payroll" value=""><input type="hidden" name="support" id="f-support" value=""><input type="hidden" name="turnover" id="f-turnover" value=""><input type="hidden" name="company" id="f-company" value=""><input type="hidden" name="calculator" id="f-calculator" value=""><input type="hidden" name="need" value="Fixed quote from the homepage invoice"><p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><label for="fn">Your name</label><input id="fn" name="name" type="text" required autocomplete="name"><label for="fe">Email</label><input id="fe" name="email" type="email" required autocomplete="email"><p id="fc" hidden></p><button class="btn" id="fs">Send me this quote</button><p>I’ll email your fixed quote, with its workings, within 1 working day. Your details are only used to answer you. See my <a href="/privacy">privacy notice</a>.</p></form>
+  </div></div>
+</div></section>
 
-  <section class="ih" id="quote">
-    <span id="contact" class="anchor"></span><span id="pricing" class="anchor"></span><span id="services" class="anchor"></span>
-    <div class="wrap ih-grid">
-      <div class="ih-copy">
-        <h1>Here’s my invoice. Before we’ve even spoken.</h1>
-        <p class="ih-lead">Accounts, tax and payroll for limited companies turning over £100k+.</p>
-        <p class="ih-sub">I’m Spencer, a bookkeeper who shows his workings, starting with my price. Answer three questions and your quote fills in.</p>
-        <div class="ih-q" data-q="emp">
-          <p class="ih-qt" id="q-emp">1. People on your payroll, including directors</p>
-          <div class="ih-opts" role="group" aria-labelledby="q-emp">
-            <button type="button" data-v="1" aria-pressed="false">1 to 3</button>
-            <button type="button" data-v="2" aria-pressed="false">4 to 10</button>
-            <button type="button" data-v="3" aria-pressed="false">11 to 25</button>
-            <button type="button" data-v="4" aria-pressed="false">More than 25</button>
-          </div>
-        </div>
-        <div class="ih-q" data-q="need">
-          <p class="ih-qt" id="q-need">2. What you want beyond the essentials</p>
-          <div class="ih-opts" role="group" aria-labelledby="q-need">
-            <button type="button" data-v="1" aria-pressed="false">Just the essentials</button>
-            <button type="button" data-v="2" aria-pressed="false">Management accounts and tax planning</button>
-            <button type="button" data-v="3" aria-pressed="false">A finance partner</button>
-          </div>
-        </div>
-        <div class="ih-q" data-q="turn">
-          <p class="ih-qt" id="q-turn">3. Annual turnover</p>
-          <div class="ih-opts" role="group" aria-labelledby="q-turn">
-            <button type="button" data-v="1" aria-pressed="false">Under £250,000</button>
-            <button type="button" data-v="2" aria-pressed="false">£250,000 to £1 million</button>
-            <button type="button" data-v="3" aria-pressed="false">Over £1 million</button>
-          </div>
-        </div>
-        <label class="ih-qt" for="ih-co">Your company name <span class="ih-opt">(optional)</span></label>
-        <input id="ih-co" type="text" placeholder="Your Company Ltd" autocomplete="organization">
-        <div class="ih-trust">
-          <b>ICB Certified · Xero Certified Advisor · HMRC recognised agent</b>
-          <span>Over 8 years in finance. You deal with me, every time.</span>
-        </div>
-      </div>
+<section class="wk dark" id="workings"><div class="wrap"><div>
+ <h2>A tax bill is just a number. I show you where it came from.</h2>
+ <p class="in">The yellow sheet is how I explain a figure: every step, in plain English.</p>
+ <div id="gs" class="gs"><p class="gq" id="gq">A company makes £120,000 profit in a year. How much Corporation Tax do you think it pays?</p><div class="gop" id="go" role="group" aria-labelledby="gq"><button type="button" class="num" data-i="0">£22,800</button><button type="button" class="num" data-i="1">£28,050</button><button type="button" class="num" data-i="2">£30,000</button></div><button type="button" class="gk" id="gk">Skip, just show me</button></div>
+ <div id="gr" hidden><p class="gm" id="gm" tabindex="-1" hidden></p><p class="gn">Now move the slider to your company’s yearly profit.</p>
+ <div class="sl"><label for="pf"><span>Yearly profit</span><output class="num" id="po" for="pf"></output></label><input id="pf" type="range" min="20000" max="400000" step="1000" value="120000"></div>
+ <div class="due"><span>Corporation Tax</span><span class="num" id="ctx" aria-live="off"></span></div></div></div>
+ <div class="yel"><h3>The workings</h3><ol id="ctw"><li>Step 1<b>£?</b><span>Guess first, or skip</span></li><li>Step 2<b>£?</b><span>Then I’ll show you the sum</span></li><li class="t">Corporation Tax<b>£?</b></li></ol><p>For one company with a full 12-month year, no associated companies and no dividends received. Rates from <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener">HMRC on GOV.UK</a>. <a href="/corporation-tax-calculator">Work out yours in full</a>.</p></div>
+</div></section>
 
-      <div class="inv-card" aria-live="polite">
-        <div class="inv-top">
-          <img class="inv-logo" src="/logo-invoice.svg" width="180" height="60" alt="SJE Capital">
-          <div class="inv-ttl"><span>INVOICE</span><small>Preview: what you’d receive each month</small></div>
-        </div>
-        <div class="inv-bill">
-          <div><small>Bill to</small><b id="iv-co">Your Company Ltd</b></div>
-          <div class="r"><small id="iv-planlbl">Example plan</small><b id="iv-plan">Scale</b></div>
-        </div>
-        <div class="inv-billing">
-          <button type="button" id="iv-m" aria-pressed="true">Monthly</button>
-          <button type="button" id="iv-a" aria-pressed="false">Annual</button>
-          <span>Annual saves 15%</span>
-        </div>
-        <table class="inv-t">
-          <thead><tr><th scope="col">Description <span>(tap a line)</span></th><th scope="col">Amount</th></tr></thead>
-          <tbody id="iv-lines"><tr><td><button type="button" class="inv-ln" aria-expanded="false">Bookkeeping in Xero</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">VAT and CIS returns</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">Payroll up to 10 people</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">Accounts and CT600</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">Tax returns for every director</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">Management accounts</button></td><td>Included</td></tr><tr><td><button type="button" class="inv-ln" aria-expanded="false">Tax planning</button></td><td>Included</td></tr></tbody>
-          <tfoot>
-            <tr><th scope="row">Monthly fee</th><td id="iv-fee">£900.00</td></tr>
-            <tr><th scope="row">Surprise extras</th><td>£0.00</td></tr>
-            <tr class="inv-total"><th scope="row">Total each month, before VAT</th><td id="iv-tot">from £900.00</td></tr>
-            <tr class="inv-vat"><th scope="row" id="iv-vatl">VAT, from 1 January 2027</th><td id="iv-vat">£180.00</td></tr>
-          </tfoot>
-        </table>
-        <p class="inv-why"><b id="iv-whyl">Example:</b> <span id="iv-why"></span></p>
-        <details class="workings inv-wk">
-          <summary>Show the workings</summary>
-          <dl class="inner">
-            <dt>Monthly fee</dt><dd id="iv-feew">billed monthly</dd>
-            <dt>Total each month, before VAT</dt><dd id="iv-totw">£900.00 + £0.00 = £900.00</dd>
-            <dt>VAT, from 1 January 2027</dt><dd id="iv-vatw">£900.00 × 20% = £180.00, so £900.00 + £180.00 = £1,080.00 with VAT. VAT-registered companies can usually reclaim it.</dd>
-            <dt>Terms</dt><dd id="iv-note"></dd>
-          </dl>
-        </details>
-        <p class="inv-promise"><b>Not happy in your first 30 days? Your next month is free.</b><br>For limited companies with £100k+ turnover. Not for sole traders.</p>
+<section class="pf" id="results"><div class="wrap"><figure><blockquote>“SJE Capital has been amazing with helping me start my limited company. They explained everything thoroughly and answered all my questions.”</blockquote><figcaption>Michael <span>Director, Greenhill Foot Care Ltd</span></figcaption></figure>
+<div><h3>What I did for Michael</h3><ul><li>Set up the company and its records</li><li>Explained tax, invoicing and PAYE in plain English</li><li>Set up payroll</li><li>Set up his Self Assessment</li><li>Set up how the company sends invoices</li></ul></div></div></section>
 
-        <form class="inv-form" id="home-form" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="quote">
-          <input type="hidden" name="plan" id="f-plan" value="">
-          <input type="hidden" name="price" id="f-price" value="">
-          <input type="hidden" name="billing" id="f-billing" value="">
-          <input type="hidden" name="payroll" id="f-payroll" value="">
-          <input type="hidden" name="support" id="f-support" value="">
-          <input type="hidden" name="turnover" id="f-turnover" value="">
-          <input type="hidden" name="company" id="f-company" value="">
-          <input type="hidden" name="need" value="Fixed quote from the homepage invoice">
-          <input type="hidden" name="message" value="">
-          <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
-          <button type="button" class="inv-go" id="iv-open">Send me this as my fixed quote</button>
-          <p class="inv-nudge" id="iv-nudge" hidden>Answer the 3 questions first, so the quote is for your company.</p>
-          <div class="inv-fields" id="iv-fields" hidden>
-            <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-            <label for="f-email">Email</label>
-            <input id="f-email" name="email" type="email" autocomplete="email" required>
-            <button type="submit" class="inv-go">Send</button>
-            <p class="inv-small">I’ll email your fixed quote, with the working behind it, within 1 working day. Your details are used only to answer your enquiry. See my <a href="/privacy">privacy notice</a>.</p>
-          </div>
-        </form>
-        <a class="inv-talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book 15 minutes with me</a>
-        <p class="inv-foot">SJE Capital Limited · Registered in England and Wales · Company no. 15837169</p>
-      </div>
-    </div>
-  </section>
+<section class="dy"><div class="wrap"><div class="dh"><h2>Your first 90 days with me</h2><div class="dd" id="dd"><span id="ddl">If you started on</span><button type="button" id="sd" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="ddo" aria-labelledby="ddl sd"></button><ul id="ddo" role="listbox" aria-labelledby="ddl" hidden></ul></div></div>
+<div class="pl" id="pg" aria-hidden="true"></div><ol id="ps" class="steps90"></ol></div></section>
 
-  <section class="cs" id="results">
-    <div class="wrap">
-      <h2>What a client got for their invoice</h2>
-      <p class="cs-intro">A real company, the problem they came with, and what I did.</p>
-      <div class="cs-row">
-        <div class="cs-inv">
-          <span class="cs-paid" aria-hidden="true">PAID</span>
-          <div class="inv-top">
-            <img class="inv-logo" src="/logo-invoice.svg" width="180" height="60" alt="SJE Capital">
-            <div class="inv-ttl"><span>INVOICE</span><small>Client: new limited company</small></div>
-          </div>
-          <div class="cs-bill"><small>Bill to</small><b>Greenhill Foot Care Ltd</b></div>
-          <p class="cs-prob"><b>The problem:</b> a new company director with questions about tax, invoicing, PAYE and how to run the books.</p>
-          <table class="inv-t cs-t">
-            <thead><tr><th scope="col">Description</th><th scope="col">Status</th></tr></thead>
-            <tbody>
-              <tr><td>Set up the limited company and its records</td><td>Done ✓</td></tr>
-              <tr><td>Explained tax, invoicing and PAYE in plain English</td><td>Done ✓</td></tr>
-              <tr><td>Set up PAYE payroll for the company</td><td>Done ✓</td></tr>
-              <tr><td>Set up his Self Assessment</td><td>Done ✓</td></tr>
-              <tr><td>Set up the invoicing flow for the company</td><td>Done ✓</td></tr>
-            </tbody>
-            <tfoot><tr><th scope="row" colspan="2"><b>The result:</b> payroll, Self Assessment and invoicing all set up and running.</th></tr></tfoot>
-          </table>
-        </div>
-        <figure class="cs-quote">
-          <span class="cs-k">WHAT MICHAEL SAID</span>
-          <blockquote>“SJE Capital has been amazing with helping me start my limited company. They explained everything thoroughly and answered all my questions.”</blockquote>
-          <figcaption>Michael · Director · Greenhill Foot Care Ltd</figcaption>
-          <p>A director who now understands his payroll, tax return and invoicing, not just receives them.</p>
-        </figure>
-      </div>
-    </div>
-  </section>
+<section class="pr dark"><div class="wrap"><div><h2>Not happy in your first 30 days? Your next month is free.</h2><p>Nothing is ever added to your fixed fee without your written OK first. Paying monthly? Cancel any time with 30 days’ notice.</p><p>I’m a good fit for limited companies turning over £100k+ that want to understand their numbers. I’m not for sole traders, or for the cheapest year-end accounts.</p><a class="btn wh" href="/#quote">Get my price</a></div>
+<div class="cn"><h3>Credit note</h3><dl><div><dt>To</dt><dd id="nc">Your Company Ltd</dd></div><div><dt>Reason</dt><dd>Not happy in the first 30 days</dd></div><div><dt id="nl">One month of Scale</dt><dd id="nf">from £900.00</dd></div><div class="z"><dt>You pay that month</dt><dd class="num">£0.00</dd></div></dl><p>An example, using the price on your invoice above.</p></div></div></section>
 
-  <section class="d90">
-    <div class="wrap">
-      <h2>What I do in your first 90 days</h2>
-      <p class="cs-intro">You pay the invoice. Here is exactly what happens next.</p>
-      <ol class="d90-grid">
-        <li><span>Week 1</span><h3>The switch</h3><p>I contact your old accountant and get authority from HMRC to act for you. You don’t chase anyone.</p></li>
-        <li><span>Weeks 2 to 4</span><h3>Your books, sorted</h3><p>Xero set up or tidied, bank feeds connected, and every deadline for the year in one calendar.</p></li>
-        <li><span>Month 2</span><h3>Your first review</h3><p>A one-off call, on every plan: profit, cash and what you owe, explained line by line.</p></li>
-        <li><span>Month 3</span><h3>Your first tax plan</h3><p>A one-off plan, on every plan: your next tax bills forecast with the working, and the salary and dividend mix that keeps more in your pocket.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="me" id="about">
-    <div class="wrap me-grid">
-      <img src="/img/spencer-elbert-portrait.webp" width="520" height="520" alt="Spencer Elbert, founder of SJE Capital" loading="lazy">
-      <div>
-        <h2>Signed at the bottom by the person who does the work.</h2>
-        <p class="me-q">I’ve worked in finance for over 8 years. I set up SJE Capital for directors who want to understand their numbers, not just receive them. You’ll deal with me, every time.</p>
-        <p class="me-sig">Spencer Elbert</p>
-        <p class="me-cred">ICB Certified · Xero Certified Advisor · CIMA Dip MA · HMRC recognised agent</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="pr">
-    <div class="wrap pr-grid">
-      <div>
-        <span class="cs-k">MY PROMISE</span>
-        <h2>Not happy in your first 30 days? Your next month is free.</h2>
-        <p>And nothing is ever added to your fixed fee without your written OK first. Paying monthly? Cancel any time with 30 days’ notice.</p>
-      </div>
-      <div>
-        <p><b>A good fit:</b> limited companies turning over £100k+ that want to understand their numbers.<br><b>Not a fit:</b> sole traders, or anyone after the cheapest year-end accounts only.</p>
-        <a class="pr-btn" href="#quote">Get my fixed quote in 30 seconds</a>
-        <a class="pr-talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book 15 minutes with me</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="hq">
-    <div class="wrap">
-      <h2>Questions directors ask first</h2>
-      <p class="cs-intro">The practical things to know before you switch.</p>
-      <div class="hq-grid">
-        <div>
-        <details><summary>Can I switch accountant part-way through the year?</summary><p>Yes. You don’t need to wait for your year end. I contact your previous accountant and HMRC for you, and make sure no deadline is missed during the handover. <a href="/switching-accountants">How switching works</a>.</p></details>
-        <details><summary>What is included in the fixed fee?</summary><p>Every plan includes monthly bookkeeping, VAT and CIS returns, payroll, your annual accounts and a Self Assessment return for every director. Scale and Thrive add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="#quote">See your invoice</a>.</p></details>
-        <details><summary>Do I need to use Xero?</summary><p>I run every client’s books in Xero. If you use spreadsheets or other software, I move you across as part of taking you on. <a href="/xero-bookkeeping">Xero bookkeeping explained</a>.</p></details>
-        </div>
-        <div>
-        <details><summary>How quickly can you start?</summary><p>Straight away. Most switches are complete within two to four weeks, mostly spent waiting for HMRC’s authorisation codes to arrive in the post.</p></details>
-        <details><summary>Can I cancel?</summary><p>Yes. Paying monthly, you can cancel any time with 30 days’ notice. Annual is a 12-month agreement, priced 15% lower for that commitment.</p></details>
-        <details><summary>Do you work with sole traders?</summary><p>I work only with limited companies and their directors. If you are a sole trader thinking about setting up a company, I can help you check whether it is right for you.</p></details>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="hp-calc">
-    <div class="wrap">
-      <h2>See the workings for yourself</h2>
-      <p class="cs-intro">16 free calculators, every step shown, each checked against HMRC.</p>
-      <div class="calc-grid">
-        <a href="/take-home-calculator"><b>Director take-home</b><small>Salary and dividends, worked out</small><span aria-hidden="true">→</span></a>
-        <a href="/self-assessment-calculator"><b>Self Assessment tax</b><small>What you owe by 31 January</small><span aria-hidden="true">→</span></a>
-        <a href="/vat-registration-calculator"><b>VAT registration</b><small>Are you over £90,000?</small><span aria-hidden="true">→</span></a>
-        <a href="/resources"><b>All 16 calculators</b><small>Every one, in one place</small><span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
-
+<section class="fq"><div class="wrap"><h2>Questions directors ask first</h2><ul id="fa">
+<li><button type="button" aria-expanded="false">Can I switch accountant part-way through the year?</button><div class="an" hidden><p>Yes. You don’t need to wait for your year end. I contact your previous accountant and HMRC for you, and make sure no deadline is missed during the handover. <a href="/switching-accountants">How switching works</a>.</p></div></li>
+<li><button type="button" aria-expanded="false">What is included in the fixed fee?</button><div class="an" hidden><p>Every plan includes monthly bookkeeping, VAT and CIS returns, payroll, your annual accounts and a Self Assessment return for every director. Scale and Thrive add management accounts and tax planning. Everything is set out in a written engagement letter before any work starts. <a href="/#quote">See your invoice</a>.</p></div></li>
+<li><button type="button" aria-expanded="false">Do I need to use Xero?</button><div class="an" hidden><p>I run every client’s books in Xero. If you use spreadsheets or other software, I move you across as part of taking you on. <a href="/xero-bookkeeping">Xero bookkeeping explained</a>.</p></div></li>
+<li><button type="button" aria-expanded="false">How quickly can you start?</button><div class="an" hidden><p>Straight away. Most switches are complete within two to four weeks, mostly spent waiting for HMRC’s authorisation codes to arrive in the post.</p></div></li>
+<li><button type="button" aria-expanded="false">Can I cancel?</button><div class="an" hidden><p>Yes. Paying monthly, you can cancel any time with 30 days’ notice. Annual is a 12-month agreement, priced 15% lower for that commitment.</p></div></li>
+<li><button type="button" aria-expanded="false">Do you work with sole traders?</button><div class="an" hidden><p>I work only with limited companies and their directors. If you are a sole trader thinking about setting up a company, I can help you check whether it is right for you.</p></div></li></ul></div></section>
 </main>
-
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
-
-<div class="mobile-cta" role="complementary" aria-label="Get a quote">
-  <a class="mc-btn" href="#quote">Get my fixed quote</a>
-  <a class="mc-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a call</a>
-</div>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div class="bar dark off" id="bar"><div><small id="bl">Plans start</small><span class="num" id="bp">from £500.00</span></div><button class="btn wh" id="bg" type="button">See the invoice</button></div>
 <script>
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
 (function(){
-  /* Bottom bar on phones: appears once you have scrolled past the invoice, hides again while the invoice or the promise section is on screen */
-  var bar=document.querySelector('.mobile-cta'), inv=document.querySelector('.ih .inv-card'), pr=document.querySelector('section.pr');
-  if(!bar||!inv||!('IntersectionObserver' in window)) return;
-  bar.classList.add('js-wait');
-  var invSeen=true, prSeen=false;
-  function upd(){ bar.classList.toggle('show', !invSeen && !prSeen); }
-  new IntersectionObserver(function(es){ var e=es[0]; invSeen=e.isIntersecting||e.boundingClientRect.top>0; upd(); }).observe(inv);
-  if(pr) new IntersectionObserver(function(es){ prSeen=es[0].isIntersecting; upd(); }).observe(pr);
-})();
-</script>
-<script>
-/* In-page links scroll smoothly without adding #top, #results etc. to the address; links from other pages land in the right place, then the address is tidied */
-(function(){
-  function go(id, smooth){ var el=document.getElementById(id); if(!el) return false; el.scrollIntoView({behavior: smooth?'smooth':'auto', block:'start'}); return true; }
-  document.addEventListener('click',function(e){
-    var a=e.target.closest && e.target.closest('a[href]'); if(!a) return;
-    var m=a.getAttribute('href').match(/^\/?#([a-z0-9-]+)$/i); if(!m) return;
-    if(go(m[1],true)) e.preventDefault();
-  });
-  if(location.hash){ var id=location.hash.slice(1); window.addEventListener('load',function(){ go(id,false); history.replaceState(null,'',location.pathname+location.search); }); }
-})();
-</script>
-<script>
-/* Invoice homepage: three answers pick the plan (turnover over £250,000 means Scale at least); every figure is shown with its working */
-(function(){
-  var card=document.querySelector('.inv-card'); if(!card) return;
-  var P={1:{n:'Startup',m:500,a:425,emp:3},2:{n:'Scale',m:900,a:765,emp:10},3:{n:'Thrive',m:1500,a:1275,emp:25}};
-  var LBL={emp:['1 to 3','4 to 10','11 to 25','More than 25'],need:['Just the essentials','Management accounts and tax planning','A finance partner'],turn:['Under £250,000','£250,000 to £1 million','Over £1 million']};
-  var s={emp:1,need:1,turn:2,annual:false,ans:{},open:-1};
-  var $=function(id){return document.getElementById(id);};
-  /* pence-exact money: all sums are worked in whole pence */
-  var money=function(p){ return '£'+(p/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}); };
-  function all(){ return !!(s.ans.emp&&s.ans.need&&s.ans.turn); }
-  function render(){
-    var plan=Math.max(Math.min(s.emp,3), s.need, s.turn>=2?2:1), p=P[plan], big=s.emp===4;
-    var raw=[
-      ['Bookkeeping in Xero','Your transactions recorded every month, so you always know where the company stands.'],
-      ['VAT and CIS returns','Every VAT and CIS return prepared, checked and filed on time. You approve, I submit.'],
-      ['Payroll up to '+p.emp+' people','Payslips and real-time submissions to HMRC, every pay day.'],
-      ['Accounts and CT600','Your year-end accounts and Corporation Tax return, with the tax bill worked out line by line months before it is due.'],
-      ['Tax returns for every director','Each director’s own Self Assessment, with salary and dividends planned so you keep more.']
-    ];
-    if(plan>=2){ raw.push(['Management accounts','Monthly profit, cash and balance sheet, explained on a call.']); raw.push(['Tax planning','Your salary, dividends and pension contributions planned each year, with the working.']); }
-    if(plan>=3) raw.push(['CFO advice, monthly','A monthly review of your numbers and decisions: hiring, pricing, cash and growth.']);
-    var tb=$('iv-lines'); tb.innerHTML='';
-    raw.forEach(function(r,i){
-      var tr=document.createElement('tr'), td=document.createElement('td'), b=document.createElement('button');
-      b.type='button'; b.className='inv-ln'; b.textContent=r[0]; b.setAttribute('aria-expanded', s.open===i);
-      b.onclick=function(){ s.open = s.open===i ? -1 : i; render(); };
-      td.appendChild(b);
-      if(s.open===i){ var d=document.createElement('span'); d.className='inv-desc'; d.textContent=r[1]; td.appendChild(d); }
-      var v=document.createElement('td'); v.textContent='Included';
-      tr.appendChild(td); tr.appendChild(v); tb.appendChild(tr);
-    });
-    var pricePence=(s.annual?p.a:p.m)*100, monthlyPence=p.m*100, vatPence=Math.round(pricePence*20/100);
-    $('iv-plan').textContent=p.n; $('iv-planlbl').textContent=all()?'Plan':'Example plan';
-    $('iv-co').textContent=$('ih-co').value.trim()||'Your Company Ltd';
-    $('iv-m').setAttribute('aria-pressed',!s.annual); $('iv-a').setAttribute('aria-pressed',s.annual);
-    if(big){
-      $('iv-fee').textContent='Quote'; $('iv-feew').textContent='priced for your exact size';
-      $('iv-tot').textContent='Quote'; $('iv-totw').textContent='priced for your exact size';
-      $('iv-vat').textContent='Quote'; $('iv-vatw').textContent='added to your quote';
-    } else {
-      $('iv-fee').textContent=money(pricePence);
-      $('iv-feew').textContent=s.annual? money(monthlyPence)+' × 85% = '+money(pricePence)+' a month, billed annually' : p.n+' plan, '+money(pricePence)+' billed monthly';
-      $('iv-tot').textContent='from '+money(pricePence);
-      $('iv-totw').textContent=money(pricePence)+' + £0.00 = '+money(pricePence);
-      $('iv-vat').textContent=money(vatPence);
-      $('iv-vatw').textContent=money(pricePence)+' × 20% = '+money(vatPence)+', so '+money(pricePence)+' + '+money(vatPence)+' = '+money(pricePence+vatPence)+' with VAT. VAT-registered companies can usually reclaim it.';
-    }
-    var why;
-    if(s.emp===4) why='more than 25 people on payroll, so I will price your exact size.';
-    else if(plan===Math.min(s.emp,3) && plan>1 && plan>s.need) why=p.n+' covers payroll for up to '+p.emp+' people.';
-    else if(plan===s.need && plan>1) why= plan===3 ? 'you want a finance partner with monthly reviews.' : 'you want monthly management accounts and tax planning.';
-    else if(plan===2) why='turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
-    else why='up to 3 people, the essentials, and turnover under £250,000.';
-    if(!all()) why='figures for a typical company until you answer the 3 questions.';
-    $('iv-whyl').textContent=all()?'Why this plan:':'Example:'; $('iv-why').textContent=why;
-    $('iv-note').textContent= big ? '' : (s.annual?'Annual is a 12-month agreement. ':'Monthly: cancel any time with 30 days’ notice. ')+'Your exact fee depends on your size and is confirmed in writing.';
-    /* what the quote request sends */
-    $('f-plan').value=p.n+(big?' (more than 25 on payroll)':'');
-    $('f-price').value= big ? 'Quote' : money(pricePence)+(s.annual?' a month, billed annually':' a month');
-    $('f-billing').value=s.annual?'Annual':'Monthly';
-    $('f-payroll').value=LBL.emp[s.emp-1]; $('f-support').value=LBL.need[s.need-1]; $('f-turnover').value=LBL.turn[s.turn-1];
-    $('f-company').value=$('ih-co').value.trim();
-  }
-  document.querySelectorAll('.ih-q').forEach(function(q){
-    var key=q.getAttribute('data-q');
-    q.querySelectorAll('button').forEach(function(b){
-      b.addEventListener('click',function(){
-        s[key]=+b.getAttribute('data-v'); s.ans[key]=true;
-        q.querySelectorAll('button').forEach(function(o){ o.setAttribute('aria-pressed', o===b); });
-        $('iv-nudge').hidden=true; render();
-      });
-    });
-  });
-  $('ih-co').addEventListener('input',render);
-  $('iv-m').addEventListener('click',function(){ s.annual=false; render(); });
-  $('iv-a').addEventListener('click',function(){ s.annual=true; render(); });
-  $('iv-open').addEventListener('click',function(){
-    if(!all()){ $('iv-nudge').hidden=false; if(window.matchMedia('(max-width:900px)').matches){ var q=document.querySelector('.ih-q'); if(q) q.scrollIntoView({behavior:'smooth',block:'start'}); } return; }
-    $('iv-open').hidden=true; $('iv-fields').hidden=false; $('f-name').focus();
-  });
-  render();
+var $=function(i){return document.getElementById(i)}, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var money=function(p){return '£'+(p/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})};
+/* number rolls to its new value and always finishes on the exact figure */
+var rolls={};
+function roll(id,to,pre){var el=$(id),r=rolls[id]||(rolls[id]={v:to}),from=r.v,t0=null;cancelAnimationFrame(r.f);r.v=to;
+ if(calm||from===to){el.textContent=pre+money(to);return}
+ (function step(t){if(t0===null)t0=t||performance.now();var k=Math.min(1,((t||t0)-t0)/420),e=1-Math.pow(1-k,3);el.textContent=pre+money(k<1?Math.round((from+(to-from)*e)/100)*100:to);if(k<1)r.f=requestAnimationFrame(step)})()}
+
+/* quote */
+var P={1:{n:'Startup',m:500,a:425,emp:3},2:{n:'Scale',m:900,a:765,emp:10},3:{n:'Thrive',m:1500,a:1275,emp:25}};
+var Q=[{k:'emp',q:'How many people are on your payroll?',h:'Include the directors.',o:['1 to 3','4 to 10','11 to 25','More than 25']},
+ {k:'need',q:'What do you want beyond the essentials?',h:'Bookkeeping, VAT, payroll, accounts and tax returns are always included.',o:['Just the essentials','Management accounts and tax planning','A finance partner'],one:1},
+ {k:'turn',q:'What’s your yearly turnover?',h:'A rough figure is fine.',o:['Under £250,000','£250,000 to £1 million','Over £1 million'],one:1}];
+var s={emp:1,need:1,turn:2,annual:false,ans:{}},at=0,open=-1,old=[],name='',carry=null;
+function all(){return !!(s.ans.emp&&s.ans.need&&s.ans.turn)}
+function plan(){return Math.max(Math.min(s.emp,3),s.need,s.turn>=2?2:1)}
+function why(){var n=plan(),p=P[n];if(!all())return 'Example figures for a typical company, until you answer the 3 questions.';
+ if(s.emp===4)return 'More than 25 people on payroll, so I’ll price your exact size.';
+ if(n===Math.min(s.emp,3)&&n>1&&n>s.need)return p.n+' covers payroll for up to '+p.emp+' people.';
+ if(n===s.need&&n>1)return n===3?'You want a finance partner with monthly reviews.':'You want monthly management accounts and tax planning.';
+ if(n===2)return 'Turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
+ return 'Up to 3 people, the essentials, and turnover under £250,000.'}
+function ask(focus){var b=$('quote'),h='<div class="pg">';
+ Q.forEach(function(q,i){h+='<button type="button" data-go="'+i+'" class="'+(i===at?'now':s.ans[q.k]?'on':'')+'" aria-label="Question '+(i+1)+' of 3"'+(i===at?' aria-current="step"':'')+'></button>'});h+='</div>';
+ if(carry)h+='<div class="from"><div><b></b><span></span></div><button type="button" data-drop="1" aria-label="Remove the calculator result">Remove</button></div>';
+ if(at<3){var q=Q[at];h+='<h2 tabindex="-1">'+q.q+'</h2><p class="of">'+q.h+'</p><div class="op'+(q.one?' one':'')+'">';
+  q.o.forEach(function(o,i){h+='<button type="button" data-v="'+(i+1)+'" aria-pressed="'+(!!s.ans[q.k]&&s[q.k]===i+1)+'">'+o+'</button>'});h+='</div>'}
+ else{var p=P[plan()],big=s.emp===4;h+='<div class="done"><h2 tabindex="-1">Your '+p.n+' plan</h2><span class="big num">'+(big?'Priced for you':'from '+money((s.annual?p.a:p.m)*100))+'</span><p>'+(big?'':'a month, before VAT. ')+why()+'</p><label for="cn">Put your company’s name on it</label><input id="cn" placeholder="Your Company Ltd" autocomplete="organization"><button type="button" class="btn" id="toinv">Send me this quote</button></div>'}
+ b.innerHTML=h;if(carry){b.querySelector('.from b').textContent='From the '+carry.from;b.querySelector('.from span').textContent=carry.text+(carry.turn?'. I’ve filled in your turnover from this.':'')}
+ if(at===3){$('cn').value=name;$('cn').oninput=function(){name=this.value;$('co').textContent=$('nc').textContent=name.trim()||'Your Company Ltd'};$('toinv').onclick=function(){turn(false);form();}}
+ if(focus)b.querySelector('h2').focus({preventScroll:true})}
+$('quote').addEventListener('click',function(e){var t=e.target.closest('button');if(!t)return;
+ if(t.dataset.go){at=+t.dataset.go;ask(true);return}
+ if(t.dataset.drop){bring(null);return}
+ if(carry&&Q[at]&&Q[at].k==='turn')carry.turn=0;
+ if(t.dataset.v){var q=Q[at],was=all();s[q.k]=+t.dataset.v;s.ans[q.k]=true;var nx=0;while(nx<3&&s.ans[Q[nx].k])nx++;at=nx;ask(true);$('hold').hidden=true;draw();if(innerWidth<=960&&$('quote').getBoundingClientRect().bottom>innerHeight-70)to($('quote'));bar();
+  if(all()&&!was){var st=$('stamp');st.textContent=P[plan()].n;st.classList.remove('hit');void st.offsetWidth;st.classList.add('hit')}}});
+/* a result brought over from a calculator: shown, removable, and sent only with the quote request */
+function next(){var n=0;while(n<3&&s.ans[Q[n].k])n++;return n}
+function bring(c){if(carry&&carry.turn){s.turn=2;delete s.ans.turn}carry=null;
+ if(c&&typeof c.from==='string'&&typeof c.text==='string'){carry={from:c.from.slice(0,80),text:c.text.slice(0,200),turn:0};if(!s.ans.turn&&(c.turn===1||c.turn===2||c.turn===3)){carry.turn=s.turn=c.turn;s.ans.turn=true}}
+ at=next();$('fc').hidden=!carry;$('fc').textContent=carry?'Sent with your request, from the '+carry.from+': '+carry.text+'.':'';ask();draw()}
+function lines(){var n=plan(),r=[['Bookkeeping in Xero','Your transactions recorded every month, so you always know where the company stands.'],['VAT and CIS returns','Prepared, checked and filed on time. You approve, I submit.'],['Payroll up to '+P[n].emp+' people','Payslips and reports to HMRC, every pay day.'],['Accounts and CT600','Your year-end accounts and Corporation Tax return (the CT600), with the bill worked out line by line.'],['Tax returns for every director','Each director’s own Self Assessment.']];
+ if(n>1)r.push(['Management accounts','Monthly profit, cash and balance sheet, explained on a call.'],['Tax planning','Your salary, dividends and pension planned each year.']);
+ if(n>2)r.push(['CFO advice, monthly','A monthly review of your numbers and decisions: hiring, pricing, cash and growth.']);return r}
+function draw(){var n=plan(),p=P[n],big=s.emp===4,L=lines(),price=(s.annual?p.a:p.m)*100,vat=Math.round(price*20/100),ul=$('ln');ul.innerHTML='';
+ L.forEach(function(r,i){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded',open===i);b.innerHTML='<span></span><span>Included</span>';b.firstChild.textContent=r[0];b.onclick=function(){open=open===i?-1:i;draw()};li.appendChild(b);
+  if(open===i){var d=document.createElement('p');d.textContent=r[1];li.appendChild(d)}if(old.length&&old.indexOf(r[0])<0)li.className='new';ul.appendChild(li)});old=L.map(function(r){return r[0]});
+ $('pl').textContent=all()?'Plan':'Example plan';$('pn').textContent=p.n;$('st0').hidden=all();
+ if(big){cancelAnimationFrame((rolls.tt||{}).f);cancelAnimationFrame((rolls.bp||{}).f);$('tt').textContent='Quote';$('vt').textContent='added to your quote';$('bp').textContent='Priced for you'}
+ else{roll('tt',price,'from ');roll('bp',price,'from ');$('vt').textContent=money(vat)}
+ $('bm').setAttribute('aria-pressed',!s.annual);$('ba').setAttribute('aria-pressed',s.annual);
+ $('nl').textContent='One month of '+p.n+(s.annual?', paid annually':'');$('nf').textContent=big?'your quoted fee':'from '+money(price);
+ var w=[['Why '+p.n+'?',why()]];
+ if(big)w.push(['Your fee','Priced for your exact size and confirmed in writing.']);
+ else w.push(['Monthly fee',s.annual?money(p.m*100)+' × 85% = '+money(price)+', because annual saves 15%':money(price)+', from '+money(price)],['Surprise extras',money(price)+' + £0.00 = '+money(price)],['VAT, from 1 January 2027',money(price)+' × 20% = '+money(vat)],['Total with VAT',money(price)+' + '+money(vat)+' = '+money(price+vat)+'. VAT‑registered companies can usually claim the VAT back.']);
+ if(!big&&!s.annual)w[1][1]='The '+p.n+' plan starts from '+money(price)+' a month';
+ w.push(['Terms',(s.annual?'A 12-month agreement. ':'Cancel any time with 30 days’ notice. ')+'Your exact fee is confirmed in writing.']);
+ $('wk').innerHTML=w.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>'}).join('');
+ var left=3-Object.keys(s.ans).length;$('bl').textContent=left?'Plans start':p.n+' plan, before VAT';save();if(left){cancelAnimationFrame((rolls.bp||{}).f);$('bp').textContent='from '+money(P[1].m*100)}}
+function turn(o){$('pad').classList.toggle('over',o);$('copy').setAttribute('aria-hidden',!o);$('white').inert=o;$('copy').inert=!o}
+$('see').onclick=function(){turn(true);$('back').focus({preventScroll:true})};$('back').onclick=function(){turn(false);$('see').focus({preventScroll:true})};
+function bill(a){s.annual=a;draw();if(at===3)ask()}$('bm').onclick=function(){bill(false)};$('ba').onclick=function(){bill(true)};
+function to(el,b){el.scrollIntoView({behavior:calm?'auto':'smooth',block:b||'start'})}
+function form(){if(!all()){$('hold').hidden=false;if(innerWidth<=960)to($('quote'));return}$('a1').hidden=true;$('fm').hidden=false;if(innerWidth<=960)to($('pad'));$('fn').focus({preventScroll:true})}
+$('send').onclick=form;$('fm').onsubmit=function(){var p=P[plan()],big=s.emp===4,L=function(i){return Q[i].o[s[Q[i].k]-1]},v={plan:p.n+(big?' (more than 25 on payroll)':''),price:big?'Quote':'from '+money((s.annual?p.a:p.m)*100)+(s.annual?' a month, paid annually':' a month'),billing:s.annual?'Annual':'Monthly',payroll:L(0),support:L(1),turnover:L(2),company:name.trim(),calculator:carry?carry.from+': '+carry.text:''};for(var k in v)$('f-'+k).value=v[k];$('fs').disabled=true;$('fs').textContent='Sending'};
+addEventListener('pageshow',function(){$('fs').disabled=false;$('fs').textContent='Send me this quote'});
+function bar(){var t=$('tt').getBoundingClientRect();var short=innerHeight<700&&!Object.keys(s.ans).length&&$('quote').getBoundingClientRect().bottom>innerHeight-70;$('bar').classList.toggle('off',short||t.bottom<innerHeight-60)}
+$('bg').onclick=function(){to($('pad'),$('pad').getBoundingClientRect().top>60?'start':'end')};
+addEventListener('scroll',bar,{passive:true});addEventListener('resize',bar);
+
+/* Corporation Tax: every step lands on whole pounds, so nothing is rounded */
+function ct(){var p=+$('pf').value,g=function(x){return money(x*100)},w,t;$('po').textContent='£'+p.toLocaleString('en-GB');
+ if(p<=50000){t=p*19/100;w=[['Profit up to £50,000 is taxed at 19%',g(p)+' × 19%',g(t)]]}
+ else if(p>=250000){t=p*25/100;w=[['Profit of £250,000 or more is taxed at 25%',g(p)+' × 25%',g(t)]]}
+ else{var m=p*25/100,r=(250000-p)*3/200;t=m-r;w=[['Start with the 25% main rate',g(p)+' × 25%',g(m)],['Take off marginal relief, a discount for profits between £50,000 and £250,000','('+g(250000)+' − '+g(p)+') × 3/200','− '+g(r)]]}
+ roll('ctx',t*100,'');$('ctw').innerHTML=w.map(function(x){return '<li>'+x[0]+'<b>'+x[2]+'</b><span>'+x[1]+'</span></li>'}).join('')+'<li class="t">Corporation Tax<b>'+g(t)+'</b></li>'}
+/* guess first: the wrong answers are the two common mistakes, 19% or 25% on everything */
+var G=+$('pf').value,GA=G*25/100-(250000-G)*3/200,GO=[G*19/100,GA,G*25/100],seen=false;
+$('go').innerHTML=GO.map(function(x,i){return '<button type="button" class="num" data-i="'+i+'">£'+x.toLocaleString('en-GB')+'</button>'}).join('');
+function show(i){if(seen)return;seen=true;$('gs').hidden=true;$('gr').hidden=false;var g=function(x){return '£'+x.toLocaleString('en-GB')};
+ if(i>=0){$('gm').innerHTML=i===1?'<b>Spot on: '+g(GA)+'.</b> The yellow sheet shows how you get there.':i===0?'<b>Not quite: it’s '+g(GA)+'.</b> The 19% rate is only for companies with profits up to £50,000. '+g(GA)+' − '+g(GO[0])+' = '+g(GA-GO[0])+' more than you guessed.':'<b>Close: it’s '+g(GA)+'.</b> 25% is where you start, then marginal relief takes some off. '+g(GO[2])+' − '+g(GA)+' = '+g(GO[2]-GA)+' less than you guessed.';$('gm').hidden=false}
+ ct();if(i!==undefined)(i>=0?$('gm'):$('pf')).focus({preventScroll:true})}
+$('go').onclick=function(e){var b=e.target.closest('button');if(b)show(+b.dataset.i)};$('gk').onclick=function(){show(-1)};
+$('pf').oninput=function(){show();ct()};
+
+/* planner */
+var D=[[1,7,'Week 1','The switch','I contact your old accountant and get authority from HMRC to act for you. You don’t chase anyone.'],[8,30,'Rest of month 1','Your books, sorted','Xero set up or tidied, bank feeds connected, and every deadline for the year in one calendar.'],[31,60,'Month 2','Your first review','A one-off call on every plan: profit, cash and what you owe, explained line by line.'],[61,90,'Month 3','Your first tax plan','A one-off plan on every plan: your next tax bills forecast, with the workings and the best mix of salary and dividends.']],st=-1,S;
+var day=function(n){return new Date(S.getFullYear(),S.getMonth(),S.getDate()+n-1)},fmt=function(d,y){return d.toLocaleDateString('en-GB',y?{day:'numeric',month:'long',year:'numeric'}:{day:'numeric',month:'long'})};
+/* start dates: the next six Mondays, in the site's own dropdown */
+var OP=[],oi=0,hot=0;(function(){var d=new Date();d=new Date(d.getFullYear(),d.getMonth(),d.getDate());d.setDate(d.getDate()+((8-d.getDay())%7||7));for(var i=0;i<6;i++)OP.push(new Date(d.getFullYear(),d.getMonth(),d.getDate()+i*7));
+ $('ddo').innerHTML=OP.map(function(x,i){return '<li role="option" id="o'+i+'">Monday '+fmt(x,1)+'</li>'}).join('')})();
+function dd(open){$('ddo').hidden=!open;$('sd').setAttribute('aria-expanded',open);if(open)heat(oi);else $('sd').removeAttribute('aria-activedescendant')}
+function heat(i){hot=(i+OP.length)%OP.length;[].forEach.call($('ddo').children,function(l,k){l.className=k===hot?'at':''});$('sd').setAttribute('aria-activedescendant','o'+hot)}
+function pick(i){oi=i;[].forEach.call($('ddo').children,function(l,k){l.setAttribute('aria-selected',k===i)});$('sd').textContent='Monday '+fmt(OP[i],1);dd(false);planner()}
+$('sd').onclick=function(){dd($('ddo').hidden)};
+$('sd').onkeydown=function(e){var o=!$('ddo').hidden,k=e.key;if(k==='ArrowDown'||k==='ArrowUp'){e.preventDefault();o?heat(hot+(k==='ArrowDown'?1:-1)):dd(true)}else if(o&&(k==='Home'||k==='End')){e.preventDefault();heat(k==='Home'?0:OP.length-1)}else if(o&&(k==='Enter'||k===' ')){e.preventDefault();pick(hot)}else if(o&&(k==='Escape'||k==='Tab')){if(k==='Escape')e.preventDefault();dd(false)}};
+$('ddo').onclick=function(e){var l=e.target.closest('li');if(l){pick([].indexOf.call(this.children,l));$('sd').focus({preventScroll:true})}};$('ddo').onmousemove=function(e){var l=e.target.closest('li');if(l)heat([].indexOf.call(this.children,l))};
+document.addEventListener('pointerdown',function(e){if(!$('dd').contains(e.target))dd(false)});
+function planner(){S=OP[oi];var h='',m=-1,g='';
+ for(var c=0;c<13;c++){var f=day(c*7+1);if(f.getMonth()!==m){m=f.getMonth();h+='<b style="grid-column:'+(c+1)+'">'+f.toLocaleDateString('en-GB',{month:'short'})+'</b>'}
+  for(var w=0;w<7;w++){var n=c*7+w+1;g+=n>90?'':'<i data-d="'+n+'" style="grid-column:'+(c+1)+';grid-row:'+(w+2)+'">'+day(n).getDate()+'</i>'}}
+ $('pg').innerHTML=h+g;
+ $('ps').innerHTML=D.map(function(x,i){return '<li class="s'+i+'"><button type="button" data-i="'+i+'"><span class="wn">'+x[2]+'</span><strong>'+x[3]+'</strong><span>'+x[4]+'</span><span style="margin-top:8px">'+fmt(day(x[0]))+' to '+fmt(day(x[1]))+'</span></button></li>'}).join('');mark()}
+function mark(){var p=st>=0;$('pg').classList.toggle('pick',p);$('ps').classList.toggle('pick',p);document.querySelectorAll('#pg i').forEach(function(e){var n=+e.dataset.d,k=0;while(n>D[k][1])k++;e.className='s'+k+(k===st?' on':'')});document.querySelectorAll('#ps button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.i===st)})}
+$('ps').onclick=function(e){var b=e.target.closest('button');if(b){st=st===+b.dataset.i?-1:+b.dataset.i;mark()}};
+$('pg').onclick=function(e){var n=+(e.target.dataset||{}).d;if(!n)return;var k=0;while(n>D[k][1])k++;st=st===k?-1:k;mark()};
+/* questions */
+function faq(i,tog){document.querySelectorAll('#fa li').forEach(function(l,k){var b=l.firstElementChild,o=k===i&&!(tog&&innerWidth<=960&&b.getAttribute('aria-expanded')==='true');b.setAttribute('aria-expanded',o);l.lastElementChild.hidden=!o})}
+$('fa').onclick=function(e){var b=e.target.closest('li>button');if(b)faq([].indexOf.call($('fa').children,b.parentNode),true)};
+
+/* answers last for this visit only, in the visitor's own browser, so reading an article does not lose them */
+function save(){try{sessionStorage.setItem('sje-quote',JSON.stringify({emp:s.emp,need:s.need,turn:s.turn,annual:s.annual,ans:s.ans,carry:carry}))}catch(e){}}
+function load(k,del){try{var v=JSON.parse(sessionStorage.getItem(k));if(del)sessionStorage.removeItem(k);return v}catch(e){return null}}
+function restore(){var v=load('sje-quote'),c=load('sje-calc',true);
+ if(v&&v.ans&&typeof v.ans==='object'){Q.forEach(function(q){var n=v[q.k];if(v.ans[q.k]===true&&n>=1&&n<=q.o.length&&n===Math.floor(n)){s[q.k]=n;s.ans[q.k]=true}});s.annual=v.annual===true;at=next();if(v.carry&&!c){var t=v.carry.turn;bring(v.carry);if(carry&&t&&s.ans.turn)carry.turn=t}}
+ if(c)bring(c)}
+/* old addresses of sections that now have their own page */
+function moved(){var m={'#about':'/about','#contact':'/contact'}[location.hash];if(m)location.replace(m);else if(location.hash==='#pricing')location.replace('#quote')}
+addEventListener('hashchange',moved);moved();
+restore();ask();pick(0);faq(0);draw();$('ctw').innerHTML='<li>Step 1<b>£?</b><span>Guess first, or skip</span></li><li>Step 2<b>£?</b><span>Then I’ll show you the sum</span></li><li class="t">Corporation Tax<b>£?</b></li>';turn(false);bar();
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "00529846a08f42db871a69a17e005ffd"}'></script><!-- End Cloudflare Web Analytics -->

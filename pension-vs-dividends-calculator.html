@@ -407,22 +407,13 @@
  }
 }
 </script>
+<link rel="stylesheet" href="/skin.css">
 </head>
 <body>
 
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="/" aria-label="SJE Capital Limited home">
-      <img src="/logo-header.svg" width="272" height="90" alt="" fetchpriority="high">
-    </a>
-    <nav aria-label="Main">
-      <a href="/#results">Client results</a>
-      <a href="/resources">Free resources</a>
-      <a href="/blog">Articles</a>
-      <a class="nav-cta" href="/#quote">Get my fixed quote</a>
-    </nav>
-  </div>
-</header>
+<header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -462,10 +453,10 @@
         </div>
       </div>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">We use the same growth rate for both routes, so the only difference is tax. 5% a year after fees is a common planning assumption for a mixed investment portfolio over the long term, but returns are not guaranteed and investments can fall as well as rise.</p>
+        <p class="hint">The same growth rate is used for both routes, so the only difference is tax. 5% a year after fees is a common planning assumption for a mixed investment portfolio over the long term, but returns are not guaranteed and investments can fall as well as rise.</p>
       </details>
 
-      <label for="ct">Your company's Corporation Tax rate</label>
+      <label for="ct">Your company’s Corporation Tax rate</label>
       <select id="ct">
         <option value="0.19">19%: profits up to £50,000</option>
         <option value="0.265">26.5%: profits between £50,000 and £250,000 (marginal relief band)</option>
@@ -482,7 +473,7 @@
         <option value="0.3935">39.35%: additional rate</option>
       </select>
       <details class="info"><summary><span>More info</span></summary>
-        <p class="hint">The rate you would pay on these particular dividends. Dividends within the basic rate band (total income up to £50,270) are taxed at 10.75%. If you already take the usual £12,570 salary and £37,700 of dividends, any extra dividends are taxed at 35.75%, so choose the higher rate. Our <a href="/dividend-tax-calculator">dividend tax calculator</a> tells you exactly which band you are in.</p>
+        <p class="hint">The rate you would pay on these particular dividends. Dividends within the basic rate band (total income up to £50,270) are taxed at 10.75%. If you already take the usual £12,570 salary and £37,700 of dividends, any extra dividends are taxed at 35.75%, so choose the higher rate. The <a href="/dividend-tax-calculator">dividend tax calculator</a> tells you exactly which band you are in.</p>
       </details>
 
       <label for="rt">Income Tax rate you expect in retirement</label>
@@ -523,7 +514,7 @@
           <li>On withdrawal, 25% of the pension is tax-free (capped at £268,275); the rest is taxed at the single retirement rate you choose.</li>
           <li>Dividend route: Corporation Tax, then dividend tax, then invested. In a general account, gains are taxed once on sale after the £3,000 exemption; tax on investment income along the way is ignored.</li>
           <li>Pensions can normally be accessed from 55, rising to 57 on 6 April 2028. ISA money can be taken at any time.</li>
-          <li>Tax rules can change before you retire. Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC's own systems may round some figures down to whole pounds, which can differ by a few pence.</li>
+          <li>Tax rules can change before you retire. Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly. HMRC’s own systems may round some figures down to whole pounds, which can differ by a few pence.</li>
         </ul>
       </details>
     </div>
@@ -562,7 +553,7 @@
         </div>
       </div>
 
-      <div class="headline-diff">
+      <div class="headline-diff side">
         <b id="diff">£44,119.46</b>
         <div class="d-title" id="diff-title">more for you by having the company pay into your pension</div>
         <div class="d-sub" id="diff-sub"><strong style="color:#fff">The pension wins if you pay the basic rate (20%) or less in retirement; dividends win if you pay the higher rate (40%) or more. You have chosen the basic rate (20%), so the pension comes out ahead.</strong> Every year the pension route invests the full £10,000.00; the dividend route invests only £7,229.25 after Corporation Tax and dividend tax: £7,229.25 ÷ £10,000.00 = 72p in every £1. Over 20 years that difference compounds, even after tax on the pension when you take it. The trade-off: pension money is locked away until your minimum pension age, 57 from April 2028, while ISA money is available whenever you need it.</div>
@@ -579,8 +570,8 @@
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
         <p class="ns-title">Want to pay into your pension through your company?</p>
-        <p class="ns-text">We work out how much to pay in alongside your salary and dividends, and make sure it is paid in time to reduce your Corporation Tax.</p>
-        <div class="ns-actions"><a class="ns-btn" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">Book a free 15-minute call</a><a class="ns-link" href="/#contact">or get a free quote</a></div>
+        <p class="ns-text">I work out how much to pay in alongside your salary and dividends, and make sure it is paid in time to reduce your Corporation Tax.</p>
+        <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
       <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
       <details class="workings">
@@ -589,7 +580,7 @@
       </details>
       <div class="check-hmrc">
         <h3>Check it with HMRC</h3>
-        <p>These figures follow HMRC's published rules and rates. To read them in full, or to check a figure:</p>
+        <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
         <ul>
           <li>Pensions: <a href="https://www.gov.uk/tax-on-your-private-pension/annual-allowance" target="_blank" rel="noopener noreferrer">the pension annual allowance</a></li>
           <li>Dividends: <a href="https://www.gov.uk/tax-on-dividends" target="_blank" rel="noopener noreferrer">Tax on dividends</a></li>
@@ -599,7 +590,7 @@
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/pension-vs-dividends-calculator. Illustrative, not financial advice. SJE Capital Limited, company no. 15837169.</p>
       <p class="related">How employer contributions work, and the limits: read <a href="/blog/company-pension-contributions-directors">should your company pay into your pension?</a> Want to model ordinary savings instead? Try the <a href="/compound-interest-calculator">compound interest calculator</a>. To see how a pension contribution fits with your salary and dividends this year, use the <a href="/take-home-calculator">director take-home calculator</a>.</p>
-      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Pension%20vs%20dividends">Tell us</a> and we will check it straight away.</p>
+      <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Pension%20vs%20dividends">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
 </main>
@@ -607,18 +598,13 @@
 <div class="cta-band">
   <div class="wrap">
     <h2>Want your pension contributions set up properly?</h2>
-    <p>We work out how much to pay in through the company alongside your salary and dividends, make sure it is deductible, and keep it within your allowances. Free initial conversation.</p>
-    <a class="btn" href="/#contact">Get a free consultation</a>
+    <p>I work out how much to pay in through the company alongside your salary and dividends, make sure it is deductible, and keep it within your allowances. Free initial conversation.</p>
+    <a class="btn" href="/#quote">Get my price</a>
   </div>
 </div>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom. Serving companies across the UK.</span>
-    <span>ICB Certified · Xero Certified Advisor · CIMA Dip MA. Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</span>
-    <span><a href="/privacy">Privacy</a> · <a href="/complaints">Complaints</a> · <span class="cookie-settings" hidden><a href="#">Cookie settings</a> · </span><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a> · <a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-  </div>
-</footer>
+<footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
+<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -825,5 +811,19 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
 </script>
 <script src="/consent.js" defer></script>
 <script src="/sticky-result.js" data-target="a-net" data-label="Pension route, yours after tax:" defer></script>
+<script>/* menu */
+(function(){var h=document.getElementById('top'),m=document.getElementById('menu');function set(o){h.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'}
+m.onclick=function(){set(!h.classList.contains('open'))};document.getElementById('nav').addEventListener('click',function(e){if(e.target.closest('a'))set(false)})})();
+/* a calculator's result goes with the visitor to the quote, but only once they have typed something; it stays in their own browser until they send it */
+(function(){var used=false,res=document.querySelector('.headline-diff'),note=document.getElementById('ns-carry'),k=location.pathname.split('/').pop().replace('.html','');
+function mark(e){if(!e.isTrusted||!e.target.closest('.calc-input'))return;if(e.type==='click'&&!e.target.closest('button[aria-pressed],.bs-list button,.dp-grid button'))return;used=true;if(note)note.hidden=false}
+['input','change','click'].forEach(function(n){document.addEventListener(n,mark,true)});
+function calc(){if(!used||!res)return null;var f=res.querySelector('b').textContent.trim(),l=res.querySelector('.d-title').textContent.replace(/\s+/g,' ').trim().replace(/[.:]$/,''),s=document.querySelector('script[data-target]'),v=s&&document.getElementById(s.getAttribute('data-target')),q=s&&s.getAttribute('data-label'),c={from:"pension vs dividends calculator",text:q&&v?(k==='vat-registration-calculator'?'Sales in the last 12 months:':q)+' '+v.textContent.trim():f+' '+l};
+ if(k==='vat-registration-calculator'){var n=Number(document.getElementById('h-total').textContent.replace(/[^0-9.]/g,''));if(n>0)c.turn=n<250000?1:n<=1000000?2:3}return c}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#quote"]'),c=a&&calc();if(c)try{sessionStorage.setItem('sje-calc',JSON.stringify(c))}catch(x){}});
+/* side by side: the dark panel is always the one that leaves you with more */
+(function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
+function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
+new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
 </body>
 </html>

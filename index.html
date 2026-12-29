@@ -137,8 +137,8 @@
    <div class="vt"><span>VAT, from 1 January 2027</span><span id="vt">£180.00</span></div>
    <p class="st" id="st0">Plans start from £500 a month, before VAT.</p>
    <div id="a1"><div class="bill" role="group" aria-label="How you pay"><button type="button" id="bm">Monthly</button><button type="button" id="ba">Annual, save 15%</button></div>
-   <div class="acts"><button class="btn" id="send" type="button">Send me this quote</button><button class="btn yl" id="see" type="button">See the workings</button></div><p class="hold" id="hold" hidden>Answer the 3 questions first, so the quote is for your company.</p><a class="talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book a video call</a></div>
-   <form class="fm" id="fm" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="quote"><input type="hidden" name="plan" id="f-plan" value=""><input type="hidden" name="price" id="f-price" value=""><input type="hidden" name="billing" id="f-billing" value=""><input type="hidden" name="payroll" id="f-payroll" value=""><input type="hidden" name="support" id="f-support" value=""><input type="hidden" name="turnover" id="f-turnover" value=""><input type="hidden" name="company" id="f-company" value=""><input type="hidden" name="calculator" id="f-calculator" value=""><input type="hidden" name="need" value="Fixed quote from the homepage invoice"><p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><label for="fn">Your name</label><input id="fn" name="name" type="text" required autocomplete="name"><label for="fe">Email</label><input id="fe" name="email" type="email" required autocomplete="email"><p id="fc" hidden></p><button class="btn" id="fs">Send me this quote</button><p>I’ll email your fixed quote, with its workings, within 1 working day. Your details are only used to answer you. See my <a href="/privacy">privacy notice</a>.</p></form>
+   <div class="acts"><button class="btn" id="send" type="button">Send me this quote</button><button class="btn yl" id="see" type="button">See the workings</button></div><a class="talk" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Prefer to talk? Book a video call</a></div>
+   <form class="fm" id="fm" name="quote" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" hidden><input type="hidden" name="form-name" value="quote"><input type="hidden" name="plan" id="f-plan" value=""><input type="hidden" name="price" id="f-price" value=""><input type="hidden" name="billing" id="f-billing" value=""><input type="hidden" name="payroll" id="f-payroll" value=""><input type="hidden" name="support" id="f-support" value=""><input type="hidden" name="turnover" id="f-turnover" value=""><input type="hidden" name="company" id="f-company" value=""><input type="hidden" name="calculator" id="f-calculator" value=""><input type="hidden" name="need" value="Fixed quote from the homepage invoice"><p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><label for="fn">Your name</label><input id="fn" name="name" type="text" required autocomplete="name"><label for="fe">Email</label><input id="fe" name="email" type="email" required autocomplete="email"><p id="fc" hidden></p><button class="btn" id="fs">Send me this quote</button><button type="button" class="lnk" id="fb">Back</button><p>I’ll email your fixed quote, with its workings, within 1 working day. Your details are only used to answer you. See my <a href="/privacy">privacy notice</a>.</p></form>
   </div></div>
 </div></section>
 
@@ -189,7 +189,7 @@ var P={1:{n:'Startup',m:500,a:425,emp:3},2:{n:'Scale',m:900,a:765,emp:10},3:{n:'
 var Q=[{k:'emp',q:'How many people are on your payroll?',h:'Include the directors.',o:['1 to 3','4 to 10','11 to 25','More than 25']},
  {k:'need',q:'What do you want beyond the essentials?',h:'Bookkeeping, VAT, payroll, accounts and tax returns are always included.',o:['Just the essentials','Management accounts and tax planning','A finance partner'],one:1},
  {k:'turn',q:'What’s your yearly turnover?',h:'A rough figure is fine.',o:['Under £250,000','£250,000 to £1 million','Over £1 million'],one:1}];
-var s={emp:1,need:1,turn:2,annual:false,ans:{}},at=0,open=-1,old=[],name='',carry=null;
+var s={emp:1,need:1,turn:2,annual:false,ans:{}},at=0,nudge=false,open=-1,old=[],name='',carry=null;
 function all(){return !!(s.ans.emp&&s.ans.need&&s.ans.turn)}
 function plan(){return Math.max(Math.min(s.emp,3),s.need,s.turn>=2?2:1)}
 function why(){var n=plan(),p=P[n];if(!all())return 'Example figures for a typical company, until you answer the 3 questions.';
@@ -199,7 +199,7 @@ function why(){var n=plan(),p=P[n];if(!all())return 'Example figures for a typic
  if(n===2)return 'Turnover over £250,000 starts on Scale, for the monthly figures a company that size needs.';
  return 'Up to 3 people, the essentials, and turnover under £250,000.'}
 function ask(focus){var b=$('quote'),h='<div class="pg">';
- Q.forEach(function(q,i){h+='<button type="button" data-go="'+i+'" class="'+(i===at?'now':s.ans[q.k]?'on':'')+'" aria-label="Question '+(i+1)+' of 3"'+(i===at?' aria-current="step"':'')+'></button>'});h+='</div>';
+ Q.forEach(function(q,i){h+='<button type="button" data-go="'+i+'" class="'+(i===at?'now':s.ans[q.k]?'on':'')+'" aria-label="Question '+(i+1)+' of 3"'+(i===at?' aria-current="step"':'')+'></button>'});h+='</div>';if(nudge&&at<3)h+='<p class="hold" id="hold">Answer '+(at?'the rest':'these 3 questions')+' first, so the quote is for your company.</p>';
  if(carry)h+='<div class="from"><div><b></b><span></span></div><button type="button" data-drop="1" aria-label="Remove the calculator result">Remove</button></div>';
  if(at<3){var q=Q[at];h+='<h2 tabindex="-1">'+q.q+'</h2><p class="of">'+q.h+'</p><div class="op'+(q.one?' one':'')+'">';
   q.o.forEach(function(o,i){h+='<button type="button" data-v="'+(i+1)+'" aria-pressed="'+(!!s.ans[q.k]&&s[q.k]===i+1)+'">'+o+'</button>'});h+='</div>'}
@@ -211,7 +211,7 @@ $('quote').addEventListener('click',function(e){var t=e.target.closest('button')
  if(t.dataset.go){at=+t.dataset.go;ask(true);return}
  if(t.dataset.drop){bring(null);return}
  if(carry&&Q[at]&&Q[at].k==='turn')carry.turn=0;
- if(t.dataset.v){var q=Q[at],was=all();s[q.k]=+t.dataset.v;s.ans[q.k]=true;var nx=0;while(nx<3&&s.ans[Q[nx].k])nx++;at=nx;ask(true);$('hold').hidden=true;draw();if(innerWidth<=960&&$('quote').getBoundingClientRect().bottom>innerHeight-70)to($('quote'));bar();
+ if(t.dataset.v){var q=Q[at],was=all();s[q.k]=+t.dataset.v;s.ans[q.k]=true;var nx=0;while(nx<3&&s.ans[Q[nx].k])nx++;at=nx;ask(true);draw();if(innerWidth<=960&&$('quote').getBoundingClientRect().bottom>innerHeight-70)to($('quote'));bar();
   if(all()&&!was){var st=$('stamp');st.textContent=P[plan()].n;st.classList.remove('hit');void st.offsetWidth;st.classList.add('hit')}}});
 /* a result brought over from a calculator: shown, removable, and sent only with the quote request */
 function next(){var n=0;while(n<3&&s.ans[Q[n].k])n++;return n}
@@ -224,7 +224,7 @@ function lines(){var n=plan(),r=[['Bookkeeping in Xero','Your transactions recor
 function draw(){var n=plan(),p=P[n],big=s.emp===4,L=lines(),price=(s.annual?p.a:p.m)*100,vat=Math.round(price*20/100),ul=$('ln');ul.innerHTML='';
  L.forEach(function(r,i){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded',open===i);b.innerHTML='<span></span><span>Included</span>';b.firstChild.textContent=r[0];b.onclick=function(){open=open===i?-1:i;draw()};li.appendChild(b);
   if(open===i){var d=document.createElement('p');d.textContent=r[1];li.appendChild(d)}if(old.length&&old.indexOf(r[0])<0)li.className='new';ul.appendChild(li)});old=L.map(function(r){return r[0]});
- $('pl').textContent=all()?'Plan':'Example plan';$('pn').textContent=p.n;$('st0').hidden=all();
+ $('pl').textContent=all()?'Plan':'Example plan';$('pn').textContent=p.n;$('st0').hidden=all();$('st0').textContent='Plans start from £'+(s.annual?P[1].a+' a month, paid annually,':P[1].m+' a month,')+' before VAT.';
  if(big){cancelAnimationFrame((rolls.tt||{}).f);cancelAnimationFrame((rolls.bp||{}).f);$('tt').textContent='Quote';$('vt').textContent='added to your quote';$('bp').textContent='Priced for you'}
  else{roll('tt',price,'from ');roll('bp',price,'from ');$('vt').textContent=money(vat)}
  $('bm').setAttribute('aria-pressed',!s.annual);$('ba').setAttribute('aria-pressed',s.annual);
@@ -235,13 +235,13 @@ function draw(){var n=plan(),p=P[n],big=s.emp===4,L=lines(),price=(s.annual?p.a:
  if(!big&&!s.annual)w[1][1]='The '+p.n+' plan starts from '+money(price)+' a month';
  w.push(['Terms',(s.annual?'A 12-month agreement. ':'Cancel any time with 30 days’ notice. ')+'Your exact fee is confirmed in writing.']);
  $('wk').innerHTML=w.map(function(x){return '<dt>'+x[0]+'</dt><dd>'+x[1]+'</dd>'}).join('');
- var left=3-Object.keys(s.ans).length;$('bl').textContent=left?'Plans start':p.n+' plan, before VAT';save();if(left){cancelAnimationFrame((rolls.bp||{}).f);$('bp').textContent='from '+money(P[1].m*100)}}
+ var left=3-Object.keys(s.ans).length;$('bl').textContent=left?'Plans start':p.n+' plan, before VAT';save();if(left){cancelAnimationFrame((rolls.bp||{}).f);$('bp').textContent='from '+money((s.annual?P[1].a:P[1].m)*100)}}
 function turn(o){$('pad').classList.toggle('over',o);$('copy').setAttribute('aria-hidden',!o);$('white').inert=o;$('copy').inert=!o}
 $('see').onclick=function(){turn(true);$('back').focus({preventScroll:true})};$('back').onclick=function(){turn(false);$('see').focus({preventScroll:true})};
 function bill(a){s.annual=a;draw();if(at===3)ask()}$('bm').onclick=function(){bill(false)};$('ba').onclick=function(){bill(true)};
 function to(el,b){el.scrollIntoView({behavior:calm?'auto':'smooth',block:b||'start'})}
-function form(){if(!all()){$('hold').hidden=false;if(innerWidth<=960)to($('quote'));return}$('a1').hidden=true;$('fm').hidden=false;if(innerWidth<=960)to($('pad'));$('fn').focus({preventScroll:true})}
-$('send').onclick=form;$('fm').onsubmit=function(){var p=P[plan()],big=s.emp===4,L=function(i){return Q[i].o[s[Q[i].k]-1]},v={plan:p.n+(big?' (more than 25 on payroll)':''),price:big?'Quote':'from '+money((s.annual?p.a:p.m)*100)+(s.annual?' a month, paid annually':' a month'),billing:s.annual?'Annual':'Monthly',payroll:L(0),support:L(1),turnover:L(2),company:name.trim(),calculator:carry?carry.from+': '+carry.text:''};for(var k in v)$('f-'+k).value=v[k];$('fs').disabled=true;$('fs').textContent='Sending'};
+function form(){if(!all()){nudge=true;at=next();ask(true);var q=$('quote').getBoundingClientRect();if(innerWidth<=960||q.top<0||q.bottom>innerHeight)to($('quote'),innerWidth<=960?'start':'center');return}$('a1').hidden=true;$('fm').hidden=false;if(innerWidth<=960)to($('pad'));$('fn').focus({preventScroll:true})}
+$('send').onclick=form;$('fb').onclick=function(){$('fm').hidden=true;$('a1').hidden=false;$('send').focus({preventScroll:true})};$('fm').onsubmit=function(){var p=P[plan()],big=s.emp===4,L=function(i){return Q[i].o[s[Q[i].k]-1]},v={plan:p.n+(big?' (more than 25 on payroll)':''),price:big?'Quote':'from '+money((s.annual?p.a:p.m)*100)+(s.annual?' a month, paid annually':' a month'),billing:s.annual?'Annual':'Monthly',payroll:L(0),support:L(1),turnover:L(2),company:name.trim(),calculator:carry?carry.from+': '+carry.text:''};for(var k in v)$('f-'+k).value=v[k];$('fs').disabled=true;$('fs').textContent='Sending'};
 addEventListener('pageshow',function(){$('fs').disabled=false;$('fs').textContent='Send me this quote'});
 function bar(){var t=$('tt').getBoundingClientRect();var short=innerHeight<700&&!Object.keys(s.ans).length&&$('quote').getBoundingClientRect().bottom>innerHeight-70;$('bar').classList.toggle('off',short||t.bottom<innerHeight-60)}
 $('bg').onclick=function(){to($('pad'),$('pad').getBoundingClientRect().top>60?'start':'end')};

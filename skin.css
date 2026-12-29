@@ -11,8 +11,8 @@ header :focus-visible{outline-color:#fff}#menu{display:none}
 /* page tops: the same sage field as the homepage */
 .page-head,.article-head{position:relative;isolation:isolate;padding-top:64px;padding-bottom:64px}
 .page-head::before,.article-head::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--sage);box-shadow:0 0 0 100vmax var(--sage);clip-path:inset(0 -100vmax)}
-.page-head h1,.article-head h1{font-size:clamp(2.5rem,5.2vw,4.25rem);line-height:.98;letter-spacing:-.02em;max-width:17em;text-wrap:balance}
-.article-head h1{font-size:clamp(2.35rem,4.4vw,3.6rem);line-height:1.02;max-width:none}
+.page-head h1,.article-head h1{font-size:clamp(2.5rem,5.2vw,4.25rem);line-height:1.12;letter-spacing:-.02em;max-width:17em;text-wrap:balance}
+.article-head h1{font-size:clamp(2.35rem,4.4vw,3.6rem);line-height:1.12;max-width:none}
 .page-head p{color:var(--ink);font-size:1.125rem;line-height:1.5;margin-top:20px;max-width:40em}
 .article-head .standfirst,.byline-author,.updated-line{color:var(--ink)!important}
 .page-head + *{padding-top:64px}.calc-layout,.dates,.article{padding-bottom:96px}
@@ -20,7 +20,7 @@ footer{padding:64px 0;border:0;font-size:.9375rem;line-height:1.6;color:#D5E3D6}
 .article-head .meta,.toc-title,.author-box .kicker,.next-step .ns-kicker,.route .kicker,.dp-grid span{text-transform:none!important;letter-spacing:0!important;font-size:.9375rem!important}
 .article-aside{position:sticky;margin-top:64px;z-index:1}
 .read-toggle{background:var(--white)}
-.article-body h2{font-size:2rem;line-height:1.1;margin:48px 0 16px;letter-spacing:-.01em}.article-body>h2:first-child{margin-top:0}.article-body{border-top:0;margin-top:0;padding-top:56px}
+.article-body h2{font-size:2rem;line-height:1.15;margin:48px 0 16px;letter-spacing:-.01em}.article-body>h2:first-child{margin-top:0}.article-body{border-top:0;margin-top:0;padding-top:56px}
 .article-head .meta,.article-head .byline-author a{color:var(--leaf-deep)}
 /* fields */
 .calc-input label{font-size:1rem}
@@ -43,7 +43,7 @@ details.workings .wk,details.workings .wk div{border-color:var(--copy-rule)}
 .wk-col{background:var(--copy)}
 .wk-all-calc,.wk-all,.wk-tbl-toggle{font-weight:600}
 /* end of page */
-.cta-band{background:var(--leaf);padding:96px 0}.cta-band h2{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1;max-width:16em;text-wrap:balance}.cta-band p,.cta-band p a{color:#fff}.cta-band p{font-size:1.125rem;margin:20px 0 32px}
+.cta-band{background:var(--leaf);padding:96px 0}.cta-band h2{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.12;max-width:16em;text-wrap:balance}.cta-band p,.cta-band p a{color:#fff}.cta-band p{font-size:1.125rem;margin:20px 0 32px}
 .btn,.next-step .ns-btn{border-radius:2px}.aside-card{border-radius:0}
 .sje-flash{animation:none}
 @media (max-width:960px){
@@ -87,3 +87,5 @@ details.workings .wk,details.workings .wk div{border-color:var(--copy-rule)}
 .thanks-kicker,.thanks-card .kicker{text-transform:none!important;letter-spacing:0!important;font-size:.9375rem!important}.thanks-book-btn{background:var(--ink)!important;border-color:var(--ink)!important;border-radius:2px!important}.thanks h1{text-wrap:balance}
 /* the reading-time tip stays inside the page on tablets, as it does on phones */
 @media (min-width:641px) and (max-width:1000px){.byline-author{position:relative}.byline-author .readtime{position:static}.byline-author .readtime::after{left:0;right:auto;width:min(100%,300px)}}
+/* same page edges as the homepage, so the logo and menu stay still between pages */
+@media (min-width:961px){.wrap{max-width:1248px}}

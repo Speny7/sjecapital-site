@@ -380,13 +380,13 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
-<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}.ph .ex .yw{display:block!important}.exw{display:none}</style></noscript>
 </head>
 <body>
 
 <header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources">Free calculators</a><a href="/blog" aria-current="page">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources">Free resources</a><a href="/blog" aria-current="page">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap article">
@@ -394,12 +394,12 @@
     <div class="article-head">
     <p class="meta">Self Assessment</p>
     <h1>Payments on account for company directors: why your first January tax bill is so high</h1>
-    <p class="byline-author">By <a href="https://www.linkedin.com/in/spencerelbert/" target="_blank" rel="noopener noreferrer">Spencer Elbert</a> &middot; 6 October 2026 &middot; <span class="readtime" tabindex="0" data-tip="">5 minute read</span> &middot; <button type="button" class="wk-all wk-ui" aria-pressed="false">Show all workings</button></p>
+    <p class="byline-author">By <a href="https://www.linkedin.com/in/spencerelbert/" target="_blank" rel="noopener noreferrer">Spencer Elbert</a> &middot; 6 October 2026 &middot; <span class="readtime" tabindex="0" data-tip="">5 minute read</span></p>
     <p class="standfirst">If you take dividends, HMRC asks for part of next year’s tax in advance. Here is how payments on account work, when they apply, and how to plan so January never catches you out.</p>
-    <div class="read-toggle" role="group" aria-label="Reading length">
+    <div class="art-tools"><div class="read-toggle" role="group" aria-label="Reading length">
       <button type="button" data-mode="quick" aria-pressed="false">1-minute read</button>
       <button type="button" data-mode="full" aria-pressed="true">Full article</button>
-    </div>
+    </div><button type="button" class="wk-all wk-ui" aria-pressed="false">Show all workings</button></div>
   </div>
     <div class="quick-read" hidden>
       <h2>The short version</h2>
@@ -444,10 +444,10 @@
       <div class="tbl"><table class="wk-table">
         <thead><tr><th>Due date</th><th>What it is for</th><th>Amount</th></tr></thead>
         <tbody>
-          <tr><td>31 January 2027</td><td>2025/26 tax of £3,255.00, plus the first payment on account for 2026/27: <span class="wk"><span class="wk-calc">£3,255.00 &times; 50% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,627.50</button></span><span class="wk-col">. Total: £3,255.00 + £1,627.50</span></td><td><strong>£4,882.50</strong></td></tr>
-          <tr><td>31 July 2027</td><td>Second payment on account for 2026/27<span class="wk-col">: £3,255.00 &times; 50%</span></td><td><strong>£1,627.50</strong></td></tr>
-          <tr><td>31 January 2028</td><td>Balancing payment for 2026/27: <span class="wk"><span class="wk-calc">£3,999.00 &minus; (£1,627.50 + £1,627.50) = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£744.00</button></span>, plus the first payment on account for 2027/28: <span class="wk"><span class="wk-calc">£3,999.00 &times; 50% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,999.50</button></span><span class="wk-col">. Total: £744.00 + £1,999.50</span></td><td><strong>£2,743.50</strong></td></tr>
-          <tr><td>31 July 2028</td><td>Second payment on account for 2027/28<span class="wk-col">: £3,999.00 &times; 50%</span></td><td><strong>£1,999.50</strong></td></tr>
+          <tr><td>31 January 2027</td><td>2025/26 tax of £3,255.00, plus the first payment on account for 2026/27: <span class="wk"><span class="wk-calc">£3,255.00 &times; 50% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,627.50</button></span><span class="wk-col">. Total: <span class="wk-sum">£3,255.00 + £1,627.50</span></span></td><td><strong>£4,882.50</strong></td></tr>
+          <tr><td>31 July 2027</td><td>Second payment on account for 2026/27<span class="wk-col">: <span class="wk-sum">£3,255.00 &times; 50%</span></span></td><td><strong>£1,627.50</strong></td></tr>
+          <tr><td>31 January 2028</td><td>Balancing payment for 2026/27: <span class="wk"><span class="wk-calc">£3,999.00 &minus; (£1,627.50 + £1,627.50) = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£744.00</button></span>, plus the first payment on account for 2027/28: <span class="wk"><span class="wk-calc">£3,999.00 &times; 50% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£1,999.50</button></span><span class="wk-col">. Total: <span class="wk-sum">£744.00 + £1,999.50</span></span></td><td><strong>£2,743.50</strong></td></tr>
+          <tr><td>31 July 2028</td><td>Second payment on account for 2027/28<span class="wk-col">: <span class="wk-sum">£3,999.00 &times; 50%</span></span></td><td><strong>£1,999.50</strong></td></tr>
         </tbody>
       </table>
       <button type="button" class="wk-tbl-toggle wk-ui" aria-expanded="false">Show the workings</button></div>

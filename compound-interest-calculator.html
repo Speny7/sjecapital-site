@@ -408,13 +408,13 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
-<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}.ph .ex .yw{display:block!important}.exw{display:none}</style></noscript>
 </head>
 <body>
 
 <header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free resources</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -522,6 +522,11 @@
         <div id="chart"><svg viewBox="0 0 600 250" role="img" aria-label="Growth chart"><line x1="58" x2="588" y1="220" y2="220" stroke="#DCE5DA"></line><text x="50" y="224" text-anchor="end" font-size="11" fill="#2A5340">£0k</text><line x1="58" x2="588" y1="116" y2="116" stroke="#DCE5DA"></line><text x="50" y="120" text-anchor="end" font-size="11" fill="#2A5340">£10k</text><line x1="58" x2="588" y1="12" y2="12" stroke="#DCE5DA"></line><text x="50" y="16" text-anchor="end" font-size="11" fill="#2A5340">£20k</text><text x="58" y="242" text-anchor="middle" font-size="11" fill="#2A5340">Year 0</text><text x="323" y="242" text-anchor="middle" font-size="11" fill="#2A5340">Year 5</text><text x="588" y="242" text-anchor="end" font-size="11" fill="#2A5340">Year 10</text><polygon points="58,220 58,116 111,111.22224000000001 164,106.22514400000001 217,100.99841600000002 270,95.531552 323,89.813424 376,83.832592 429,77.57719999999999 482,71.034456 535,64.191152 588,57.03335199999999 588,220" fill="#1E6B4A" opacity="0.85"></polygon><polygon points="58,220 58,116 111,116 164,116 217,116 270,116 323,116 376,116 429,116 482,116 535,116 588,116 588,220" fill="#C7D4C6" opacity="0.95"></polygon><line x1="58" x2="588" y1="220" y2="220" stroke="#14382B"></line></svg></div>
         <div class="legend"><span><i style="background:#1E6B4A"></i>Balance</span><span><i style="background:#C7D4C6"></i>Money you paid in</span></div>
       </div>
+      <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
+      <details class="workings">
+        <summary>Show the workings</summary>
+        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Interest or return a year<small>before compounding and before any tax</small></span><span class="amt">4.5%</span></div><div><span class="lbl">Effective annual rate (AER)<small>(1 + 4.5% ÷ 12)^12 − 1, because interest is added monthly</small></span><span class="amt">4.59%</span></div><div><span class="lbl">Interest added each month<small>4.5% ÷ 12, added to the balance at the end of each month</small></span><span class="amt">0.37%</span></div><div><span class="lbl">Starting amount</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus monthly deposits<small>£0.00 × 12 × 10 years</small></span><span class="amt">£0.00</span></div><div class="sub"><span class="lbl">Total paid in</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus interest earned</span><span class="amt">£5,669.87</span></div><div class="tot"><span class="lbl">Final balance</span><span class="amt">£15,669.87</span></div><div class="info"><span class="lbl">In today’s money<small>£15,669.87 ÷ (1 + 2%)^10</small></span><span class="amt">£12,854.75</span></div></div><div class="yr-wrap"><table class="yr-table"><thead><tr><th>Year</th><th>Paid in</th><th>Interest</th><th>Balance</th></tr></thead><tbody><tr><td>1</td><td>£0.00</td><td>£459.40</td><td>£10,459.40</td></tr><tr><td>2</td><td>£0.00</td><td>£480.49</td><td>£10,939.89</td></tr><tr><td>3</td><td>£0.00</td><td>£502.57</td><td>£11,442.46</td></tr><tr><td>4</td><td>£0.00</td><td>£525.66</td><td>£11,968.12</td></tr><tr><td>5</td><td>£0.00</td><td>£549.82</td><td>£12,517.94</td></tr><tr><td>6</td><td>£0.00</td><td>£575.08</td><td>£13,093.02</td></tr><tr><td>7</td><td>£0.00</td><td>£601.48</td><td>£13,694.50</td></tr><tr><td>8</td><td>£0.00</td><td>£629.11</td><td>£14,323.61</td></tr><tr><td>9</td><td>£0.00</td><td>£658.01</td><td>£14,981.62</td></tr><tr><td>10</td><td>£0.00</td><td>£688.25</td><td>£15,669.87</td></tr></tbody></table></div></div>
+      </details>
 
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
@@ -529,11 +534,6 @@
         <p class="ns-text">Paying into a pension through your company can let more of your money grow. I work out the most efficient way for you to take and save your profits.</p>
         <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
-      <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
-      <details class="workings">
-        <summary>Show the workings</summary>
-        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Interest or return a year<small>before compounding and before any tax</small></span><span class="amt">4.5%</span></div><div><span class="lbl">Effective annual rate (AER)<small>(1 + 4.5% ÷ 12)^12 − 1, because interest is added monthly</small></span><span class="amt">4.59%</span></div><div><span class="lbl">Interest added each month<small>4.5% ÷ 12, added to the balance at the end of each month</small></span><span class="amt">0.37%</span></div><div><span class="lbl">Starting amount</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus monthly deposits<small>£0.00 × 12 × 10 years</small></span><span class="amt">£0.00</span></div><div class="sub"><span class="lbl">Total paid in</span><span class="amt">£10,000.00</span></div><div><span class="lbl">Plus interest earned</span><span class="amt">£5,669.87</span></div><div class="tot"><span class="lbl">Final balance</span><span class="amt">£15,669.87</span></div><div class="info"><span class="lbl">In today’s money<small>£15,669.87 ÷ (1 + 2%)^10</small></span><span class="amt">£12,854.75</span></div></div><div class="yr-wrap"><table class="yr-table"><thead><tr><th>Year</th><th>Paid in</th><th>Interest</th><th>Balance</th></tr></thead><tbody><tr><td>1</td><td>£0.00</td><td>£459.40</td><td>£10,459.40</td></tr><tr><td>2</td><td>£0.00</td><td>£480.49</td><td>£10,939.89</td></tr><tr><td>3</td><td>£0.00</td><td>£502.57</td><td>£11,442.46</td></tr><tr><td>4</td><td>£0.00</td><td>£525.66</td><td>£11,968.12</td></tr><tr><td>5</td><td>£0.00</td><td>£549.82</td><td>£12,517.94</td></tr><tr><td>6</td><td>£0.00</td><td>£575.08</td><td>£13,093.02</td></tr><tr><td>7</td><td>£0.00</td><td>£601.48</td><td>£13,694.50</td></tr><tr><td>8</td><td>£0.00</td><td>£629.11</td><td>£14,323.61</td></tr><tr><td>9</td><td>£0.00</td><td>£658.01</td><td>£14,981.62</td></tr><tr><td>10</td><td>£0.00</td><td>£688.25</td><td>£15,669.87</td></tr></tbody></table></div></div>
-      </details>
       <div class="check-hmrc">
         <h3>Check it on GOV.UK</h3>
         <p>This calculator shows growth before any tax. If you hold savings outside an ISA, the interest may be taxable:</p>
@@ -547,14 +547,6 @@
     </div>
   </div>
 </main>
-
-<div class="cta-band" role="region" aria-label="Next step">
-  <div class="wrap">
-    <h2>Saving through a limited company?</h2>
-    <p>How you take money out of your company decides how much of it gets to compound. I work out the most efficient mix of salary, dividends and pension for every director I look after. Free initial conversation.</p>
-    <a class="btn" href="/#quote">Get my price</a>
-  </div>
-</div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
 <div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>

@@ -370,13 +370,13 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
-<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}.ph .ex .yw{display:block!important}.exw{display:none}</style></noscript>
 </head>
 <body>
 
 <header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free resources</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -565,6 +565,10 @@
         <div class="d-title">For every extra £1 you earn, this is what you keep</div>
         <div class="d-sub" id="keep-sub">The other 28p goes on Income Tax and National Insurance. Accountants call this your marginal rate.</div>
       </div>
+      <details class="workings">
+        <summary>Show the workings</summary>
+        <div class="inner"><div class="workings-part" id="w-emp"><h3>Your take-home</h3><div class="wk"><div><span class="lbl">Gross salary</span><span class="amt">£35,000.00</span></div><div class="sub"><span class="lbl">Taxable income<small>Tax-free Personal Allowance: £12,570.00</small></span><span class="amt">£22,430.00</span></div><div><span class="lbl">Less UK Income Tax<small>£22,430.00 of taxable income at 20% = £4,486.00</small></span><span class="amt">−£4,486.00</span></div><div><span class="lbl">Less National Insurance<small>8% between £12,570 and £50,270 on £35,000.00</small></span><span class="amt">−£1,794.40</span></div><div class="tot"><span class="lbl">Take-home for the year<small>£28,719.60 ÷ 12 = £2,393.30 a month on average</small></span><span class="amt">£28,719.60</span></div></div><p class="aside">Marginal rate: £1,000 more salary would leave you £720.00 better off, so you keep 72p of each extra £1.</p></div><div class="workings-part" id="w-er" hidden=""><h3>Cost to the employer</h3><div class="wk"><div><span class="lbl">Gross salary</span><span class="amt">£35,000.00</span></div><div><span class="lbl">Plus employer NI<small>(£35,000.00 − £5,000) × 15%</small></span><span class="amt">+£4,500.00</span></div><div class="tot"><span class="lbl">Total cost of employment<small>£39,500.00 ÷ 12 = £3,291.67 a month on average</small></span><span class="amt">£39,500.00</span></div></div></div></div>
+      </details>
 
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
@@ -572,10 +576,6 @@
         <p class="ns-text">I run payroll, workplace pensions and the monthly submissions to HMRC for limited companies, for one fixed monthly fee.</p>
         <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
-      <details class="workings">
-        <summary>Show the workings</summary>
-        <div class="inner"><div class="workings-part" id="w-emp"><h3>Your take-home</h3><div class="wk"><div><span class="lbl">Gross salary</span><span class="amt">£35,000.00</span></div><div class="sub"><span class="lbl">Taxable income<small>Tax-free Personal Allowance: £12,570.00</small></span><span class="amt">£22,430.00</span></div><div><span class="lbl">Less UK Income Tax<small>£22,430.00 of taxable income at 20% = £4,486.00</small></span><span class="amt">−£4,486.00</span></div><div><span class="lbl">Less National Insurance<small>8% between £12,570 and £50,270 on £35,000.00</small></span><span class="amt">−£1,794.40</span></div><div class="tot"><span class="lbl">Take-home for the year<small>£28,719.60 ÷ 12 = £2,393.30 a month on average</small></span><span class="amt">£28,719.60</span></div></div><p class="aside">Marginal rate: £1,000 more salary would leave you £720.00 better off, so you keep 72p of each extra £1.</p></div><div class="workings-part" id="w-er" hidden=""><h3>Cost to the employer</h3><div class="wk"><div><span class="lbl">Gross salary</span><span class="amt">£35,000.00</span></div><div><span class="lbl">Plus employer NI<small>(£35,000.00 − £5,000) × 15%</small></span><span class="amt">+£4,500.00</span></div><div class="tot"><span class="lbl">Total cost of employment<small>£39,500.00 ÷ 12 = £3,291.67 a month on average</small></span><span class="amt">£39,500.00</span></div></div></div></div>
-      </details>
       <div class="check-hmrc">
         <h3 aria-level="2">Check it with HMRC</h3>
         <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
@@ -594,14 +594,6 @@
     </div>
   </div>
 </main>
-
-<div class="cta-band" role="region" aria-label="Next step">
-  <div class="wrap">
-    <h2>Hiring your first employee?</h2>
-    <p>Payroll, pensions auto-enrolment and RTI submissions are included in every SJE Capital plan. I will set it up and run it for you.</p>
-    <a class="btn" href="/#quote">Get my price</a>
-  </div>
-</div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
 <div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>

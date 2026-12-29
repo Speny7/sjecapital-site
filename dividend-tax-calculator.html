@@ -390,13 +390,13 @@
 }
 </script>
 <link rel="stylesheet" href="/skin.css">
-<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}</style></noscript>
+<noscript><style>#menu{display:none!important}header nav{display:flex!important;position:static!important;flex-direction:row!important;flex-wrap:wrap;gap:0 20px!important;width:100%;border:0!important;padding:0 0 12px!important}header nav a{border:0!important;font-size:1rem!important}.ph .ex .yw{display:block!important}.exw{display:none}</style></noscript>
 </head>
 <body>
 
 <header id="top" class="dark"><div class="wrap hd"><a href="/" aria-label="SJE Capital home"><img src="/logo-header.svg" alt="SJE Capital, accountancy and bookkeeping" width="170" height="56"></a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free calculators</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
+<nav id="nav" aria-label="Main"><a href="/about">About me</a><a href="/resources" aria-current="page">Free resources</a><a href="/blog">Articles</a><a href="/contact">Contact</a><a class="btn wh go" href="/#quote">Get my price</a></nav></div></header>
 
 <main>
   <div class="wrap page-head">
@@ -515,6 +515,11 @@
         <p class="note" id="s-intro" style="margin-top:0;">Because the bill is over £1,000, HMRC also asks for payments on account towards next year. If this is your first year in Self Assessment:</p>
         <div class="sched" id="sched"><div class="sched-row"><strong>31 January 2028</strong><p>The full £3,999.00 for 2026/27, plus a first payment on account of £1,999.50 towards 2027/28.</p><span>£5,998.50</span></div><div class="sched-row"><strong>31 July 2028</strong><p>Second payment on account towards 2027/28.</p><span>£1,999.50</span></div><div class="sched-row"><strong>31 January 2029 onwards</strong><p>The balance for 2027/28 plus the first payment on account for 2028/29. The pattern then repeats each year. If you already pay on account, HMRC will have collected estimates in 2027 and you settle only the difference.</p><span></span></div></div>
       </div>
+      <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
+      <details class="workings">
+        <summary>Show the workings</summary>
+        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Total income<small>£12,570.00 salary + £37,700.00 dividends</small></span><span class="amt">£50,270.00</span></div><div><span class="lbl">Personal Allowance<small>used first by salary</small></span><span class="amt">£12,570.00</span></div><div class="sub"><span class="lbl">Salary that is taxable<small>£12,570.00 − £12,570.00 allowance (UK rates, paid via payroll or elsewhere, not shown here)</small></span><span class="amt">£0.00</span></div><div><span class="lbl">Dividend allowance<small>first £500.00 of the remaining dividends at 0%</small></span><span class="amt">£500.00</span></div><div><span class="lbl">Basic rate dividends<small>the basic rate band ends at £37,700 of taxable income</small></span><span class="amt">£37,200.00 × 10.75% = £3,999.00</span></div><div class="tot"><span class="lbl">Tax to pay through Self Assessment</span><span class="amt">£3,999.00</span></div><div class="sub"><span class="lbl">Dividends after tax</span><span class="amt">£33,701.00</span></div></div><p class="aside">Remember the company has already paid Corporation Tax on the profit these dividends come from: 19% on profits up to £50,000, 25% on profits over £250,000, and an effective 26.5% on each pound in between because of marginal relief.</p></div>
+      </details>
 
       <aside class="next-step" aria-label="Next step">
         <p class="ns-kicker">Next step</p>
@@ -522,11 +527,6 @@
         <p class="ns-text">I work out how much you can take and when, keep the board minutes and vouchers right, and forecast your January tax bill months ahead.</p>
         <div class="ns-actions"><a class="ns-btn" href="/#quote">Get my price</a><a class="ns-link" href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking="">or book a video call</a></div><p id="ns-carry" class="ns-text" hidden>Your result comes with you, so you don’t start from scratch.</p>
       </aside>
-      <div class="dl-row"><button type="button" class="btn" id="print">Print or save as PDF</button></div>
-      <details class="workings">
-        <summary>Show the workings</summary>
-        <div class="inner" id="workings"><div class="wk"><div><span class="lbl">Total income<small>£12,570.00 salary + £37,700.00 dividends</small></span><span class="amt">£50,270.00</span></div><div><span class="lbl">Personal Allowance<small>used first by salary</small></span><span class="amt">£12,570.00</span></div><div class="sub"><span class="lbl">Salary that is taxable<small>£12,570.00 − £12,570.00 allowance (UK rates, paid via payroll or elsewhere, not shown here)</small></span><span class="amt">£0.00</span></div><div><span class="lbl">Dividend allowance<small>first £500.00 of the remaining dividends at 0%</small></span><span class="amt">£500.00</span></div><div><span class="lbl">Basic rate dividends<small>the basic rate band ends at £37,700 of taxable income</small></span><span class="amt">£37,200.00 × 10.75% = £3,999.00</span></div><div class="tot"><span class="lbl">Tax to pay through Self Assessment</span><span class="amt">£3,999.00</span></div><div class="sub"><span class="lbl">Dividends after tax</span><span class="amt">£33,701.00</span></div></div><p class="aside">Remember the company has already paid Corporation Tax on the profit these dividends come from: 19% on profits up to £50,000, 25% on profits over £250,000, and an effective 26.5% on each pound in between because of marginal relief.</p></div>
-      </details>
       <div class="check-hmrc">
         <h3 aria-level="2">Check it with HMRC</h3>
         <p>These figures follow HMRC’s published rules and rates. To read them in full, or to check a figure:</p>
@@ -543,14 +543,6 @@
     </div>
   </div>
 </main>
-
-<div class="cta-band" role="region" aria-label="Next step">
-  <div class="wrap">
-    <h2>Want the dividends done properly?</h2>
-    <p>Every SJE Capital plan covers the salary and dividend mix, the paperwork for each dividend, and your Self Assessment return, with the January bill forecast months ahead. Free initial conversation.</p>
-    <a class="btn" href="/#quote">Get my price</a>
-  </div>
-</div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
 <div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>

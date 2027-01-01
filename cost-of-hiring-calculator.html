@@ -343,6 +343,8 @@
   .dp-foot{ display:flex; justify-content:space-between; margin-top:8px; font-size:.85rem; }
   .dp-foot button{ font-family:inherit; background:none; border:none; color:var(--leaf); font-weight:600; cursor:pointer; padding:4px 0; }
   .dp-foot button:hover{ text-decoration:underline; }
+  .dp-note{ margin:8px 0 0; font-size:.9rem; line-height:1.45; }
+  @media (pointer:coarse){ .dp{ width:min(320px,100%); } .dp-head button{ width:44px; height:44px; } .dp-grid button{ padding:10px 0; } .dp-foot button{ padding:10px 4px; } }
   /* compact phone header: logo and quote button on one row, links beneath */
   @media (max-width:760px){
     .masthead{ display:block; position:relative; padding-top:12px; padding-bottom:12px; }
@@ -437,7 +439,7 @@
   <div class="wrap calc-layout">
     <div class="calc-input">
       <label for="salary">Salary (per year, before tax)</label>
-      <input type="text" inputmode="numeric" class="money" id="salary" value="35,000">
+      <input type="text" inputmode="decimal" class="money" id="salary" value="35,000">
       <details class="info"><summary><span>More info</span></summary>
         <p class="hint">The employee’s gross pay for the year, including any bonus. Their own Income Tax and National Insurance come out of this salary, so they are not an extra cost to you.</p>
       </details>
@@ -456,7 +458,7 @@
       </div>
       <div class="sub" id="ea-box" hidden>
         <label for="ea-left">Employment Allowance left this year</label>
-        <input type="text" inputmode="numeric" class="money" id="ea-left" value="10,500">
+        <input type="text" inputmode="decimal" class="money" id="ea-left" value="10,500">
         <p class="warn" id="ea-warn" hidden></p>
       </div>
       <details class="info"><summary><span>More info</span></summary>
@@ -535,7 +537,7 @@
 </main>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -545,7 +547,7 @@
   function num(id){ return Math.max(0,+String(document.getElementById(id).value).replace(/[^\d.]/g,'')||0); }
   function fmtInput(e){ var v=String(e.value).replace(/[^\d.]/g,''), i=v.indexOf('.'), ip=i<0?v:v.slice(0,i), dp=i<0?null:v.slice(i+1).replace(/\./g,'').slice(0,2); ip=ip.replace(/^0+(?=\d)/,''); var out=ip?(+ip).toLocaleString('en-GB'):(dp!==null?'0':''); if(dp!==null) out+='.'+dp; e.value=out; }
   document.querySelectorAll('input.money').forEach(function(e){ if(!e.parentElement.classList.contains('money-wrap')){ var w=document.createElement('span'); w.className='money-wrap'; e.parentNode.insertBefore(w,e); w.appendChild(e); } fmtInput(e); e.addEventListener('input',function(){ fmtInput(e); }); });
-  function wrow(label,amt,cls,small){ return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
+  function wrow(label,amt,cls,small){ small=small&&String(small).replace(/(\(?£[\d,.]+ \u2212 [^=;<]*?) = £0\.00/g,function(a,e){ var n=e.match(/[\d,]+(\.\d+)?/g).map(function(x){return +x.replace(/,/g,'')}),v=/\u00f7 2$/.test(e)?(n.length===4?n[0]-(n[1]-n[2])/2:0):/[\u00d7\u00f7+%]/.test(e)?0:n.slice(1).reduce(function(p,c){return p-c},n[0]); return v<-0.004?e+' is less than zero, so £0.00':a; }); return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
   function set(id,v){ document.getElementById(id).textContent=v; }
   function tabs(a,b,cb){ var A=document.getElementById(a),Bb=document.getElementById(b); A.addEventListener('click',function(){ A.setAttribute('aria-pressed',true); Bb.setAttribute('aria-pressed',false); cb(false); }); Bb.addEventListener('click',function(){ Bb.setAttribute('aria-pressed',true); A.setAttribute('aria-pressed',false); cb(true); }); }
   var ST=5000, EA_MAX=10500, QE_LO=6240, QE_HI=50270, TRIGGER=10000;
@@ -773,11 +775,13 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
     var DAYS=['Mo','Tu','We','Th','Fr','Sa','Su'];
     function pad(n){ return (n<10?'0':'')+n; }
     function toStr(dt){ return pad(dt.getUTCDate())+'/'+pad(dt.getUTCMonth()+1)+'/'+dt.getUTCFullYear(); }
-    function valid(v){ var m=String(v).match(/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})$/); if(!m) return null; var dt=d(+m[3],+m[2]-1,+m[1]); return (dt.getUTCDate()===+m[1]&&dt.getUTCMonth()===+m[2]-1)?dt:null; }
+    var TOUCH=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);
+    function valid(v){ v=String(v).trim(); var m=v.match(/^(\d{1,2})[\/.\- ](\d{1,2})[\/.\- ](\d{4}|\d{2})$/)||v.match(/^(\d{2})(\d{2})(\d{4}|\d{2})$/); if(!m) return null; if(m[3].length===2) m[3]='20'+m[3]; var dt=d(+m[3],+m[2]-1,+m[1]); return (dt.getUTCDate()===+m[1]&&dt.getUTCMonth()===+m[2]-1)?dt:null; }
     document.querySelectorAll('input.datefield').forEach(function(inp){
       var wrap=document.createElement('div'); wrap.className='dp-wrap'; inp.parentNode.insertBefore(wrap,inp); wrap.appendChild(inp);
       var pop=document.createElement('div'); pop.className='dp'; pop.hidden=true; wrap.appendChild(pop);
-      var view=new Date();
+      var view=new Date(), last=valid(inp.value)?inp.value:inp.defaultValue, note=document.createElement('p'); note.className='dp-note'; note.setAttribute('role','status'); note.hidden=true; wrap.parentNode.insertBefore(note,wrap.nextSibling);
+      if(TOUCH) inp.setAttribute('inputmode','none');
       function build(){
         var sel=valid(inp.value), today=new Date(), y=view.getFullYear(), m=view.getMonth();
         var first=new Date(Date.UTC(y,m,1)), startDow=(first.getUTCDay()+6)%7, dim=new Date(Date.UTC(y,m+1,0)).getUTCDate(), prevDim=new Date(Date.UTC(y,m,0)).getUTCDate();
@@ -785,21 +789,22 @@ document.querySelectorAll('.calc-input label').forEach(function(l){
         DAYS.forEach(function(x){ h+='<span>'+x+'</span>'; });
         for(var i=0;i<startDow;i++){ h+='<button type="button" class="other" data-d="'+(prevDim-startDow+1+i)+'/'+(m===0?12:m)+'/'+(m===0?y-1:y)+'">'+(prevDim-startDow+1+i)+'</button>'; }
         for(var day=1;day<=dim;day++){ var cls=[]; if(sel&&sel.getUTCFullYear()===y&&sel.getUTCMonth()===m&&sel.getUTCDate()===day) cls.push('sel'); if(today.getFullYear()===y&&today.getMonth()===m&&today.getDate()===day) cls.push('today');
-          h+='<button type="button" class="'+cls.join(' ')+'" data-d="'+day+'/'+(m+1)+'/'+y+'">'+day+'</button>'; }
+          h+='<button type="button" class="'+cls.join(' ')+'" data-d="'+day+'/'+(m+1)+'/'+y+'" aria-label="'+day+' '+MONTHS[m]+' '+y+'">'+day+'</button>'; }
         var cells=startDow+dim, tail=(7-cells%7)%7; for(var t=1;t<=tail;t++){ h+='<button type="button" class="other" data-d="'+t+'/'+(m===11?1:m+2)+'/'+(m===11?y+1:y)+'">'+t+'</button>'; }
         h+='</div><div class="dp-foot"><button type="button" data-today="1">Today</button><button type="button" data-clear="1">Clear</button></div>';
         pop.innerHTML=h;
       }
-      function open(){ var sel=valid(inp.value); view=sel?new Date(sel.getUTCFullYear(),sel.getUTCMonth(),1):new Date(); build(); pop.hidden=false; }
+      function open(){ var sel=valid(inp.value); view=sel?new Date(sel.getUTCFullYear(),sel.getUTCMonth(),1):new Date(); build(); pop.hidden=false; if(TOUCH) requestAnimationFrame(function(){ var bar=document.querySelector('.sr-bar'), low=innerHeight-(bar?bar.offsetHeight:0)-12, over=pop.getBoundingClientRect().bottom-low; if(over>0) window.scrollBy(0,over); }); }
       function close(){ pop.hidden=true; }
-      function setVal(dt){ inp.value=toStr(dt); inp.dispatchEvent(new Event('change')); }
-      inp.addEventListener('focus',open); inp.addEventListener('click',open);
-      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value); if(v) inp.value=toStr(v); else if(inp.value.trim()!==''){ inp.value=inp.defaultValue; inp.dispatchEvent(new Event('change')); } });
+      function setVal(dt){ inp.value=last=toStr(dt); note.hidden=true; inp.dispatchEvent(new Event('change')); }
+      inp.addEventListener('focus',function(){ open(); if(!TOUCH) setTimeout(function(){ if(document.activeElement===inp) inp.select(); },0); });
+      inp.addEventListener('input',function(e){ if(e.isTrusted) note.hidden=true; if(e.inputType==='insertText') inp.value=inp.value.replace(/\/\/+/g,'/').replace(/^(\d{2}|\d{1,2}\/\d{2})$/,'$1/'); }); inp.addEventListener('click',open);
+      inp.addEventListener('blur',function(){ setTimeout(function(){ if(!pop.contains(document.activeElement)) close(); },150); var v=valid(inp.value), was=inp.value.trim(); if(v){ var s=toStr(v); last=s; if(inp.value!==s){ inp.value=s; inp.dispatchEvent(new Event('change')); } } else if(was!==''){ inp.value=last; note.textContent='“'+was.slice(0,20)+'” is not a date I can read, so '+(last?'I have put back '+last:'I have left it blank')+'. Use day/month/year, for example 31/03/2027.'; note.hidden=false; inp.dispatchEvent(new Event('change')); } });
       pop.addEventListener('mousedown',function(e){ e.preventDefault(); });
       pop.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
         if(b.dataset.nav){ e.stopPropagation(); view.setMonth(view.getMonth()+ +b.dataset.nav); build(); return; }
         if(b.dataset.today){ var t=new Date(); setVal(d(t.getFullYear(),t.getMonth(),t.getDate())); close(); return; }
-        if(b.dataset.clear){ inp.value=''; inp.dispatchEvent(new Event('change')); close(); return; }
+        if(b.dataset.clear){ inp.value=last=''; note.hidden=true; inp.dispatchEvent(new Event('change')); close(); return; }
         if(b.dataset.d){ var p=b.dataset.d.split('/'); setVal(d(+p[2],+p[1]-1,+p[0])); close(); } });
       document.addEventListener('click',function(e){ if(!wrap.contains(e.target)) close(); });
     });

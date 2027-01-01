@@ -345,6 +345,7 @@
     <p class="meta">Services &middot; Xero bookkeeping</p>
     <h1>Xero bookkeeping for limited companies, from a Xero Certified Advisor</h1>
     <p class="standfirst">Good bookkeeping is the foundation of everything else: accurate tax, sensible director pay and figures you can trust. I run your books in Xero, so they stay up to date through the year rather than being rescued at the year end.</p>
+  <details class="toc-m"><summary>On this page</summary><ol></ol></details>
   </div>
     <div class="article-body">
       <h2>Why I use Xero</h2>
@@ -392,8 +393,8 @@
     </div>
     </div>
     <aside class="article-aside">
-      <nav class="toc" aria-label="In this article">
-        <p class="toc-title">In this article</p>
+      <nav class="toc" aria-label="On this page">
+        <p class="toc-title">On this page</p>
         <ol id="toc"></ol>
       </nav>
       <div class="aside-card">
@@ -422,7 +423,7 @@
 </div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -510,5 +511,9 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#
 (function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
 function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
 new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
+<script>/* phone contents list */
+(function(){var m=document.querySelector('.toc-m'),c=document.querySelector('.toc'),l=document.getElementById('toc');if(!m||!l||!l.children.length){if(m)m.remove();return}
+m.lastElementChild.innerHTML=l.innerHTML;m.addEventListener('click',function(e){if(e.target.closest('a'))m.open=false}); /* close first, then the browser jumps to the section */
+new MutationObserver(function(){m.hidden=c.hidden}).observe(c,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>

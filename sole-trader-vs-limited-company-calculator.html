@@ -405,7 +405,7 @@
   <div class="wrap calc-layout">
     <div class="calc-input">
       <label for="profit">Business profit for the year</label>
-      <input type="text" inputmode="numeric" class="money" id="profit" value="60,000" aria-label="Business profit for the year">
+      <input type="text" inputmode="decimal" class="money" id="profit" value="60,000" aria-label="Business profit for the year">
       <details class="info"><summary><span>More info</span></summary>
         <p class="hint">Your sales minus your business costs, before any tax and before you pay yourself anything. If you already trade, use last year’s figure from your accounts or tax return. If you are starting out, use your best estimate.</p>
       </details>
@@ -422,11 +422,11 @@
       </details>
       <div class="sub" id="draw-box" hidden>
         <label for="drawings">Amount you need to take out per year</label>
-        <input type="text" inputmode="numeric" class="money" id="drawings" value="40,000">
+        <input type="text" inputmode="decimal" class="money" id="drawings" value="40,000">
       </div>
 
       <label for="costs">Extra yearly cost of running a company</label>
-      <input type="text" inputmode="numeric" class="money" id="costs" value="1,000">
+      <input type="text" inputmode="decimal" class="money" id="costs" value="1,000">
       <details class="info"><summary><span>More info</span></summary>
         <p class="hint">A company needs statutory accounts, a Corporation Tax return, a confirmation statement, payroll for your salary and dividend paperwork, on top of your personal tax return. Accountancy fees are usually several hundred to over a thousand pounds a year more than for a sole trader. This is treated as a company cost, so it reduces the company’s tax too. Leave at 0 if you want to compare tax alone.</p>
       </details>
@@ -435,12 +435,12 @@
         <summary>Tailor it to you: pension, other income, more than one director, children, Scottish tax</summary>
         <div class="more-body">
           <label for="pension">Pension contribution you want to make (per year, the gross amount landing in your pension)</label>
-          <input type="text" inputmode="numeric" class="money" id="pension" value="0">
+          <input type="text" inputmode="decimal" class="money" id="pension" value="0">
           <details class="info"><summary><span>More info</span></summary>
             <p class="hint">How much you want to end up in your pension this year. The two structures get there differently. A sole trader pays in personally: you pay 80% and the provider adds 20% relief, and HMRC extends your basic rate band by the gross amount. A company pays the whole amount in as an employer contribution, which reduces the company’s profit before Corporation Tax and carries no National Insurance or personal tax. Leave at 0 to compare without pensions.</p>
           </details>
           <label for="other">Your other taxable income (per year)</label>
-          <input type="text" inputmode="numeric" class="money" id="other" value="0">
+          <input type="text" inputmode="decimal" class="money" id="other" value="0">
           <details class="info"><summary><span>More info</span></summary>
             <p class="hint">Any income outside this business, such as a part-time job, a pension or rent from a property. HMRC taxes it alongside your business profit or salary, and before any dividends. This shows only the extra tax your business adds on top of it. Leave at 0 if none.</p>
           </details>
@@ -552,10 +552,10 @@
 </main>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
-  var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,112570,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
+  var PA_FULL=12570, UK={tops:[37700,125140,Infinity],rates:[0.2,0.4,0.45]}, SCOT={tops:[3967,16956,31092,62430,125140,Infinity],rates:[0.19,0.20,0.21,0.42,0.45,0.48]},
       DIV={tops:[37700,125140,Infinity],rates:[0.1075,0.3575,0.3935]}, DIV_ALLOW=500, ST=5000, PT=12570, UEL=50270, CB1=27.05, CBN=17.90, SAL=12570;
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
   var fmt=function(n){ var v=Math.abs(n)<0.005?0:n; return (v<0?'\u2212':'')+'£'+Math.abs(v).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2}); };
@@ -571,7 +571,7 @@
     var exact=p*0.25-(250000-p)*0.015, t=r2(exact), above=r2(p-50000), gross=p*0.25, relief=(250000-p)*0.015;
     var roundNote=Math.abs(exact*100-Math.round(exact*100))>1e-6?', which is '+fmtX(exact)+' before rounding to the penny':'';
     return {tax:t,note:'19% on the first £50,000 and an effective 26.5% above it',calc:'£50,000.00 \u00d7 19% = £9,500.00, plus '+fmt(above)+' \u00d7 26.5% = '+fmt(r2(t-9500))+', total '+fmt(t)+'. HMRC’s formula gives the same: '+fmt(p)+' \u00d7 25% = '+fmtX(gross)+', less marginal relief of (£250,000.00 \u2212 '+fmt(p)+') \u00d7 3/200 = '+fmtX(relief)+roundNote}; }
-  function wrow(label,amt,cls,small){ return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
+  function wrow(label,amt,cls,small){ small=small&&String(small).replace(/(\(?£[\d,.]+ \u2212 [^=;<]*?) = £0\.00/g,function(a,e){ var n=e.match(/[\d,]+(\.\d+)?/g).map(function(x){return +x.replace(/,/g,'')}),v=/\u00f7 2$/.test(e)?(n.length===4?n[0]-(n[1]-n[2])/2:0):/[\u00d7\u00f7+%]/.test(e)?0:n.slice(1).reduce(function(p,c){return p-c},n[0]); return v<-0.004?e+' is less than zero, so £0.00':a; }); return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
   var M='\u2212';
   function set(id,v){ var e=document.getElementById(id); if(e) e.textContent=v; }
   function show(id,on){ var e=document.getElementById(id); if(e) e.hidden=!on; }
@@ -619,7 +619,7 @@
     show('l-ret-row',l.retained>0); show('l-now-row',l.retained>0); show('l-note',l.retained>0); show('l-cost-row',costs>0); show('l-cb-row',kids>0);
     set('l-label', l.retained>0 ? 'in total after tax: '+fmt(l.take)+' to spend now and '+fmt(l.retained)+' kept in the company for later' : 'in your pocket after tax');
     // payments on account note
-    var liab=s.itP+s.ni, poa = liab>1000 ? liab/2 : 0;
+    var liab=s.itP+s.ni, poa = liab>=1000 ? liab/2 : 0;
     if(poa){
       set('s-poa','How you pay it, if this is your first year in Self Assessment:');
       set('s-a1',fmt(liab+poa)); set('s-a2',fmt(poa));
@@ -657,7 +657,7 @@
       +'<h3>Limited company</h3><div class="wk">'
       +wrow('Profit',fmt(P))
       +wrow('Less salary',M+fmt(l.sal),'',l.sal<SAL-0.004?'limited to '+fmt(l.sal)+', the most this profit can pay once employer NI is added':'')
-      +wrow('Less employer NI',M+fmt(l.erni),'','('+fmt(l.sal)+' '+M+' '+fmtR(ST)+') \u00d7 15%'+(ea?', wiped out by the Employment Allowance':''))
+      +wrow('Less employer NI',M+fmt(l.erni),'',l.sal<=ST?'none, because the salary is not over '+fmtR(ST):'('+fmt(l.sal)+' '+M+' '+fmtR(ST)+') \u00d7 15%'+(ea?', wiped out by the Employment Allowance':''))
       +(costs?wrow('Less extra running costs',M+fmt(costs),'','deductible'):'')
       +(l.pen?wrow('Less employer pension contribution',M+fmt(l.pen),'','paid by the company, no NI, no personal tax'+(l.pen<l.penIn-0.004?'; limited to what is left after salary, NI and costs':'')):'')
       +wrow('Taxable profit',fmt(l.taxableProfit),'sub',l.loss?'a loss: the costs are more than the profit':'')

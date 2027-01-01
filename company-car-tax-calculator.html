@@ -447,7 +447,7 @@
       </div>
 
       <label for="p11d">P11D value (list price)</label>
-      <input type="text" inputmode="numeric" class="money" id="p11d" value="45,000">
+      <input type="text" inputmode="decimal" class="money" id="p11d" value="45,000">
       <details class="info"><summary><span>Where to find it</span></summary>
         <div class="findit"><strong>Where to find it</strong>The P11D value is the car’s list price when new, including VAT, delivery and any optional extras, but not the first registration fee or road tax. You will find it on a company car lease quote, the dealer&rsquo;s or manufacturer&rsquo;s price list, or last year&rsquo;s P11D form if the company already has the car. It is the list price, not what the company actually pays, even for a used car.</div>
       </details>
@@ -477,7 +477,7 @@
       </div>
       <div class="sub" id="lease-box">
         <label for="rental">Monthly lease payment</label>
-        <input type="text" inputmode="numeric" class="money" id="rental" value="550">
+        <input type="text" inputmode="decimal" class="money" id="rental" value="550">
         <label for="miles">Business miles a year</label>
         <input type="text" inputmode="numeric" id="miles" value="0">
         <p class="warn" id="miles-warn" hidden></p>
@@ -485,23 +485,29 @@
       </div>
       <div class="sub" id="buy-box" hidden>
         <label for="price">Price the company pays</label>
-        <input type="text" inputmode="numeric" class="money" id="price" value="45,000">
+        <input type="text" inputmode="decimal" class="money" id="price" value="45,000">
         <label for="cond">New or used?</label>
         <select id="cond"><option value="new">New and unused</option><option value="used">Used</option></select>
       </div>
 
       <details class="more">
-        <summary>Tailor it to you: running costs, fuel and Corporation Tax</summary>
+        <summary><span id="more-t">Tailor it to you: running costs, fuel and Corporation Tax</span></summary>
         <div class="more-body">
+          <div id="run-box">
           <label for="running">Insurance, servicing and road tax (per year)</label>
-          <input type="text" inputmode="numeric" class="money" id="running" value="1,200">
-          <label for="pfuel">Fuel for private journeys (per year)</label>
-          <input type="text" inputmode="numeric" class="money" id="pfuel" value="0">
-          <label for="fuelpaid">Who pays for private fuel in the company car?</label>
+          <input type="text" inputmode="decimal" class="money" id="running" value="1,200">
+          <label for="pfuel">Fuel or charging for private journeys (per year)</label>
+          <input type="text" inputmode="decimal" class="money" id="pfuel" value="0">
+          </div>
+          <div id="paid-box">
+          <label for="fuelpaid">Who pays for private fuel or charging in the company car?</label>
           <select id="fuelpaid"><option value="me">I do</option><option value="co">The company</option></select>
-          <details class="info"><summary><span>More info</span></summary><p class="hint">If the company pays for fuel for private journeys in a petrol, diesel or hybrid car, there is an extra fuel benefit charge of £29,200 &times; the car’s percentage, whatever the fuel actually costs. It rarely pays. Electricity for an electric car is not treated as fuel.</p></details>
+          <details class="info"><summary><span>More info</span></summary><p class="hint">If the company pays for fuel for private journeys in a petrol, diesel or hybrid car, there is an extra fuel benefit charge of £29,200 &times; the car’s percentage, whatever the fuel actually costs. It rarely pays.</p><p class="hint">A fully electric company car is different. HMRC does not treat electricity as fuel, so the company can pay for all your charging, private journeys included, with no extra tax for you. If you charge at home, it can pay you back for the electricity that went into the company car, so keep a record of it. This does not apply to a car you own yourself.</p></details>
+          </div>
+          <div id="biz-box">
           <label for="bfuel">Fuel or charging for business journeys (per year)</label>
-          <input type="text" inputmode="numeric" class="money" id="bfuel" value="0">
+          <input type="text" inputmode="decimal" class="money" id="bfuel" value="0">
+          </div>
           <label for="ct">Your company’s Corporation Tax rate</label>
           <select id="ct"><option value="0.19">19% (profits up to £50,000)</option><option value="0.265">26.5% (profits between £50,000 and £250,000)</option><option value="0.25">25% (profits over £250,000)</option></select>
         </div>
@@ -548,7 +554,7 @@
         </ul>
       </div>
       <p class="print-only">Calculated at sjecapital.co.uk/company-car-tax-calculator. 2026/27 rates. Illustrative, not advice. SJE Capital Limited, company no. 15837169.</p>
-      <p class="related">Sources: HMRC, <a href="https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim24705" target="_blank" rel="noopener noreferrer">company car appropriate percentages 2026/27</a> and <a href="https://www.gov.uk/government/publications/increase-to-van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans/van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans-for-tax-year-2026-to-2027" target="_blank" rel="noopener noreferrer">fuel benefit charge 2026/27</a>.</p>
+      <p class="related">Sources: HMRC, <a href="https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim24705" target="_blank" rel="noopener noreferrer">company car appropriate percentages 2026/27</a> and <a href="https://www.gov.uk/government/publications/increase-to-van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans/van-benefit-charge-and-fuel-benefit-charges-for-cars-and-vans-for-tax-year-2026-to-2027" target="_blank" rel="noopener noreferrer">fuel benefit charge 2026/27</a>, and <a href="https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim23900" target="_blank" rel="noopener noreferrer">charging electric company cars</a>.</p>
       <p class="feedback">Spotted something that looks wrong? <a href="mailto:spencer@sjecapital.co.uk?subject=Calculator%20feedback%3A%20Company%20car%20tax">Tell me</a> and I will check it straight away.</p>
     </div>
   </div>
@@ -575,7 +581,7 @@
 </section>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -585,7 +591,7 @@
   function num(id){ return Math.max(0,+String(document.getElementById(id).value).replace(/[^\d.]/g,'')||0); }
   function fmtInput(e){ var v=String(e.value).replace(/[^\d.]/g,''), i=v.indexOf('.'), ip=i<0?v:v.slice(0,i), dp=i<0?null:v.slice(i+1).replace(/\./g,'').slice(0,2); ip=ip.replace(/^0+(?=\d)/,''); var out=ip?(+ip).toLocaleString('en-GB'):(dp!==null?'0':''); if(dp!==null) out+='.'+dp; e.value=out; }
   document.querySelectorAll('input.money').forEach(function(e){ if(!e.parentElement.classList.contains('money-wrap')){ var w=document.createElement('span'); w.className='money-wrap'; e.parentNode.insertBefore(w,e); w.appendChild(e); } fmtInput(e); e.addEventListener('input',function(){ fmtInput(e); }); });
-  function wrow(label,amt,cls,small){ return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
+  function wrow(label,amt,cls,small){ small=small&&String(small).replace(/(\(?£[\d,.]+ \u2212 [^=;<]*?) = £0\.00/g,function(a,e){ var n=e.match(/[\d,]+(\.\d+)?/g).map(function(x){return +x.replace(/,/g,'')}),v=/\u00f7 2$/.test(e)?(n.length===4?n[0]-(n[1]-n[2])/2:0):/[\u00d7\u00f7+%]/.test(e)?0:n.slice(1).reduce(function(p,c){return p-c},n[0]); return v<-0.004?e+' is less than zero, so £0.00':a; }); return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
   function set(id,v){ document.getElementById(id).textContent=v; }
   function tabs(a,b,cb){ var A=document.getElementById(a),Bb=document.getElementById(b); A.addEventListener('click',function(){ A.setAttribute('aria-pressed',true); Bb.setAttribute('aria-pressed',false); cb(false); }); Bb.addEventListener('click',function(){ Bb.setAttribute('aria-pressed',true); A.setAttribute('aria-pressed',false); cb(true); }); }
   var FUEL_MULT=29200, C1A=0.15, BANDS={basic:[0.20,0.1075],higher:[0.40,0.3575],additional:[0.45,0.3935],'scot-starter':[0.19,0.1075],'scot-basic':[0.20,0.1075],'scot-intermediate':[0.21,0.1075],'scot-higher':[0.42,0.3575],'scot-advanced':[0.45,0.3575],'scot-top':[0.48,0.3935]};
@@ -612,16 +618,16 @@
     if(fuel!=='ev'&&co2!==null&&co2<=50&&co2>0){ range=whole('range','range-warn','electric range'); if(range===null) stop='range'; } else warn('range-warn','');
     var rde2=document.getElementById('rde2').value==='yes';
     var P=num('p11d'), band=document.getElementById('band').value, it=BANDS[band][0], dr=BANDS[band][1], ct=+document.getElementById('ct').value;
-    var R=num('running'), Pf=num('pfuel'), Fb=num('bfuel'), coFuel=document.getElementById('fuelpaid').value==='co'&&fuel!=='ev';
+    var R=num('running'), Pf=num('pfuel'), Fb=num('bfuel'), coPays=document.getElementById('fuelpaid').value==='co', coFuel=coPays&&fuel!=='ev'; /* coPays: company pays for private fuel or charging; coFuel: a fuel benefit charge applies too. Electricity is not fuel (HMRC EIM23900) */
     var miles=0; if(lease){ var mv=whole('miles','miles-warn','business miles'); miles=mv===null?0:mv; if(String(document.getElementById('miles').value).trim()===''){ warn('miles-warn',''); miles=0; } } else warn('miles-warn','');
     var pc=pctFor(fuel,co2||0,range||0,rde2);
     var bik=r2(P*pc.pct/100), fb=coFuel?r2(FUEL_MULT*pc.pct/100):0;
     var itCar=r2(bik*it), itFuel=r2(fb*it), c1aCar=r2(bik*C1A), c1aFuel=r2(fb*C1A);
-    var r={stop:stop,fuel:fuel,co2:co2||0,range:range||0,rde2:rde2,P:P,band:band,it:it,dr:dr,ct:ct,R:R,Pf:Pf,Fb:Fb,coFuel:coFuel,miles:miles,pc:pc,bik:bik,fb:fb,itCar:itCar,itFuel:itFuel,c1aCar:c1aCar,c1aFuel:c1aFuel};
+    var r={stop:stop,fuel:fuel,co2:co2||0,range:range||0,rde2:rde2,P:P,band:band,it:it,dr:dr,ct:ct,R:R,Pf:Pf,Fb:Fb,coPays:coPays,coFuel:coFuel,miles:miles,pc:pc,bik:bik,fb:fb,itCar:itCar,itFuel:itFuel,c1aCar:c1aCar,c1aFuel:c1aFuel};
     if(lease){
       var L=r2(num('rental')*12), restricted=(r.co2>50)?r2(L*0.15):0, Ld=r2(L-restricted);
-      var ded=r2(Ld+R+(coFuel?Pf:0)+Fb+c1aCar+c1aFuel), relief=r2(ded*ct), compCost=r2(ded-relief+restricted);
-      var divTax=r2(compCost*dr), pocketDiv=r2(compCost-divTax), personal=r2(itCar+itFuel+(coFuel?0:Pf)), A=r2(pocketDiv+personal);
+      var ded=r2(Ld+R+(coPays?Pf:0)+Fb+c1aCar+c1aFuel), relief=r2(ded*ct), compCost=r2(ded-relief+restricted);
+      var divTax=r2(compCost*dr), pocketDiv=r2(compCost-divTax), personal=r2(itCar+itFuel+(coPays?0:Pf)), A=r2(pocketDiv+personal);
       var amap=r2(0.55*Math.min(miles,10000))+r2(0.25*Math.max(0,miles-10000)); amap=r2(amap);
       var ctB=r2(amap*ct), compB=r2(amap-ctB), divTaxB=r2(compB*dr), pocketB=r2(compB-divTaxB), own=r2(L+R+Pf+Fb), personalB=r2(own-amap), B=r2(pocketB+personalB);
       Object.assign(r,{L:L,restricted:restricted,Ld:Ld,ded:ded,relief:relief,compCost:compCost,divTax:divTax,pocketDiv:pocketDiv,personal:personal,A:A,amap:amap,ctB:ctB,compB:compB,divTaxB:divTaxB,pocketB:pocketB,own:own,personalB:personalB,B:B,diff:r2(B-A)});
@@ -640,6 +646,8 @@
     document.getElementById('range-box').hidden=!(fuel!=='ev'&&co2v>0&&co2v<=50);
     document.getElementById('rde2-box').hidden=fuel!=='diesel';
     document.getElementById('lease-box').hidden=!lease; document.getElementById('buy-box').hidden=lease;
+    ['run-box','biz-box'].forEach(function(id){ document.getElementById(id).hidden=!lease; }); document.getElementById('paid-box').hidden=!lease&&fuel==='ev'; /* the lease comparison uses these; buying shows tax only */
+    document.getElementById('more-t').textContent='Tailor it to you: '+(lease?'running costs, fuel and Corporation Tax':fuel==='ev'?'Corporation Tax':'fuel and Corporation Tax');
     document.getElementById('card-b').hidden=!lease;
     var r=calc();
     if(r.stop){ document.getElementById('h-main').textContent='n/a'; document.getElementById('h-title').textContent='Enter the car’s details to see the result'; document.getElementById('h-sub').textContent=''; ['bik','wa','wb','workings'].forEach(function(id){ document.getElementById(id).innerHTML=''; }); return; }
@@ -659,16 +667,16 @@
       var a=wrow('Lease payments paid by the company',fmt(r.L),'',fmt(r.L/12)+' \u00d7 12')
         +(r.restricted?wrow('of which not deductible (over 50g/km)',fmt(r.restricted),'info',fmt(r.L)+' \u00d7 15%'):'')
         +wrow('Plus insurance, servicing and road tax',fmt(r.R))
-        +(r.coFuel?wrow('Plus private fuel paid by the company',fmt(r.Pf)):'')
+        +(r.coPays&&(r.Pf||r.coFuel)?wrow(r.fuel==='ev'?'Plus private charging paid by the company':'Plus private fuel paid by the company',fmt(r.Pf),'',r.fuel==='ev'?'no extra tax, because HMRC does not treat electricity as fuel':''):'')
         +(r.Fb?wrow('Plus business fuel or charging',fmt(r.Fb)):'')
         +wrow('Plus Class 1A National Insurance',fmt(r2(r.c1aCar+r.c1aFuel)))
-        +wrow('Costs the company can deduct',fmt(r.ded),'sub',[fmt(r.Ld)+' lease'+(r.restricted?' ('+fmt(r.L)+' '+M+' '+fmt(r.restricted)+')':''),fmt(r.R),r.coFuel?fmt(r.Pf):null,r.Fb?fmt(r.Fb):null,fmt(r2(r.c1aCar+r.c1aFuel))].filter(Boolean).join(' + ')+' = '+fmt(r.ded))
+        +wrow('Costs the company can deduct',fmt(r.ded),'sub',[fmt(r.Ld)+' lease'+(r.restricted?' ('+fmt(r.L)+' '+M+' '+fmt(r.restricted)+')':''),fmt(r.R),r.coPays&&(r.Pf||r.coFuel)?fmt(r.Pf):null,r.Fb?fmt(r.Fb):null,fmt(r2(r.c1aCar+r.c1aFuel))].filter(Boolean).join(' + ')+' = '+fmt(r.ded))
         +wrow('Less Corporation Tax saved',M+fmt(r.relief),'',fmt(r.ded)+' \u00d7 '+pctTxt(r.ct))
         +wrow('Cost to the company after tax',fmt(r.compCost),'sub',fmt(r.ded)+' '+M+' '+fmt(r.relief)+(r.restricted?' + '+fmt(r.restricted):'')+' = '+fmt(r.compCost))
         +wrow('Dividends you lose, after dividend tax',fmt(r.pocketDiv),'',fmt(r.compCost)+' '+M+' ('+fmt(r.compCost)+' \u00d7 '+pctTxt(r.dr)+' = '+fmt(r.divTax)+') = '+fmt(r.pocketDiv))
         +wrow('Plus your Income Tax on the car'+(r.coFuel?' and fuel':''),fmt(r2(r.itCar+r.itFuel)))
-        +(!r.coFuel&&r.Pf?wrow('Plus private fuel you pay yourself',fmt(r.Pf)):'')
-        +wrow('Cost to you each year',fmt(r.A),'tot',fmt(r.pocketDiv)+' + '+fmt(r2(r.itCar+r.itFuel))+(!r.coFuel&&r.Pf?' + '+fmt(r.Pf):'')+' = '+fmt(r.A));
+        +(!r.coPays&&r.Pf?wrow(r.fuel==='ev'?'Plus private charging you pay yourself':'Plus private fuel you pay yourself',fmt(r.Pf)):'')
+        +wrow('Cost to you each year',fmt(r.A),'tot',fmt(r.pocketDiv)+' + '+fmt(r2(r.itCar+r.itFuel))+(!r.coPays&&r.Pf?' + '+fmt(r.Pf):'')+' = '+fmt(r.A));
       document.getElementById('wa').innerHTML=a;
       var bb=wrow('Lease, insurance, servicing, road tax and fuel you pay',fmt(r.own),'',[fmt(r.L),fmt(r.R),r.Pf?fmt(r.Pf):null,r.Fb?fmt(r.Fb):null].filter(Boolean).join(' + ')+' = '+fmt(r.own))
         +wrow('Less mileage paid by the company, tax-free',M+fmt(r.amap),'',r.miles?Math.min(r.miles,10000).toLocaleString('en-GB')+' miles \u00d7 55p'+(r.miles>10000?' + '+(r.miles-10000).toLocaleString('en-GB')+' miles \u00d7 25p':'')+' = '+fmt(r.amap):'no business miles entered')

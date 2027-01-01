@@ -441,7 +441,7 @@
           <label for="poapaid">Payments on account already made for 2025/26</label>
           <input type="text" inputmode="decimal" class="money" id="poapaid" value="0">
           <details class="info"><summary><span>More info</span></summary>
-            <p class="hint">If you paid towards 2025/26 in January and July 2025, enter the total. If this is your first year paying through Self Assessment, leave it at £0.</p>
+            <p class="hint">If you paid towards 2025/26 in January and July 2026, enter the total. If this is your first year paying through Self Assessment, leave it at £0.</p>
           </details>
         </div>
       </details>
@@ -451,7 +451,7 @@
           <li>2025/26 rates for England, Wales and Northern Ireland: Personal Allowance £12,570, reduced by £1 for every £2 of income over £100,000; Income Tax 20%, 40% and 45%; dividend tax 8.75%, 33.75% and 39.35% above the £500 dividend allowance.</li>
           <li>Savings: the £5,000 starting rate for savings and the Personal Savings Allowance of £1,000, £500 or nothing, depending on your top tax rate.</li>
           <li>Not included: pension contributions you paid yourself, Gift Aid, Child Benefit charge, student loans, capital gains and benefits in kind.</li>
-          <li>Payments on account are each half of the tax due after payroll, rounded down to the penny, and apply when that is over £1,000 and less than 80% of your tax was taken through payroll.</li>
+          <li>Payments on account are each half of the tax due after payroll, rounded down to the penny, and apply when that is £1,000 or more, unless more than 80% of your tax was taken through payroll.</li>
           <li>Figures are worked to the penny: each amount is rounded to the nearest penny as it is calculated, and every later figure is built from those amounts, so every line adds up exactly.</li>
         </ul>
       </details>
@@ -492,7 +492,7 @@
 </main>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 <script>
 (function(){
   function r2(x){ return Math.round((x+(x>=0?1e-9:-1e-9))*100)/100; }
@@ -502,16 +502,23 @@
   function num(id){ return Math.max(0,+String(document.getElementById(id).value).replace(/[^\d.]/g,'')||0); }
   function fmtInput(e){ var v=String(e.value).replace(/[^\d.]/g,''), i=v.indexOf('.'), ip=i<0?v:v.slice(0,i), dp=i<0?null:v.slice(i+1).replace(/\./g,'').slice(0,2); ip=ip.replace(/^0+(?=\d)/,''); var out=ip?(+ip).toLocaleString('en-GB'):(dp!==null?'0':''); if(dp!==null) out+='.'+dp; e.value=out; }
   document.querySelectorAll('input.money').forEach(function(e){ if(!e.parentElement.classList.contains('money-wrap')){ var w=document.createElement('span'); w.className='money-wrap'; e.parentNode.insertBefore(w,e); w.appendChild(e); } fmtInput(e); e.addEventListener('input',function(){ fmtInput(e); }); });
-  function wrow(label,amt,cls,small){ return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
+  function wrow(label,amt,cls,small){ small=small&&String(small).replace(/(\(?£[\d,.]+ \u2212 [^=;<]*?) = £0\.00/g,function(a,e){ var n=e.match(/[\d,]+(\.\d+)?/g).map(function(x){return +x.replace(/,/g,'')}),v=/\u00f7 2$/.test(e)?(n.length===4?n[0]-(n[1]-n[2])/2:0):/[\u00d7\u00f7+%]/.test(e)?0:n.slice(1).reduce(function(p,c){return p-c},n[0]); return v<-0.004?e+' is less than zero, so £0.00':a; }); return '<div'+(cls?' class="'+cls+'"':'')+'><span class="lbl">'+label+(small?'<small>'+small+'</small>':'')+'</span><span class="amt">'+amt+'</span></div>'; }
   function set(id,v){ document.getElementById(id).textContent=v; }
   function tabs(a,b,cb){ var A=document.getElementById(a),Bb=document.getElementById(b); A.addEventListener('click',function(){ A.setAttribute('aria-pressed',true); Bb.setAttribute('aria-pressed',false); cb(false); }); Bb.addEventListener('click',function(){ Bb.setAttribute('aria-pressed',true); A.setAttribute('aria-pressed',false); cb(true); }); }
   var PA0=12570, BANDS=[37700,125140,Infinity], IT=[0.2,0.4,0.45], DV=[0.0875,0.3375,0.3935], DALW=500, SRS=5000;
   function pc(r){ return (Math.round(r*10000)/100).toString()+'%'; }
   function band(amount,pos,rates,lines,label){ var t=0,rem=amount,p=pos; for(var i=0;i<BANDS.length;i++){ var amt=Math.min(rem,Math.max(0,BANDS[i]-p)); if(amt>0){ var x=r2(amt*rates[i]); t=r2(t+x); lines.push([label+' at '+pc(rates[i]),x,fmt(amt)+' \u00d7 '+pc(rates[i])+' = '+fmt(x)]); } p+=amt; rem=r2(rem-amt); if(rem<=0) break; } return t; }
+  /* ITA 2007 s.25(2): the allowance goes wherever it cuts the tax bill most, so try every useful split between savings and dividends */
   function calc(){
+    var best=null, sal=num('salary'), ns=r2(sal+num('rent')), sav=num('int'), total=r2(ns+sav+num('div')), pa=total<=100000?PA0:Math.max(0,r2(PA0-(total-100000)/2)), left=Math.max(0,r2(pa-ns)), sr=Math.max(0,r2(SRS-Math.max(0,r2(ns-pa))));
+    var hi=Math.min(left,sav), lo=Math.max(0,r2(left-num('div')));
+    [hi,lo,sav-sr,sav-sr-500,sav-sr-1000].forEach(function(x){ x=r2(Math.min(hi,Math.max(lo,x))); var r=calcWith(x); if(!best||r.tax<best.tax-0.004) best=r; });
+    return best;
+  }
+  function calcWith(toSav){
     var sal=num('salary'), paye=num('paye'), div=num('div'), rent=num('rent'), sav=num('int'), poaPaid=num('poapaid');
     var ns=r2(sal+rent), total=r2(ns+sav+div), pa=total<=100000?PA0:Math.max(0,r2(PA0-(total-100000)/2));
-    var tns=Math.max(0,r2(ns-pa)), left=Math.max(0,r2(pa-ns)), tsv=Math.max(0,r2(sav-left)); left=Math.max(0,r2(left-sav)); var tdv=Math.max(0,r2(div-left));
+    var tns=Math.max(0,r2(ns-pa)), left=Math.max(0,r2(pa-ns)), tsv=Math.max(0,r2(sav-toSav)); left=Math.max(0,r2(left-toSav)); var paDiv=Math.min(left,div); var tdv=Math.max(0,r2(div-left));
     var taxable=r2(tns+tsv+tdv), psa=taxable>BANDS[1]?0:(taxable>BANDS[0]?500:1000);
     var L=[], itNS=band(tns,0,IT,L,'Salary and rent');
     var sr=Math.min(tsv,Math.max(0,r2(SRS-tns))), pz=Math.min(r2(tsv-sr),psa), sRest=r2(tsv-sr-pz);
@@ -520,10 +527,10 @@
     var al=Math.min(tdv,DALW); if(al>0) L.push(['Dividends within the £500 allowance',0,fmt(al)]);
     var dt=band(r2(tdv-al),r2(tns+tsv+al),DV,L,'Dividends');
     var tax=r2(itNS+itSav+dt), due=r2(tax-paye), poa=0, why='';
-    if(due>1000 && paye<r2(tax*0.8)) poa=Math.floor(due*50+1e-6)/100;
-    else why=due<=1000?'not needed: the tax due after payroll is £1,000 or less':'not needed: at least 80% of your tax was taken through payroll';
-    var bal=r2(due-poaPaid), jan=r2(Math.max(0,bal)+poa);
-    return {sal:sal,paye:paye,div:div,rent:rent,sav:sav,poaPaid:poaPaid,total:total,pa:pa,taxable:taxable,L:L,tax:tax,due:due,poa:poa,why:why,bal:bal,jan:jan};
+    if(due>=1000 && paye<=r2(tax*0.8)) poa=Math.floor(due*50+1e-6)/100;
+    else why=due<1000?'not needed: the tax due after payroll is less than £1,000':'not needed: more than 80% of your tax was taken through payroll';
+    var bal=r2(due-poaPaid), jan=Math.max(0,r2(bal+poa));
+    return {toSav:toSav,paDiv:paDiv,ns:ns,sal:sal,paye:paye,div:div,rent:rent,sav:sav,poaPaid:poaPaid,total:total,pa:pa,taxable:taxable,L:L,tax:tax,due:due,poa:poa,why:why,bal:bal,jan:jan};
   }
   function render(){
     var r=calc(), h='';
@@ -531,6 +538,7 @@
     document.getElementById('h-sub').textContent=r.poa?'Then '+fmt(r.poa)+' by 31 July 2027.':(r.bal<0?'HMRC owes you '+fmt(r2(-r.bal))+'.':'No payments on account needed.');
     h+=wrow('Total income',fmt(r.total),'',[fmt(r.sal)+' salary',r.rent?fmt(r.rent)+' rent':'',r.sav?fmt(r.sav)+' savings':'',fmt(r.div)+' dividends'].filter(Boolean).join(' + ')+' = '+fmt(r.total))
       +wrow('Personal Allowance',fmt(r.pa),'',r.total<=100000?'the full £12,570':'£12,570.00 '+M+' ('+fmt(r.total)+' '+M+' £100,000.00) \u00f7 2 = '+fmt(r.pa));
+    if(r.sav>0&&r.pa>r.ns&&r.toSav+r.paDiv>0) h+=wrow('Allowance used on savings and dividends',fmt(r2(r.toSav+r.paDiv)),'',fmt(r.toSav)+' savings + '+fmt(r.paDiv)+' dividends = '+fmt(r2(r.toSav+r.paDiv))+', the split that gives the lowest tax');
     r.L.forEach(function(l){ h+=wrow(l[0],fmt(l[1]),'',l[2]); });
     var parts=r.L.filter(function(l){ return l[1]>0; }).map(function(l){ return fmt(l[1]); });
     h+=wrow('Tax for 2025/26',fmt(r.tax),'tot',parts.length?parts.join(' + ')+' = '+fmt(r.tax):'no tax to pay')
@@ -538,10 +546,10 @@
       +wrow('Tax due through Self Assessment',fmt(r.due),'tot',fmt(r.tax)+' '+M+' '+fmt(r.paye)+' = '+fmt(r.due));
     if(r.poaPaid) h+=wrow('Less payments on account already made',fmt(r.poaPaid),'',fmt(r.due)+' '+M+' '+fmt(r.poaPaid)+' = '+fmt(r.bal));
     h+=wrow('First payment on account for 2026/27',fmt(r.poa),'',r.poa?'half of '+fmt(r.due)+', rounded down to the penny':r.why)
-      +wrow('To pay by 31 January 2027',fmt(r.jan),'tot',fmt(Math.max(0,r.bal))+' + '+fmt(r.poa)+' = '+fmt(r.jan))
+      +wrow('To pay by 31 January 2027',fmt(r.jan),'tot',(r.bal<0?fmt(r.poa)+' '+M+' '+fmt(r2(-r.bal))+' already overpaid'+(r.jan>0||r2(r.bal+r.poa)===0?' = '+fmt(r.jan):', so nothing to pay'):fmt(r.bal)+' + '+fmt(r.poa)+' = '+fmt(r.jan)))
       +wrow('To pay by 31 July 2027',fmt(r.poa),'',r.poa?'the second half':'nothing');
     document.getElementById('ledger').innerHTML=h;
-    document.getElementById('workings').innerHTML='<h3>How it is worked out</h3><p class="aside">Your <strong>Personal Allowance</strong> is used first against salary and rent, then savings, then dividends. Income is then taxed in that order through the bands: basic rate on the first £37,700 of taxable income, higher rate up to £125,140, and additional rate above that.</p><p class="aside"><strong>Dividends</strong> are taxed at 8.75%, 33.75% and 39.35% in 2025/26, after the first £500. <strong>Savings</strong> can be taxed at 0% within the £5,000 starting rate band and your Personal Savings Allowance.</p><p class="aside"><strong>Payments on account</strong> are advance payments towards 2026/27, each half of your tax due after payroll. They are due on 31 January and 31 July.</p>';
+    document.getElementById('workings').innerHTML='<h3>How it is worked out</h3><p class="aside">Your <strong>Personal Allowance</strong> is used first against salary and rent. Anything left goes against savings and dividends in whichever way gives the lowest tax, as the law allows. Income is then taxed in that order through the bands: basic rate on the first £37,700 of taxable income, higher rate up to £125,140, and additional rate above that.</p><p class="aside"><strong>Dividends</strong> are taxed at 8.75%, 33.75% and 39.35% in 2025/26, after the first £500. <strong>Savings</strong> can be taxed at 0% within the £5,000 starting rate band and your Personal Savings Allowance.</p><p class="aside"><strong>Payments on account</strong> are advance payments towards 2026/27, each half of your tax due after payroll. They are due on 31 January and 31 July.</p>';
   }
   ['salary','paye','div','rent','int','poapaid'].forEach(function(id){ document.getElementById(id).addEventListener('input',render); });
   document.getElementById('print').addEventListener('click',function(){ document.querySelector('details.workings').open=true; document.querySelectorAll('details.assume').forEach(function(x){ x.open=true; }); window.print(); });

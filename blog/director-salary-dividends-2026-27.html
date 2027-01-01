@@ -361,7 +361,7 @@
    "name": "How do I pay tax on dividends?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Through Self Assessment, not payroll. The tax for 2026/27 is due by 31 January 2028, and if your bill is over £1,000 HMRC also asks for payments on account towards the next year."
+    "text": "Through Self Assessment, not payroll. The tax for 2026/27 is due by 31 January 2028, and if your bill is £1,000 or more HMRC also asks for payments on account towards the next year."
    }
   },
   {
@@ -397,6 +397,7 @@
       <button type="button" data-mode="quick" aria-pressed="false">1-minute read</button>
       <button type="button" data-mode="full" aria-pressed="true">Full article</button>
     </div><button type="button" class="wk-all wk-ui" aria-pressed="false">Show all workings</button></div>
+  <details class="toc-m"><summary>In this article</summary><ol></ol></details>
   </div>
     <div class="quick-read" hidden>
       <h2>The short version</h2>
@@ -502,7 +503,7 @@
         <h3>How much can I take in dividends before paying the higher rate?</h3>
         <p>With a £12,570 salary, dividends of up to £37,700 keep your total income at the £50,270 higher rate threshold. The first £500 is tax-free, and the remaining <span class="wk"><span class="wk-calc">£37,200 × 10.75% = </span><button type="button" class="wk-ans" aria-expanded="false" title="Show the working">£3,999.00</button></span> of dividend tax.</p>
         <h3>How do I pay tax on dividends?</h3>
-        <p>Through Self Assessment, not payroll. The tax for 2026/27 is due by 31 January 2028, and if your bill is over £1,000 HMRC also asks for payments on account towards the next year.</p>
+        <p>Through Self Assessment, not payroll. The tax for 2026/27 is due by 31 January 2028, and if your bill is £1,000 or more HMRC also asks for payments on account towards the next year.</p>
         <h3>Can my company pay a dividend if it made a loss?</h3>
         <p>No. Dividends can only be paid out of distributable profits: profits the company has made and kept after tax, including those from earlier years. A dividend paid without enough profits is unlawful and may have to be repaid.</p>
       </div>
@@ -545,7 +546,7 @@
 </div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -658,5 +659,9 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#
 (function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
 function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
 new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
+<script>/* phone contents list */
+(function(){var m=document.querySelector('.toc-m'),c=document.querySelector('.toc'),l=document.getElementById('toc');if(!m||!l||!l.children.length){if(m)m.remove();return}
+m.lastElementChild.innerHTML=l.innerHTML;m.addEventListener('click',function(e){if(e.target.closest('a'))m.open=false}); /* close first, then the browser jumps to the section */
+new MutationObserver(function(){m.hidden=c.hidden}).observe(c,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>

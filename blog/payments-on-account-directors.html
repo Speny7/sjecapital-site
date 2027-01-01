@@ -341,7 +341,7 @@
    "name": "Do company directors have to make payments on account?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Usually, yes. If your last Self Assessment bill was more than £1,000 and less than 80% of your tax was collected at source, payments on account apply. Dividends are never taxed at source, so most directors who take dividends meet both conditions."
+    "text": "Usually, yes. If your last Self Assessment bill was £1,000 or more, and no more than 80% of your tax was collected at source, payments on account apply. Dividends are never taxed at source, so most directors who take dividends meet both conditions."
    }
   },
   {
@@ -400,13 +400,14 @@
       <button type="button" data-mode="quick" aria-pressed="false">1-minute read</button>
       <button type="button" data-mode="full" aria-pressed="true">Full article</button>
     </div><button type="button" class="wk-all wk-ui" aria-pressed="false">Show all workings</button></div>
+  <details class="toc-m"><summary>In this article</summary><ol></ol></details>
   </div>
     <div class="quick-read" hidden>
       <h2>The short version</h2>
       <ul>
         <li><strong>Payments on account</strong> are two advance payments towards next year’s Self Assessment bill, due on 31 January and 31 July.</li>
         <li>Each is usually <strong>half of last year’s bill</strong>. Any difference is settled with a balancing payment the following January.</li>
-        <li>They apply if your last bill was <strong>over £1,000</strong> and <strong>less than 80%</strong> was collected at source. Most directors who take dividends qualify.</li>
+        <li>They apply if your last bill was <strong>£1,000 or more</strong>, unless <strong>more than 80%</strong> was collected at source. Most directors who take dividends qualify.</li>
         <li>Your first January is the big one: <strong>one and a half times</strong> the year’s tax. A £3,255.00 bill becomes £3,255.00 &times; 1.5 = <strong>£4,882.50</strong>.</li>
         <li>You can <strong>reduce them</strong> if your income will fall, but interest is charged if you reduce too far.</li>
         <li>Put tax aside when you take each dividend: <strong>10.75%</strong> within the basic rate band, <strong>35.75%</strong> above it.</li>
@@ -424,8 +425,8 @@
       <h2>When they apply to you</h2>
       <p>You have to make payments on account if both of these are true:</p>
       <ul>
-        <li>your last Self Assessment bill was <strong>more than £1,000</strong>, and</li>
-        <li><strong>less than 80%</strong> of your tax for the year was collected at source, for example through PAYE on your salary.</li>
+        <li>your last Self Assessment bill was <strong>£1,000 or more</strong>, and</li>
+        <li><strong>no more than 80%</strong> of your tax for the year was collected at source, for example through PAYE on your salary.</li>
       </ul>
       <p>Most directors meet both. A salary of £12,570 has no tax taken through payroll, and dividends are never taxed at source, so almost all of a typical director’s tax is paid through Self Assessment.</p>
       <p>Payments on account cover Income Tax, and Class 4 National Insurance if you are also self-employed. They do not include Capital Gains Tax or student loan repayments. Student loan repayments on a salary are a separate deduction through payroll (your tax code does not change); any repayment worked out in your tax return is paid in full with the balancing payment, as is Capital Gains Tax.</p>
@@ -479,7 +480,7 @@
       <h2>Common questions</h2>
       <div class="faq">
         <h3>Do company directors have to make payments on account?</h3>
-        <p>Usually, yes. If your last Self Assessment bill was more than £1,000 and less than 80% of your tax was collected at source, payments on account apply. Dividends are never taxed at source, so most directors who take dividends meet both conditions.</p>
+        <p>Usually, yes. If your last Self Assessment bill was £1,000 or more, and no more than 80% of your tax was collected at source, payments on account apply. Dividends are never taxed at source, so most directors who take dividends meet both conditions.</p>
         <h3>When are payments on account due?</h3>
         <p>On 31 January and 31 July. Each is usually half of the previous year’s Self Assessment bill. Any difference is paid as a balancing payment the following 31 January.</p>
         <h3>Why is my first Self Assessment bill so high?</h3>
@@ -526,7 +527,7 @@
 </div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -639,5 +640,9 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#
 (function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
 function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
 new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
+<script>/* phone contents list */
+(function(){var m=document.querySelector('.toc-m'),c=document.querySelector('.toc'),l=document.getElementById('toc');if(!m||!l||!l.children.length){if(m)m.remove();return}
+m.lastElementChild.innerHTML=l.innerHTML;m.addEventListener('click',function(e){if(e.target.closest('a'))m.open=false}); /* close first, then the browser jumps to the section */
+new MutationObserver(function(){m.hidden=c.hidden}).observe(c,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>

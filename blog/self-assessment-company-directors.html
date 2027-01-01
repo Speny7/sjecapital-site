@@ -374,7 +374,7 @@
    "name": "What are payments on account?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Advance payments towards next year's tax, each half of this year's bill, due on 31 January and 31 July. They apply if your bill is over £1,000 and less than 80% of your tax was taken through payroll."
+    "text": "Advance payments towards next year's tax, each half of this year's bill, due on 31 January and 31 July. They apply if your bill is £1,000 or more, unless more than 80% of your tax was taken through payroll."
    }
   },
   {
@@ -409,6 +409,7 @@
       <button type="button" data-mode="quick" aria-pressed="false">1-minute read</button>
       <button type="button" data-mode="full" aria-pressed="true">Full article</button>
     </div><button type="button" class="wk-all wk-ui" aria-pressed="false">Show all workings</button></div>
+  <details class="toc-m"><summary>In this article</summary><ol></ol></details>
   </div>
     <div class="quick-read" hidden>
       <h2>The short version</h2>
@@ -437,7 +438,7 @@
 
       <h2>The dates</h2>
       <ul>
-        <li><strong>31 January 2027:</strong> file your 2025/26 return online and pay the tax you owe for 2025/26, plus your first payment on account for 2026/27.</li>
+        <li><strong>31 January 2027:</strong> file your 2025/26 return online and pay the tax you owe for 2025/26, plus your first payment on account for 2026/27. The 31st is a Sunday: bank transfers by Faster Payments and card payments still arrive in time, but any other payment must reach HMRC by Friday 29 January.</li>
         <li><strong>31 July 2027:</strong> your second payment on account for 2026/27.</li>
       </ul>
 
@@ -468,7 +469,7 @@
       </ul>
 
       <h2>Payments on account: why January can be a shock</h2>
-      <p>On top of this year&rsquo;s tax, HMRC may ask you to pay towards next year&rsquo;s bill in advance. These are called <strong>payments on account</strong>. There are two, due on 31 January and 31 July, and each one is half of this year&rsquo;s tax bill. They apply if this year&rsquo;s bill is over £1,000, unless at least 80% of your tax was already taken through payroll.</p>
+      <p>On top of this year&rsquo;s tax, HMRC may ask you to pay towards next year&rsquo;s bill in advance. These are called <strong>payments on account</strong>. There are two, due on 31 January and 31 July, and each one is half of this year&rsquo;s tax bill. They apply if this year&rsquo;s bill is £1,000 or more, unless more than 80% of your tax was already taken through payroll.</p>
       <p>In the first year you pay this way, January is the big one, because you pay this year&rsquo;s tax and the first payment towards next year on the same day:</p>
       <div class="tbl"><table class="wk-table">
         <thead><tr><th>Payment</th><th class="wk-col">Working</th><th>Example 1</th><th>Example 2</th></tr></thead>
@@ -498,7 +499,7 @@
         <h3>What is new on the 2025/26 return for directors?</h3>
         <p>If you received dividends from a company you control, you must show them separately, with the company’s name, registered number and your highest percentage shareholding in the year.</p>
         <h3>What are payments on account?</h3>
-        <p>Advance payments towards next year’s tax, each half of this year’s bill, due on 31 January and 31 July. They apply if your bill is over £1,000 and less than 80% of your tax was taken through payroll.</p>
+        <p>Advance payments towards next year’s tax, each half of this year’s bill, due on 31 January and 31 July. They apply if your bill is £1,000 or more, unless more than 80% of your tax was taken through payroll.</p>
         <h3>What is the penalty for filing late?</h3>
         <p>£100 straight away, then £10 a day after three months for up to 90 days, and further penalties after six and twelve months. Interest is charged on tax paid late.</p>
       </div>
@@ -540,7 +541,7 @@
 </div>
 
 <footer class="dark"><div class="wrap f"><div><p>I’m based in Aldershot, Hampshire, and work with limited companies across the UK.</p><p><a href="mailto:spencer@sjecapital.co.uk">spencer@sjecapital.co.uk</a><br><a href="https://calendar.app.google/MgqokbUqk9WwncKk8" target="_blank" rel="noopener noreferrer" data-booking>Book a video call</a><br><a href="https://www.linkedin.com/company/sje-capital-limited" target="_blank" rel="noopener">LinkedIn</a></p></div>
-<div><p>© 2026 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
+<div><p>© 2027 SJE Capital Limited. Registered in England &amp; Wales, company no. 15837169. VAT&nbsp;no.&nbsp;535&nbsp;3838&nbsp;73. Registered office: 78 Church Lane East, Aldershot, Hampshire, GU11 3HB, United Kingdom.</p><p>Supervised for anti-money laundering by the Institute of Certified Bookkeepers, practice licence 24492. ICO registration ZB807956.</p><p><a href="/privacy">Privacy</a> &nbsp; <a href="/complaints">Complaints</a><span class="cookie-settings" hidden> &nbsp; <a href="#">Cookie settings</a></span></p></div></div></footer>
 
 
 <script>
@@ -653,5 +654,9 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href="/#
 (function(){var r=document.querySelectorAll('.routes>.route');if(r.length!==2||k.indexOf('salary-')===0)return;var v=function(e){return Number(e.querySelector('.big').textContent.replace(/[^0-9.-]/g,''))||0};
 function pick(){var a=v(r[0]),b=v(r[1]);r[0].classList.toggle('best',a>b);r[1].classList.toggle('best',b>a)}
 new MutationObserver(pick).observe(document.querySelector('.routes'),{childList:true,subtree:true,characterData:true});pick()})()})();</script>
+<script>/* phone contents list */
+(function(){var m=document.querySelector('.toc-m'),c=document.querySelector('.toc'),l=document.getElementById('toc');if(!m||!l||!l.children.length){if(m)m.remove();return}
+m.lastElementChild.innerHTML=l.innerHTML;m.addEventListener('click',function(e){if(e.target.closest('a'))m.open=false}); /* close first, then the browser jumps to the section */
+new MutationObserver(function(){m.hidden=c.hidden}).observe(c,{attributes:true,attributeFilter:['hidden']})})();</script>
 </body>
 </html>
